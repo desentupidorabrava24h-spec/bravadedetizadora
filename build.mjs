@@ -848,6 +848,104 @@ const individualEditorial={
     "body": "A inspeção pode indicar frestas, pontos de umidade e materiais acumulados que favoreçam o abrigo. Se houver infiltração, organize o reparo correspondente com o responsável pelo imóvel. O controle de pragas não substitui a manutenção.",
     "q": "Eliminar a umidade é suficiente?",
     "a": "É uma medida importante, mas a avaliação também deve considerar acessos e outros abrigos possíveis."
+  },
+  "jabaquara/baratas": {
+    "intro": "Em Jabaquara, quando baratas são vistas tanto no quintal quanto na cozinha, é importante separar os avistamentos externos dos sinais encontrados nos armários. Anote se aparecem perto de portas, recipientes de lixo ou locais onde a ração permanece durante a noite. A localização dos vestígios ajuda a investigar a entrada e a possível reprodução dentro da casa.",
+    "head": "Investigação do percurso entre quintal e cozinha",
+    "body": "Informe se há uma área coberta de armazenamento, recipientes de resíduos e passagens entre a casa e a rua. Proteja alimentos e ração antes da visita e deixe o profissional orientar a preparação dos ambientes. A proposta depende da identificação dos insetos e dos abrigos acessíveis.",
+    "q": "Encontrar baratas no quintal significa que a cozinha está infestada?",
+    "a": "Não. A presença externa pode representar uma fonte de entrada, mas é necessário examinar os sinais internos para determinar a situação."
+  },
+  "jabaquara/ratos": {
+    "intro": "Uma casa de Jabaquara com corredor lateral ou depósito de ferramentas pode apresentar sinais de roedores antes que algum animal seja visto dentro da residência. Marcas em sacos de ração, danos em embalagens e ruídos devem ser relatados com a localização exata. Evite tocar diretamente nos resíduos ou varrê-los a seco.",
+    "head": "Desratização considerando os limites do imóvel",
+    "body": "Mostre ao profissional as passagens entre o quintal, a garagem e a área de armazenamento. Informe a presença de cães, gatos ou crianças para que as medidas de controle sejam planejadas com segurança. O fechamento de acessos deve ser coordenado com a avaliação da atividade dos animais.",
+    "q": "Posso colocar veneno perto da ração?",
+    "a": "Não improvise a distribuição de rodenticidas. A proximidade de alimentos e animais exige avaliação profissional e medidas de proteção."
+  },
+  "jabaquara/cupins": {
+    "intro": "Se um portão de madeira ou uma cobertura de quintal em Jabaquara apresenta túneis de terra, asas descartadas ou alterações na superfície, registre cada tipo de sinal separadamente. A exposição ao tempo também pode danificar a madeira, e nem todo desgaste é causado por cupins.",
+    "head": "Descupinização em estruturas externas",
+    "body": "Informe se a peça está em contato com o solo, exposta à chuva ou conectada a outras estruturas. Quando houver deformação ou perda de resistência em elementos de sustentação, não tente desmontá-los: solicite avaliação especializada da integridade. O tratamento depende da identificação da espécie e do acesso ao foco.",
+    "q": "É preciso tratar a madeira do quintal e da casa ao mesmo tempo?",
+    "a": "A extensão do tratamento será definida após investigar se os sinais possuem relação entre si e quais partes estão efetivamente comprometidas."
+  },
+  "jabaquara/formigas": {
+    "intro": "Uma fila de formigas que atravessa o piso do quintal em Jabaquara e chega ao pote de alimento de um animal pode revelar uma rota de alimentação. Observe os pontos de entrada na residência e se a atividade continua quando o alimento é retirado. Não é necessário destruir o trajeto para demonstrá-lo ao profissional.",
+    "head": "Proteção dos pontos de alimentação dos pets",
+    "body": "Organize a retirada de restos de ração, mantenha recipientes limpos e informe onde a trilha reaparece. A inspeção deve diferenciar atividade externa de focos próximos aos ambientes internos, respeitando as áreas de circulação dos animais.",
+    "q": "Devo tratar todo o jardim se as formigas entram na cozinha?",
+    "a": "Não automaticamente. A investigação da espécie, das rotas e dos abrigos determina se alguma intervenção externa é indicada."
+  },
+  "jabaquara/escorpioes": {
+    "intro": "Encontrar um escorpião durante a movimentação de materiais guardados em um quintal de Jabaquara exige interromper a atividade e afastar crianças e animais. Não introduza as mãos em frestas nem tente capturá-lo. Se houver picada, procure atendimento médico imediatamente.",
+    "head": "Prevenção em corredores e áreas descobertas",
+    "body": "Relate onde ocorreu o avistamento e se há telhas, madeiras ou objetos acumulados. A inspeção orienta redução segura de abrigos, vedação adequada e controle de fontes de alimento. Não conte com uma aplicação química isolada como garantia contra novos acidentes.",
+    "q": "Como organizar materiais suspeitos no quintal?",
+    "a": "Não faça a movimentação de modo improvisado quando houver suspeita de escorpiões. Solicite orientação profissional e mantenha as pessoas afastadas do ponto."
+  },
+  "jabaquara/aranhas": {
+    "intro": "Em uma residência de Jabaquara, encontrar uma aranha sob objetos guardados na garagem não tem o mesmo significado que observar teias no jardim. Informe a frequência, o ambiente e as circunstâncias dos avistamentos, sem tentar aproximar-se do animal para identificar a espécie.",
+    "head": "Avaliação de locais pouco movimentados",
+    "body": "A inspeção pode considerar caixas de ferramentas, cantos cobertos, objetos armazenados e entradas para a casa. A escolha das medidas depende da exposição das pessoas e das condições de abrigo. Em caso de acidente com suspeita de aranha, procure assistência médica.",
+    "q": "Preciso eliminar todas as aranhas do jardim?",
+    "a": "Não necessariamente. A presença de aranhas em área externa não comprova uma infestação de risco. A avaliação deve orientar medidas proporcionais."
+  },
+  "jabaquara/pulgas": {
+    "intro": "Se há pequenos insetos saltadores no espaço onde um cachorro repousa no quintal de Jabaquara, investigue também a cama do animal e os cômodos que ele frequenta. A ocorrência pode envolver diferentes superfícies, mas não se confirma a espécie apenas pela coceira dos moradores.",
+    "head": "Planejamento para animais que circulam dentro e fora",
+    "body": "Descreva os locais de repouso, tapetes, áreas cobertas e abrigos dos pets. Coordene os cuidados veterinários com as orientações de preparação ambiental. Não use produtos destinados ao imóvel diretamente nos animais e respeite as instruções de afastamento e reentrada.",
+    "q": "Tratar apenas o quintal é suficiente?",
+    "a": "Isso depende de onde estão os focos e dos hábitos de circulação dos animais. A inspeção pode indicar a necessidade de avaliar também ambientes internos."
+  },
+  "jabaquara/carrapatos": {
+    "intro": "Ao encontrar carrapatos próximos ao canil ou em frestas de um muro de Jabaquara, mantenha os animais afastados do ponto suspeito enquanto busca orientação. Relate se os vestígios aparecem nos locais de repouso, no piso ou em objetos utilizados pelos pets. O exame veterinário é importante mesmo quando o problema parece ambiental.",
+    "head": "Investigação dos abrigos utilizados pelos cães",
+    "body": "Informe quais partes do quintal são cobertas, onde ficam as camas dos animais e quais dependências eles acessam. A avaliação ambiental deve ser coordenada com o tratamento veterinário para reduzir a possibilidade de persistência do problema.",
+    "q": "É preciso investigar todos os animais da casa?",
+    "a": "Converse com o veterinário sobre os animais expostos. Pessoas que apresentem sintomas após exposição a carrapatos devem procurar assistência médica."
+  },
+  "jabaquara/percevejos": {
+    "intro": "Uma cama ou poltrona recebida de outra residência em Jabaquara merece investigação se surgirem manchas escuras, vestígios ou insetos nas costuras. Não é possível confirmar percevejos apenas pelas marcas na pele. Evite transportar o móvel para o quintal ou para outro quarto sem orientação.",
+    "head": "Preparação de uma casa com vários dormitórios",
+    "body": "Informe quais ambientes receberam o móvel e onde os vestígios foram encontrados. Preserve os sinais para a inspeção e solicite instruções antes de deslocar roupas, colchões ou estofados. O plano precisa considerar a circulação desses objetos e a necessidade de acompanhamento.",
+    "q": "Deixar o móvel do lado de fora resolve?",
+    "a": "Não há garantia, e o deslocamento sem cuidado pode espalhar insetos. A conduta depende da identificação e das condições do item."
+  },
+  "jabaquara/mosquitos": {
+    "intro": "Em um quintal de Jabaquara, baldes, brinquedos, lonas e recipientes esquecidos podem acumular água após a chuva. A presença de mosquitos no interior da casa é um motivo para verificar esses pontos, sem presumir que sejam a única origem. Priorize a remoção segura da água acumulada.",
+    "head": "Prevenção após chuva e manutenção do quintal",
+    "body": "Guarde recipientes de modo que não retenham água, mantenha reservatórios tampados e informe locais que exigem reparos. Evite subir em coberturas ou acessar instalações perigosas. A avaliação profissional deve orientar medidas compatíveis com os criadouros encontrados.",
+    "q": "É necessário aplicar produto sempre que chove?",
+    "a": "Não. A prevenção de criadouros e a avaliação da situação são fundamentais; intervenções químicas não substituem o manejo da água parada."
+  },
+  "jabaquara/moscas": {
+    "intro": "Quando moscas se concentram perto da lixeira ou da área destinada aos animais em Jabaquara, observe se a atividade diminui após a remoção dos resíduos. O inseto também pode entrar de áreas vizinhas, por isso é importante relatar se há ocorrências em diferentes ambientes da casa.",
+    "head": "Manejo dos resíduos externos",
+    "body": "Organize o recolhimento frequente de resíduos orgânicos e mantenha os recipientes fechados. Informe a rotina de limpeza das áreas dos pets e os caminhos de entrada para a cozinha. A inspeção pode indicar medidas de exclusão e correção das fontes, sem contaminar alimentos.",
+    "q": "Manter a lixeira fechada elimina todas as moscas?",
+    "a": "Ajuda a reduzir fontes de alimento e proliferação, mas ainda pode ser necessário investigar outros resíduos e acessos."
+  },
+  "jabaquara/tracas": {
+    "intro": "Em Jabaquara, roupas guardadas em um depósito próximo ao quintal podem apresentar danos diferentes dos vestígios encontrados em pacotes de farinha na despensa. Antes de solicitar controle de traças, registre quais materiais foram atingidos e se existem embalagens abertas ou peças armazenadas há muito tempo.",
+    "head": "Identificação do material afetado",
+    "body": "Separe a descrição dos tecidos e dos alimentos suspeitos. Informe as condições de ventilação e umidade do depósito e evite levar itens potencialmente afetados para armários limpos. Não aplique produtos diretamente sobre alimentos ou vestimentas.",
+    "q": "Uma única inspeção pode avaliar roupas e despensa?",
+    "a": "Sim, mas a identificação dos insetos e dos materiais afetados deve orientar medidas distintas para cada foco."
+  },
+  "jabaquara/brocas": {
+    "intro": "Um banco de madeira ou uma caixa de ferramentas armazenada em área coberta de Jabaquara pode apresentar furos e pó que merecem avaliação. Registre se o resíduo volta a surgir, se há outras peças próximas com sinais e se a madeira recebeu algum tratamento recente. A exposição ambiental pode dificultar a interpretação dos danos.",
+    "head": "Inspeção antes de restaurar as peças",
+    "body": "Informe se os itens são móveis ou fixos e se podem ser inspecionados sem desmontagem arriscada. Preserve os vestígios para diferenciar brocas, cupins e marcas antigas. Quando a madeira tiver função de sustentação, solicite avaliação especializada.",
+    "q": "Posso levar uma peça suspeita para outro depósito?",
+    "a": "Evite transferi-la antes de receber orientação. O deslocamento pode dificultar a investigação ou transportar insetos para outro ambiente."
+  },
+  "jabaquara/lacraias": {
+    "intro": "Lacraias encontradas sob vasos ou objetos úmidos no quintal de Jabaquara exigem cuidado na movimentação. Não toque no animal e mantenha crianças e pets longe do local. Registre se também aparecem dentro de banheiros, corredores ou áreas de serviço para orientar a investigação dos acessos.",
+    "head": "Organização de vasos, depósitos e frestas",
+    "body": "Informe sobre pontos que permanecem úmidos, vazamentos e materiais apoiados diretamente no piso. A prevenção pode envolver correção de umidade, redução de abrigos e vedação adequada. A inspeção não substitui reparos necessários no imóvel.",
+    "q": "Devo remover todos os vasos do quintal?",
+    "a": "Não necessariamente. A avaliação deve identificar condições específicas de abrigo e orientar mudanças proporcionais, sem manipular locais suspeitos de forma arriscada."
   }
 };
 const expansion=[];
