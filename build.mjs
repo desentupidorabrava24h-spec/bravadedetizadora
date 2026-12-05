@@ -2514,6 +2514,300 @@ const individualEditorial={
     "body": "Informe infiltrações, pontos de drenagem e objetos apoiados no solo. A prevenção pode incluir vedação e manutenção.",
     "q": "A dedetização resolve sem corrigir a umidade?",
     "a": "Não necessariamente. A manutenção das condições do imóvel é parte importante da prevenção."
+  },
+  "socorro/baratas": {
+    "intro": "Em Socorro, uma casa próxima a áreas de comércio pode registrar baratas tanto na cozinha quanto em acessos externos. Anote se aparecem junto a ralos, armários ou embalagens recém-chegadas e em quais horários. A diferença entre os pontos ajuda a localizar possíveis abrigos.",
+    "head": "Inspeção entre cozinha e acessos externos",
+    "body": "Informe onde ficam alimentos, resíduos e passagens de tubulação. A avaliação deve identificar a espécie e os locais de atividade antes de definir o método.",
+    "q": "É preciso tratar toda a casa?",
+    "a": "Não necessariamente. A intervenção deve se concentrar nos ambientes e acessos relacionados aos sinais encontrados."
+  },
+  "socorro/ratos": {
+    "intro": "Em Socorro, ruídos em forros, depósitos ou áreas de serviço podem acompanhar marcas de roedura e outros vestígios. Registre onde os sinais aparecem e evite contato com dejetos. Não faça varrição a seco.",
+    "head": "Investigação de acessos e armazenamento",
+    "body": "Descreva frestas, portas, áreas de estoque e locais onde ficam alimentos ou ração. O plano deve combinar monitoramento e exclusão de entradas.",
+    "q": "Fechar um buraco resolve?",
+    "a": "Pode ajudar, mas a vedação deve ser planejada depois de avaliar a atividade dos animais."
+  },
+  "socorro/cupins": {
+    "intro": "Em Socorro, móveis, batentes e estruturas de madeira podem apresentar resíduos ou asas descartadas. Fotografe os sinais e registre se aparecem em uma única peça ou em vários pontos.",
+    "head": "Avaliação da madeira antes do reparo",
+    "body": "Informe se as peças são móveis, fixas ou estruturais. A identificação da espécie orienta o tratamento e a necessidade de ampliar a inspeção.",
+    "q": "Trocar a peça afetada basta?",
+    "a": "Não necessariamente. Outros focos podem existir e precisam ser avaliados."
+  },
+  "socorro/formigas": {
+    "intro": "Uma trilha de formigas entre a área de serviço e a cozinha em Socorro pode reaparecer mesmo após a limpeza. Observe por onde entram e se procuram alimento ou água.",
+    "head": "Controle orientado pelas rotas ativas",
+    "body": "Proteja alimentos, informe frestas e pontos de umidade e evite aplicações improvisadas sobre bancadas e utensílios.",
+    "q": "Eliminar a trilha visível resolve?",
+    "a": "Não necessariamente. O foco pode permanecer ativo mesmo quando a rota muda."
+  },
+  "socorro/escorpioes": {
+    "intro": "Se um escorpião for encontrado em Socorro perto de materiais guardados, ralos ou passagens pouco movimentadas, afaste pessoas e animais. Não tente capturá-lo. Em caso de picada, procure atendimento médico imediatamente.",
+    "head": "Prevenção em áreas de abrigo",
+    "body": "Informe frestas, entulho, caixas e locais pouco acessados. A avaliação deve orientar redução segura de abrigos e vedação adequada.",
+    "q": "Posso procurar outros escorpiões sozinho?",
+    "a": "Não é recomendado. Evite movimentar locais suspeitos sem orientação."
+  },
+  "socorro/aranhas": {
+    "intro": "Em Socorro, aranhas podem aparecer atrás de objetos, em depósitos ou áreas externas. Registre a recorrência e evite contato direto. Em caso de acidente, procure atendimento médico.",
+    "head": "Inspeção de locais pouco movimentados",
+    "body": "Informe materiais armazenados, frestas e pontos de entrada de outros insetos. A prevenção deve ser proporcional ao risco identificado.",
+    "q": "Toda teia exige dedetização?",
+    "a": "Não. A presença de teias isoladas não comprova infestação."
+  },
+  "socorro/pulgas": {
+    "intro": "Em Socorro, cães ou gatos que circulam entre quintal e interior podem levar pulgas para sofás, camas e tapetes. Registre os locais de repouso e os avistamentos. Coceira isolada não confirma a espécie.",
+    "head": "Cuidados com pets e ambiente",
+    "body": "Combine orientação veterinária com avaliação ambiental e evite mover tecidos suspeitos sem instruções.",
+    "q": "Tratar só o pet resolve?",
+    "a": "Não necessariamente. O ambiente pode conter estágios do inseto."
+  },
+  "socorro/carrapatos": {
+    "intro": "Carrapatos encontrados em Socorro perto de camas de animais, muros ou áreas cobertas exigem investigação do pet e do ambiente. Registre os pontos de ocorrência.",
+    "head": "Avaliação dos trajetos dos animais",
+    "body": "Informe onde os pets passam o dia e a noite. O veterinário orienta os cuidados do animal e a avaliação ambiental define as medidas no imóvel.",
+    "q": "Preciso tratar todo o quintal?",
+    "a": "Não necessariamente. A abrangência depende dos focos e da circulação dos animais."
+  },
+  "socorro/percevejos": {
+    "intro": "Em Socorro, sinais junto a colchões ou sofás após a chegada de móveis ou bagagens devem ser preservados para identificação. Marcas na pele não confirmam percevejos.",
+    "head": "Inspeção sem dispersar objetos",
+    "body": "Informe quais itens foram movimentados e evite transferir móveis suspeitos para outros cômodos.",
+    "q": "Descartar o colchão resolve?",
+    "a": "Não há garantia e o transporte pode espalhar insetos."
+  },
+  "socorro/mosquitos": {
+    "intro": "Em Socorro, vasos, recipientes, calhas e áreas externas podem acumular água. A presença de mosquitos dentro da casa não identifica automaticamente o criadouro.",
+    "head": "Prevenção nos pontos de água",
+    "body": "Elimine água parada de recipientes acessíveis e encaminhe problemas de drenagem à manutenção.",
+    "q": "Aplicar produto substitui a retirada de água?",
+    "a": "Não. A redução dos criadouros é fundamental."
+  },
+  "socorro/moscas": {
+    "intro": "Em Socorro, cozinhas, áreas de refeição e recipientes de resíduos podem concentrar moscas. Observe se a atividade diminui depois da limpeza e em quais horários aumenta.",
+    "head": "Manejo de alimentos e descarte",
+    "body": "Proteja alimentos, mantenha resíduos fechados e informe os pontos de maior concentração.",
+    "q": "Telas resolvem sozinhas?",
+    "a": "Podem reduzir a entrada, mas não eliminam fontes internas de proliferação."
+  },
+  "socorro/tracas": {
+    "intro": "Em Socorro, roupas, papéis e alimentos secos podem apresentar insetos diferentes conhecidos como traças. Registre o material afetado e o compartimento.",
+    "head": "Separação dos materiais suspeitos",
+    "body": "Informe as condições de armazenamento e umidade. Não aplique produtos diretamente sobre roupas, documentos ou alimentos.",
+    "q": "É preciso esvaziar tudo?",
+    "a": "Não necessariamente. A preparação depende do inseto e dos locais afetados."
+  },
+  "socorro/brocas": {
+    "intro": "Furos e pó em móveis de madeira de Socorro podem ser antigos ou recentes. Observe se o resíduo reaparece e preserve os sinais antes de restaurar.",
+    "head": "Inspeção antes do acabamento",
+    "body": "Informe a função e o acabamento das peças. Elementos estruturais com suspeita de perda de resistência exigem avaliação especializada.",
+    "q": "Verniz resolve?",
+    "a": "Não há garantia. O acabamento pode esconder sinais sem eliminar insetos internos."
+  },
+  "socorro/lacraias": {
+    "intro": "Lacraias encontradas em Socorro perto de áreas úmidas, ralos ou depósitos podem indicar condições favoráveis de abrigo. Mantenha distância e registre onde aparecem.",
+    "head": "Investigação de umidade e frestas",
+    "body": "Informe infiltrações, objetos apoiados no piso e pontos de drenagem. A prevenção pode envolver vedação e manutenção.",
+    "q": "A dedetização substitui o reparo da umidade?",
+    "a": "Não. A manutenção é parte importante da prevenção."
+  },
+  "cidade-ademar/baratas": {
+    "intro": "Em Cidade Ademar, uma cozinha com armários próximos à área de serviço pode apresentar baratas em diferentes horários. Registre se aparecem perto de eletrodomésticos, ralos ou embalagens e se a frequência muda após a limpeza.",
+    "head": "Inspeção em ambientes compactos",
+    "body": "Informe onde ficam alimentos, resíduos e pontos de água. A avaliação deve localizar abrigos e acessos antes de definir a intervenção.",
+    "q": "É preciso desmontar os armários?",
+    "a": "Não automaticamente. O responsável pela inspeção deve indicar quais acessos são realmente necessários."
+  },
+  "cidade-ademar/ratos": {
+    "intro": "Em Cidade Ademar, sinais de roedores podem surgir em garagens, depósitos e áreas de serviço. Registre marcas e ruídos e evite contato com dejetos ou animais mortos.",
+    "head": "Avaliação de acessos próximos ao piso",
+    "body": "Descreva portas, frestas, locais de armazenamento e recipientes de ração. O plano deve combinar monitoramento e vedação.",
+    "q": "Posso usar veneno por conta própria?",
+    "a": "Não é recomendado improvisar rodenticidas, principalmente em locais frequentados por crianças e animais."
+  },
+  "cidade-ademar/cupins": {
+    "intro": "Em Cidade Ademar, portas, rodapés e móveis podem apresentar pequenos resíduos ou asas descartadas. Fotografe os sinais antes de limpar ou reparar.",
+    "head": "Identificação antes da marcenaria",
+    "body": "Informe se as peças são fixas ou móveis e se há sinais em outros ambientes. A espécie identificada orienta a intervenção.",
+    "q": "Trocar o rodapé resolve?",
+    "a": "Não necessariamente. É preciso verificar se existem outros focos."
+  },
+  "cidade-ademar/formigas": {
+    "intro": "Uma trilha de formigas que surge junto à pia em Cidade Ademar pode mudar de trajeto quando o alimento é retirado. Observe por onde entram e se buscam água.",
+    "head": "Investigação das rotas internas",
+    "body": "Proteja alimentos e informe frestas, juntas e pontos de umidade. Evite aplicar produtos diretamente sobre bancadas.",
+    "q": "A limpeza diária basta?",
+    "a": "Ajuda a reduzir atração, mas não elimina necessariamente a colônia."
+  },
+  "cidade-ademar/escorpioes": {
+    "intro": "Se um escorpião aparecer em Cidade Ademar perto de caixas, ralos ou objetos acumulados, afaste pessoas e animais. Não tente capturá-lo. Em caso de picada, procure atendimento médico.",
+    "head": "Prevenção em áreas de serviço e depósitos",
+    "body": "Informe frestas, materiais armazenados e locais pouco movimentados. A avaliação deve orientar redução de abrigos e vedação segura.",
+    "q": "Posso mexer nas caixas antes da visita?",
+    "a": "Evite movimentar materiais suspeitos sem orientação."
+  },
+  "cidade-ademar/aranhas": {
+    "intro": "Em Cidade Ademar, aranhas podem aparecer atrás de móveis ou em depósitos pouco acessados. Registre a frequência e evite contato direto.",
+    "head": "Avaliação dos pontos de abrigo",
+    "body": "Informe caixas, frestas e áreas pouco movimentadas. A prevenção deve considerar também a presença de outros insetos.",
+    "q": "Toda aranha encontrada é perigosa?",
+    "a": "Não. A identificação e o risco dependem da espécie e das circunstâncias."
+  },
+  "cidade-ademar/pulgas": {
+    "intro": "Em Cidade Ademar, pets que usam sofá, cama ou tapetes podem deixar pulgas em diferentes superfícies. Registre onde os insetos aparecem e os locais de repouso dos animais.",
+    "head": "Cuidados combinados com o pet",
+    "body": "Coordene orientação veterinária com avaliação ambiental e evite transportar tecidos suspeitos sem instruções.",
+    "q": "Lavar os tecidos resolve sozinho?",
+    "a": "Pode ajudar, mas a necessidade de outras medidas depende da extensão da ocorrência."
+  },
+  "cidade-ademar/carrapatos": {
+    "intro": "Carrapatos encontrados em Cidade Ademar perto de camas de pets ou rodapés exigem atenção ao animal e ao ambiente. Registre os locais de ocorrência.",
+    "head": "Avaliação de circulação dos animais",
+    "body": "Informe os ambientes frequentados pelos pets e consulte o veterinário. A avaliação ambiental define as medidas no imóvel.",
+    "q": "É preciso tratar todos os cômodos?",
+    "a": "Não necessariamente. A abrangência depende dos sinais e da circulação dos animais."
+  },
+  "cidade-ademar/percevejos": {
+    "intro": "Em Cidade Ademar, móveis usados ou colchões transportados entre imóveis podem trazer sinais suspeitos. Preserve manchas ou insetos e registre os ambientes envolvidos.",
+    "head": "Inspeção antes de movimentar novamente",
+    "body": "Evite levar itens suspeitos para outros cômodos ou endereços antes de receber orientação.",
+    "q": "Descartar o móvel resolve?",
+    "a": "Não há garantia e o transporte pode espalhar insetos."
+  },
+  "cidade-ademar/mosquitos": {
+    "intro": "Em Cidade Ademar, baldes, vasos e recipientes em áreas de serviço ou quintais podem acumular água. A presença de mosquitos dentro da casa não identifica automaticamente o criadouro.",
+    "head": "Prevenção em recipientes e drenagem",
+    "body": "Elimine água parada de pontos acessíveis e encaminhe problemas de drenagem à manutenção.",
+    "q": "Pulverizar resolve sem eliminar a água?",
+    "a": "Não. O controle de criadouros é essencial."
+  },
+  "cidade-ademar/moscas": {
+    "intro": "Em Cidade Ademar, resíduos domésticos e alimentos expostos podem aumentar a presença de moscas. Observe os horários de maior atividade e se diminui após a limpeza.",
+    "head": "Organização do descarte",
+    "body": "Proteja alimentos, mantenha recipientes fechados e informe os pontos de maior concentração.",
+    "q": "Fechar janelas resolve?",
+    "a": "Pode reduzir a entrada, mas não elimina fontes internas de proliferação."
+  },
+  "cidade-ademar/tracas": {
+    "intro": "Em Cidade Ademar, armários de roupas e despensas podem apresentar insetos diferentes chamados de traças. Registre o tipo de material afetado.",
+    "head": "Separação dos compartimentos",
+    "body": "Informe as condições de armazenamento e umidade. Não aplique produtos diretamente sobre roupas ou alimentos.",
+    "q": "Preciso descartar tudo?",
+    "a": "Não automaticamente. A identificação orienta quais itens exigem cuidados."
+  },
+  "cidade-ademar/brocas": {
+    "intro": "Pequenos furos em móveis de madeira de Cidade Ademar podem ser antigos ou recentes. Observe se há pó novo e preserve os sinais antes de reparar.",
+    "head": "Avaliação antes de lixar ou pintar",
+    "body": "Informe o acabamento e a função da peça. Elementos estruturais com suspeita de perda de resistência exigem avaliação especializada.",
+    "q": "Tapar os furos resolve?",
+    "a": "Não. Isso pode esconder os sinais sem eliminar a atividade."
+  },
+  "cidade-ademar/lacraias": {
+    "intro": "Lacraias encontradas em Cidade Ademar perto de banheiros, lavanderias ou áreas úmidas podem estar relacionadas a condições de abrigo. Mantenha distância e registre a recorrência.",
+    "head": "Correção de umidade e acessos",
+    "body": "Informe infiltrações, frestas e objetos apoiados no piso. A prevenção pode envolver vedação e manutenção.",
+    "q": "A dedetização substitui o reparo?",
+    "a": "Não. Corrigir a umidade é parte importante da prevenção."
+  },
+  "ipiranga/baratas": {
+    "intro": "Em Ipiranga, um apartamento ou comércio em imóvel antigo pode apresentar baratas junto a cozinhas, copas ou passagens de tubulação. Registre onde aparecem e se a atividade muda conforme o horário.",
+    "head": "Inspeção considerando instalações antigas",
+    "body": "Informe ralos, shafts, armários fixos e áreas compartilhadas. A avaliação deve diferenciar atividade dentro da unidade de possíveis acessos comuns.",
+    "q": "O prédio inteiro precisa ser tratado?",
+    "a": "Não necessariamente. A abrangência depende dos sinais e das conexões entre os ambientes."
+  },
+  "ipiranga/ratos": {
+    "intro": "Em Ipiranga, depósitos, garagens ou áreas de resíduos de prédios podem apresentar sinais de roedores. Registre os pontos e evite contato com dejetos.",
+    "head": "Coordenação com a administração do imóvel",
+    "body": "Informe acessos, salas de lixo e depósitos. O plano deve integrar monitoramento e exclusão de entradas, respeitando áreas comuns e privativas.",
+    "q": "É preciso entrar em todas as unidades?",
+    "a": "Não. A investigação deve definir quais espaços realmente precisam ser avaliados."
+  },
+  "ipiranga/cupins": {
+    "intro": "Em Ipiranga, imóveis antigos podem conservar portas, pisos e móveis de madeira com sinais de insetos xilófagos. Fotografe resíduos, asas ou túneis antes de restaurar.",
+    "head": "Preservação de elementos antigos",
+    "body": "Informe a função e o estado das peças. A identificação da espécie deve vir antes de reparos. Componentes estruturais com perda de resistência exigem avaliação especializada.",
+    "q": "Restaurar a madeira elimina o problema?",
+    "a": "Não necessariamente. O foco precisa ser identificado antes do acabamento."
+  },
+  "ipiranga/formigas": {
+    "intro": "Uma trilha de formigas em uma copa ou cozinha no Ipiranga pode atravessar juntas e instalações antigas. Observe por onde entram e se procuram alimento ou água.",
+    "head": "Investigação de rotas em construções antigas",
+    "body": "Proteja alimentos e informe frestas e pontos de umidade. A espécie deve orientar a intervenção.",
+    "q": "Vedação resolve sozinha?",
+    "a": "Pode reduzir uma rota, mas não confirma a eliminação do foco."
+  },
+  "ipiranga/escorpioes": {
+    "intro": "Se um escorpião for encontrado no Ipiranga em subsolo, depósito ou área de manutenção, afaste pessoas e não tente capturá-lo. Em caso de picada, procure atendimento médico imediatamente.",
+    "head": "Prevenção em áreas técnicas",
+    "body": "Informe materiais armazenados, frestas e obras recentes. A avaliação deve orientar redução de abrigos e vedação compatível com a construção.",
+    "q": "Posso fechar a fresta imediatamente?",
+    "a": "Alterações em áreas técnicas devem ser coordenadas com os responsáveis pelo imóvel."
+  },
+  "ipiranga/aranhas": {
+    "intro": "No Ipiranga, aranhas podem aparecer em porões, depósitos ou atrás de mobiliário antigo. Registre a recorrência e evite contato direto.",
+    "head": "Inspeção de espaços pouco movimentados",
+    "body": "Informe áreas de armazenamento, frestas e pontos com outros insetos. A prevenção deve ser proporcional ao risco.",
+    "q": "Toda aranha em imóvel antigo é perigosa?",
+    "a": "Não. O risco depende da espécie e da exposição."
+  },
+  "ipiranga/pulgas": {
+    "intro": "Em um apartamento do Ipiranga com pets, pulgas podem aparecer em sofás, tapetes e camas dos animais. Registre os locais e a frequência dos avistamentos.",
+    "head": "Cuidados com pets em edifícios",
+    "body": "Combine orientação veterinária com avaliação ambiental e evite levar tecidos suspeitos a áreas comuns sem instruções.",
+    "q": "Tratar só o animal resolve?",
+    "a": "Não necessariamente. O ambiente pode manter estágios do inseto."
+  },
+  "ipiranga/carrapatos": {
+    "intro": "Carrapatos encontrados no Ipiranga em unidades com animais devem ser relacionados aos locais que o pet frequenta. Registre os pontos e consulte o veterinário.",
+    "head": "Delimitação entre unidade e áreas comuns",
+    "body": "Informe trajetos e objetos de repouso dos animais. A avaliação ambiental deve separar o que ocorre dentro da unidade do que depende do condomínio.",
+    "q": "É preciso tratar o prédio?",
+    "a": "Somente se houver indícios em áreas comuns que justifiquem essa medida."
+  },
+  "ipiranga/percevejos": {
+    "intro": "No Ipiranga, apartamentos mobiliados ou imóveis com móveis antigos podem apresentar sinais de percevejos em colchões e estofados. Preserve os vestígios e registre os itens envolvidos.",
+    "head": "Inspeção antes da movimentação",
+    "body": "Evite transferir móveis suspeitos para corredores, elevadores ou outras unidades.",
+    "q": "Descartar o colchão resolve?",
+    "a": "Não há garantia e o transporte pode espalhar insetos."
+  },
+  "ipiranga/mosquitos": {
+    "intro": "No Ipiranga, vasos, áreas técnicas e pontos de retenção de água em edifícios podem favorecer mosquitos. A presença dentro da unidade não identifica automaticamente a origem.",
+    "head": "Prevenção em áreas privativas e comuns",
+    "body": "Elimine água parada acessível e comunique à administração os pontos que dependam de manutenção.",
+    "q": "A aplicação no apartamento resolve o prédio todo?",
+    "a": "Não. O controle depende dos criadouros e das áreas envolvidas."
+  },
+  "ipiranga/moscas": {
+    "intro": "Em restaurantes, padarias ou residências do Ipiranga, moscas podem se concentrar perto de alimentos, resíduos ou portas de serviço. Observe horários e pontos de maior atividade.",
+    "head": "Investigação de fontes e entradas",
+    "body": "Proteja alimentos, mantenha resíduos fechados e informe o fluxo de descarte.",
+    "q": "Telas resolvem sozinhas?",
+    "a": "Podem reduzir a entrada, mas não eliminam fontes internas."
+  },
+  "ipiranga/tracas": {
+    "intro": "No Ipiranga, armários antigos, livros e despensas podem apresentar insetos diferentes chamados de traças. Registre o material afetado.",
+    "head": "Cuidados com acervos e alimentos",
+    "body": "Informe as condições de armazenamento e umidade. Não aplique produtos diretamente sobre livros, roupas ou alimentos.",
+    "q": "É preciso esvaziar tudo?",
+    "a": "Não necessariamente. A preparação depende do inseto e dos compartimentos afetados."
+  },
+  "ipiranga/brocas": {
+    "intro": "No Ipiranga, móveis antigos, pisos e portas de madeira podem apresentar furos e pó. Observe se o resíduo reaparece e preserve os sinais antes de restaurar.",
+    "head": "Avaliação antes de preservar o acabamento",
+    "body": "Informe a função e o estado da peça. Elementos estruturais com suspeita de perda de resistência exigem avaliação especializada.",
+    "q": "Verniz resolve?",
+    "a": "Não há garantia. O acabamento pode ocultar sinais sem atingir insetos internos."
+  },
+  "ipiranga/lacraias": {
+    "intro": "Lacraias encontradas no Ipiranga em subsolos, banheiros ou áreas úmidas podem indicar abrigo e umidade persistente. Mantenha distância e registre a recorrência.",
+    "head": "Manutenção de áreas úmidas",
+    "body": "Informe infiltrações, frestas e objetos apoiados no piso. A prevenção deve ser coordenada com os reparos necessários.",
+    "q": "A dedetização substitui a manutenção?",
+    "a": "Não. Corrigir a causa da umidade é parte importante da prevenção."
   }
 };
 const expansion=[];
