@@ -3286,6 +3286,23 @@ const publicImage=(file,width=960)=>'https://commons.wikimedia.org/wiki/Special:
 
 fs.rmSync('dist',{recursive:true,force:true});
 fs.mkdirSync('dist/assets',{recursive:true});
+const pexelsHero=width=>'https://auxiliadorapredial.com.br/blog/wp-content/uploads/dedetizacao-capa.webp';
+const imageMap={
+  baratas:'Common cockroach.jpg',
+  ratos:'Brown Rat (Rattus norvegicus).jpg',
+  cupins:'https://casaeconstrucao.org/wp-content/uploads/2022/04/1-o-que-e-descupinizacao.jpg',
+  formigas:'Ant Macro.jpg',
+  escorpioes:'Scorpiones Moreira.jpg',
+  aranhas:'Spider macro picture.jpg',
+  pulgas:'Flea, macro.jpg',
+  carrapatos:'Tick.jpg',
+  percevejos:'Adult bed bug, Cimex lectularius.jpg',
+  mosquitos:'Mosquito-Macro.jpg',
+  moscas:'Housefly.macro.jpg',
+  tracas:'Clothes moth.jpg',
+  brocas:'Damage from woodboring beetles.jpg',
+  lacraias:'Centipede.jpg'
+};
 const localImageSlugs=new Set();
 const imageCredits=[];
 const cleanMetadata=value=>String(value||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
@@ -3318,23 +3335,6 @@ for(const [slug,file] of Object.entries(imageMap)){
  }
 }
 fs.writeFileSync('dist/assets/image-credits.txt','Créditos e licenças das imagens locais\n\n'+imageCredits.join('\n')+'\n');
-const pexelsHero=width=>'https://auxiliadorapredial.com.br/blog/wp-content/uploads/dedetizacao-capa.webp';
-const imageMap={
-  baratas:'Common cockroach.jpg',
-  ratos:'Brown Rat (Rattus norvegicus).jpg',
-  cupins:'https://casaeconstrucao.org/wp-content/uploads/2022/04/1-o-que-e-descupinizacao.jpg',
-  formigas:'Ant Macro.jpg',
-  escorpioes:'Scorpiones Moreira.jpg',
-  aranhas:'Spider macro picture.jpg',
-  pulgas:'Flea, macro.jpg',
-  carrapatos:'Tick.jpg',
-  percevejos:'Adult bed bug, Cimex lectularius.jpg',
-  mosquitos:'Mosquito-Macro.jpg',
-  moscas:'Housefly.macro.jpg',
-  tracas:'Clothes moth.jpg',
-  brocas:'Damage from woodboring beetles.jpg',
-  lacraias:'Centipede.jpg'
-};
 const capitalTerritoryImageMap={
   'santo-amaro':'Ciclovia da Marginal Pinheiros - Estação Santo Amaro para Grajaú - panoramio.jpg',
   'moema':'Moema e 23.jpg',
