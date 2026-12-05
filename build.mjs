@@ -1240,6 +1240,104 @@ const individualEditorial={
     "body": "Descreva os pontos de umidade, objetos apoiados no piso e aberturas que ligam os ambientes. A inspeção pode orientar medidas de redução de abrigos e vedação adequada. Quando houver infiltração ou vazamento, organize a correção com o responsável pelo imóvel.",
     "q": "Uma aplicação química corrige a causa da umidade?",
     "a": "Não. A manutenção necessária deve ser realizada separadamente, pois a redução das condições de abrigo é parte da prevenção."
+  },
+  "santo-andre/baratas": {
+    "intro": "Em um comércio de Santo André que recebe mercadorias diariamente, a ocorrência de baratas pode estar relacionada tanto às embalagens recebidas quanto aos abrigos internos. Se os insetos aparecem na abertura de caixas, registre esse fato separadamente dos avistamentos junto a equipamentos ou pias. A diferença ajuda a direcionar a inspeção sem presumir que toda a mercadoria esteja comprometida.",
+    "head": "Recebimento de produtos e controle interno",
+    "body": "Informe como as caixas são recebidas, abertas e descartadas e onde ficam os produtos armazenados. A equipe deve avaliar abrigos acessíveis, proteger alimentos e considerar os períodos de funcionamento do estabelecimento antes de definir o método.",
+    "q": "O controle deve abranger o estoque e a área de vendas?",
+    "a": "A abrangência depende dos vestígios e das conexões entre os espaços. A inspeção pode identificar quais setores realmente necessitam de intervenção."
+  },
+  "santo-andre/ratos": {
+    "intro": "Em um galpão ou loja de Santo André, embalagens danificadas junto a paletes e marcas próximas a uma porta de carga são informações úteis para investigar roedores. Registre os sinais por setor e evite contato com animais ou dejetos. Não faça varrição a seco de resíduos suspeitos.",
+    "head": "Desratização em áreas de circulação de mercadorias",
+    "body": "Informe a rotina das entregas, os pontos de acesso externo e a disposição dos materiais. A avaliação deve considerar medidas de monitoramento, exclusão de acessos e proteção de funcionários e produtos. Não improvise a colocação de rodenticidas em locais de circulação.",
+    "q": "A retirada dos paletes é obrigatória antes da visita?",
+    "a": "Depende da distribuição dos vestígios e da acessibilidade. Combine a movimentação segura de materiais com o responsável pela inspeção."
+  },
+  "santo-andre/cupins": {
+    "intro": "Em Santo André, um imóvel que possui escritório administrativo com mobiliário antigo e uma área de estoque com madeira de embalagem pode apresentar sinais de cupins em contextos distintos. Fotografe asas, resíduos ou túneis sem misturá-los e registre em quais peças foram encontrados. A identificação da espécie antecede a escolha do método.",
+    "head": "Separação entre mobiliário e materiais de estoque",
+    "body": "Informe quais peças permanecem no imóvel e quais entram e saem com frequência. A inspeção deve avaliar possíveis focos independentes e as condições de acesso. Se houver danos em componentes de sustentação, a resistência estrutural precisa ser avaliada por profissional habilitado.",
+    "q": "Madeira de embalagem com sinais compromete todo o prédio?",
+    "a": "Não é possível afirmar isso sem avaliar a espécie, a origem do material e os vestígios existentes nas estruturas do imóvel."
+  },
+  "santo-andre/formigas": {
+    "intro": "Em um estabelecimento de Santo André com área de atendimento e copa de funcionários, formigas podem surgir longe do lugar em que os alimentos são guardados. Observe se a trilha passa sob divisórias, por juntas do piso ou junto à entrada de mercadorias. A rota oferece informações mais úteis que a simples quantidade de insetos visíveis.",
+    "head": "Organização da investigação por setor",
+    "body": "Relate os horários de maior atividade e as rotinas de limpeza de cada ambiente. Proteja os alimentos e não aplique produtos indiscriminadamente nas trilhas. A avaliação precisa considerar a identificação dos insetos e o possível acesso aos abrigos.",
+    "q": "O controle de um setor evita que as formigas apareçam em outro?",
+    "a": "Não há garantia. O plano depende da identificação dos focos e das conexões entre os setores."
+  },
+  "santo-andre/escorpioes": {
+    "intro": "Ao encontrar um escorpião durante a abertura de uma área de manutenção em Santo André, afaste as pessoas e não tente retirar o animal com as mãos. Em caso de picada, procure atendimento médico imediatamente. Informe o ponto exato do avistamento, especialmente se ocorreu durante movimentação de materiais ou obras.",
+    "head": "Prevenção em áreas operacionais",
+    "body": "A inspeção pode investigar materiais acumulados, frestas e acessos de serviço. Organize o acesso com o responsável pelo imóvel e evite revolver objetos suspeitos sem orientação. A prevenção inclui redução segura de abrigos e medidas de exclusão, sem prometer proteção absoluta por aplicação química.",
+    "q": "O funcionamento do estabelecimento deve ser suspenso?",
+    "a": "Isole a área de risco imediatamente. A necessidade de restringir outros setores deve ser avaliada conforme as condições encontradas."
+  },
+  "santo-andre/aranhas": {
+    "intro": "Uma aranha encontrada em uma caixa aberta em Santo André exige uma abordagem diferente de teias observadas continuamente em um depósito. Registre se a ocorrência coincide com entregas ou com a movimentação de materiais antigos. Não tente capturar o animal para identificar sua espécie e procure atendimento médico em caso de acidente.",
+    "head": "Inspeção de estoque e recebimento",
+    "body": "Informe os pontos de armazenamento prolongado, as áreas pouco movimentadas e os locais onde chegam volumes de fornecedores. A investigação pode orientar organização dos materiais, redução de abrigos e medidas proporcionais à exposição dos trabalhadores.",
+    "q": "É preciso pulverizar todas as embalagens?",
+    "a": "Não. A identificação e a avaliação do risco determinam a necessidade de intervenção, respeitando a proteção de produtos e pessoas."
+  },
+  "santo-andre/pulgas": {
+    "intro": "Se pequenos insetos saltadores forem observados em uma casa de Santo André após a chegada de um animal recém-adotado, registre em quais superfícies aparecem e quais locais o pet utiliza para descansar. A ocorrência não deve ser atribuída automaticamente ao animal sem avaliação, e coceira isolada não confirma a espécie.",
+    "head": "Adaptação da rotina com o novo animal",
+    "body": "Converse com o veterinário sobre os cuidados do pet e descreva ao responsável pela avaliação ambiental os locais de repouso e circulação. Informe quais tecidos e tapetes existem e solicite orientações antes de deslocá-los. Produtos ambientais não devem ser aplicados diretamente nos animais.",
+    "q": "Posso tratar o imóvel antes da consulta veterinária?",
+    "a": "As medidas podem ser planejadas em paralelo, mas precisam ser coordenadas para que os cuidados do animal e do ambiente sejam adequados."
+  },
+  "santo-andre/carrapatos": {
+    "intro": "Em Santo André, um imóvel que recebe animais para hospedagem temporária ou visitas pode apresentar carrapatos junto a áreas de descanso. Caso sejam encontrados, registre em que locais os exemplares apareceram e quais animais utilizaram esses ambientes, sem atribuir responsabilidade a um visitante sem evidência.",
+    "head": "Controle de circulação e higienização",
+    "body": "Informe a rotina de entrada dos animais, os espaços utilizados e as condições dos abrigos. A avaliação ambiental deve respeitar as medidas de segurança e ser coordenada com acompanhamento veterinário. Pessoas com sintomas após exposição devem buscar assistência médica.",
+    "q": "É necessário comunicar os responsáveis pelos animais?",
+    "a": "Quando existe possibilidade de exposição, comunicar os responsáveis permite que busquem orientação veterinária. A investigação ambiental deve esclarecer os locais envolvidos."
+  },
+  "santo-andre/percevejos": {
+    "intro": "Em Santo André, a aquisição de uma poltrona usada ou de móveis para uma residência pode motivar investigação se aparecerem insetos ou manchas nas costuras após a instalação. Registre os sinais e a distribuição dos objetos nos cômodos. Não confirme percevejos apenas por marcas na pele nem descarte o móvel sem orientação.",
+    "head": "Avaliação dos objetos que entraram no imóvel",
+    "body": "Informe quando os itens chegaram, quais ambientes receberam os móveis e se houve transferência de tecidos para outros cômodos. A preparação deve evitar dispersão e preservar evidências para identificação. O orçamento depende da extensão dos focos e das medidas de acompanhamento.",
+    "q": "Devolver o móvel ao vendedor encerra o problema?",
+    "a": "Não necessariamente, e o transporte pode dispersar insetos. Solicite avaliação antes de movimentar objetos suspeitos."
+  },
+  "santo-andre/mosquitos": {
+    "intro": "Em uma área de recebimento de mercadorias em Santo André, recipientes, materiais cobertos por lonas e objetos mantidos ao ar livre podem reter água depois da chuva. A presença de mosquitos no escritório ou na loja não comprova a origem naquele setor. É importante verificar os pontos de acúmulo que possam ser acessados com segurança.",
+    "head": "Rotina preventiva em pátios e estoques",
+    "body": "Organize o armazenamento de materiais para evitar retenção de água e informe à manutenção os pontos que exigem reparo. Não entre em áreas elevadas ou restritas sem autorização. A redução de criadouros deve orientar o planejamento de qualquer intervenção adicional.",
+    "q": "O controle precisa ocorrer em toda a área externa?",
+    "a": "A investigação dos pontos de água e das condições locais ajuda a definir medidas direcionadas, em vez de aplicações generalizadas."
+  },
+  "santo-andre/moscas": {
+    "intro": "Quando moscas aparecem junto à área de carga de um mercado ou restaurante em Santo André, compare a atividade com os horários de entrega e retirada de resíduos. Verifique se os insetos também se concentram em locais de armazenamento de produtos orgânicos. A observação ajuda a distinguir entrada externa de proliferação no imóvel.",
+    "head": "Recebimento, descarte e proteção de alimentos",
+    "body": "Relate como as mercadorias são armazenadas e como os resíduos permanecem acondicionados até a coleta. A inspeção pode orientar barreiras físicas, manejo de fontes e medidas compatíveis com a rotina do estabelecimento. Alimentos e superfícies de preparo devem ser protegidos.",
+    "q": "É suficiente controlar os insetos perto da porta de carga?",
+    "a": "Não quando existe uma fonte de proliferação em outro setor. A avaliação deve determinar as causas e os pontos relevantes."
+  },
+  "santo-andre/tracas": {
+    "intro": "Em uma loja de Santo André com estoque de alimentos secos, vestígios em embalagens de farinha ou cereais exigem atenção diferente de danos observados em uniformes guardados. Identifique os lotes envolvidos e registre se os sinais aparecem em produtos recém-recebidos ou armazenados há mais tempo, sem presumir a origem.",
+    "head": "Investigação de lotes e compartimentos",
+    "body": "Separe os itens suspeitos dos produtos intactos e preserve os dados de recebimento. Informe as condições das prateleiras e dos recipientes. A identificação do inseto orienta as medidas de manejo, evitando produtos químicos diretamente sobre alimentos ou roupas.",
+    "q": "Preciso descartar todo o estoque?",
+    "a": "Não automaticamente. A inspeção deve identificar os materiais atingidos e orientar o destino dos itens com sinais de comprometimento."
+  },
+  "santo-andre/brocas": {
+    "intro": "Orifícios e pó encontrados em uma bancada de madeira em Santo André podem decorrer de atividade de insetos ou de danos antigos. Em ambientes que recebem peças de diferentes fornecedores, registre se os vestígios estão em uma peça fixa ou em material que chegou recentemente. Preserve as marcas antes de restaurar a superfície.",
+    "head": "Avaliação de madeira em uso e em trânsito",
+    "body": "Informe o acabamento, a função e a possibilidade de acesso às faces da peça. A inspeção deve distinguir brocas, cupins e outros danos. Componentes de sustentação com suspeita de perda de resistência exigem avaliação especializada além do controle de pragas.",
+    "q": "A presença de pó indica que todos os paletes estão infestados?",
+    "a": "Não. A identificação dos vestígios e a inspeção de cada grupo de materiais ajudam a delimitar o problema."
+  },
+  "santo-andre/lacraias": {
+    "intro": "Em Santo André, uma lacraia encontrada em um vestiário, depósito ou corredor de serviço pode motivar a investigação de locais úmidos e pouco movimentados. Não tente manuseá-la. Registre se os episódios ocorrem perto de portas externas, paredes com infiltração ou materiais armazenados junto ao piso.",
+    "head": "Correção das condições de abrigo",
+    "body": "Informe quais setores apresentam umidade persistente e se existem reparos pendentes. A avaliação profissional deve considerar frestas, acessos e organização do armazenamento. A manutenção das instalações precisa ser coordenada com o responsável pelo imóvel.",
+    "q": "O controle ambiental dispensa o reparo de infiltrações?",
+    "a": "Não. A correção das causas de umidade é parte importante da prevenção e deve ser realizada independentemente de eventual intervenção contra pragas."
   }
 };
 const expansion=[];
