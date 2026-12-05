@@ -2808,6 +2808,433 @@ const individualEditorial={
     "body": "Informe infiltrações, frestas e objetos apoiados no piso. A prevenção deve ser coordenada com os reparos necessários.",
     "q": "A dedetização substitui a manutenção?",
     "a": "Não. Corrigir a causa da umidade é parte importante da prevenção."
+  },
+  "pinheiros/baratas": {
+    "intro": "Em Pinheiros, uma cozinha de restaurante ou apartamento pode registrar baratas perto de equipamentos, ralos ou áreas de armazenamento. Anote os horários e os pontos de ocorrência antes de qualquer aplicação.",
+    "head": "Inspeção em áreas de preparo e apoio",
+    "body": "Informe onde ficam alimentos, resíduos e passagens de tubulação. A avaliação deve localizar abrigos e acessos sem comprometer equipamentos ou superfícies de preparo.",
+    "q": "É preciso tratar todo o imóvel?",
+    "a": "Não necessariamente. A intervenção deve acompanhar os focos e acessos relacionados aos sinais."
+  },
+  "pinheiros/ratos": {
+    "intro": "Em Pinheiros, depósitos, garagens ou áreas de resíduos podem apresentar marcas de roedura e outros vestígios. Registre onde aparecem e evite contato com dejetos.",
+    "head": "Avaliação de acessos em imóveis densos",
+    "body": "Descreva portas de serviço, shafts e locais de armazenamento. O plano deve combinar monitoramento e exclusão de entradas.",
+    "q": "A área comum precisa ser incluída?",
+    "a": "Somente se houver indícios de conexão com o problema observado."
+  },
+  "pinheiros/cupins": {
+    "intro": "Em Pinheiros, móveis planejados, pisos e portas de madeira podem apresentar pó, asas ou outros vestígios. Preserve os sinais antes de restaurar.",
+    "head": "Diagnóstico antes da marcenaria",
+    "body": "Informe se a peça é fixa, móvel ou estrutural. A espécie identificada orienta o método e a abrangência.",
+    "q": "Trocar a peça resolve?",
+    "a": "Não necessariamente. Outros focos podem existir e precisam ser avaliados."
+  },
+  "pinheiros/formigas": {
+    "intro": "Formigas que aparecem em copas e cozinhas de Pinheiros podem usar rotas discretas sob bancadas e divisórias. Observe por onde entram e o que procuram.",
+    "head": "Controle orientado pela espécie",
+    "body": "Proteja alimentos e informe frestas, água e pontos de entrada. Evite aplicações improvisadas sobre superfícies de uso diário.",
+    "q": "Mudar os alimentos de lugar resolve?",
+    "a": "Pode reduzir a atração, mas não elimina necessariamente a colônia."
+  },
+  "pinheiros/escorpioes": {
+    "intro": "Se um escorpião for encontrado em Pinheiros em garagem, depósito ou área técnica, afaste pessoas e não tente capturá-lo. Em caso de picada, procure atendimento médico.",
+    "head": "Prevenção em áreas de abrigo",
+    "body": "Informe frestas, materiais armazenados e obras recentes. A avaliação deve orientar redução de abrigos e vedação segura.",
+    "q": "Posso mexer nos materiais?",
+    "a": "Evite movimentar locais suspeitos sem orientação."
+  },
+  "pinheiros/aranhas": {
+    "intro": "Em Pinheiros, aranhas podem aparecer atrás de arquivos, mobiliário ou áreas pouco movimentadas. Registre a recorrência e evite contato direto.",
+    "head": "Inspeção sem interferir na rotina",
+    "body": "Informe pontos de armazenamento, frestas e presença de outros insetos. A prevenção deve ser proporcional ao risco.",
+    "q": "Toda aranha exige aplicação?",
+    "a": "Não. A necessidade depende da espécie, frequência e exposição."
+  },
+  "pinheiros/pulgas": {
+    "intro": "Em Pinheiros, pets que usam sofá, cama ou tapetes podem deixar pulgas em diferentes superfícies. Registre os locais de repouso e os avistamentos.",
+    "head": "Cuidados com pets e tecidos",
+    "body": "Combine orientação veterinária com avaliação ambiental e evite mover tecidos suspeitos sem instruções.",
+    "q": "Tratar só o pet resolve?",
+    "a": "Não necessariamente. O ambiente pode manter estágios do inseto."
+  },
+  "pinheiros/carrapatos": {
+    "intro": "Carrapatos encontrados em Pinheiros perto de camas de pets ou rodapés exigem atenção ao animal e ao ambiente. Registre os pontos de ocorrência.",
+    "head": "Delimitação dos locais frequentados",
+    "body": "Informe a rotina do pet e consulte o veterinário. A avaliação ambiental deve focar os espaços relacionados aos sinais.",
+    "q": "É preciso tratar a área comum?",
+    "a": "Somente se houver indícios que justifiquem essa medida."
+  },
+  "pinheiros/percevejos": {
+    "intro": "Em Pinheiros, imóveis mobiliados ou com alta circulação de bagagens podem apresentar sinais de percevejos em colchões e estofados. Preserve os vestígios.",
+    "head": "Inspeção antes de movimentar objetos",
+    "body": "Informe quais móveis e cômodos foram usados e evite transferir itens suspeitos para outros locais.",
+    "q": "Descartar o colchão resolve?",
+    "a": "Não há garantia e o transporte pode espalhar insetos."
+  },
+  "pinheiros/mosquitos": {
+    "intro": "Em Pinheiros, vasos, varandas e pontos de retenção de água podem favorecer mosquitos. A presença dentro do imóvel não identifica automaticamente o criadouro.",
+    "head": "Prevenção em recipientes e áreas comuns",
+    "body": "Elimine água parada acessível e comunique à administração pontos que dependam de manutenção.",
+    "q": "Aplicar produto resolve sozinho?",
+    "a": "Não. O controle de criadouros é fundamental."
+  },
+  "pinheiros/moscas": {
+    "intro": "Em Pinheiros, restaurantes, bares e residências podem perceber moscas perto de resíduos, alimentos ou portas de serviço. Observe horários e pontos de maior atividade.",
+    "head": "Investigação de fontes e entradas",
+    "body": "Proteja alimentos, mantenha resíduos fechados e informe o fluxo de descarte.",
+    "q": "Telas resolvem sozinhas?",
+    "a": "Podem reduzir a entrada, mas não eliminam fontes internas."
+  },
+  "pinheiros/tracas": {
+    "intro": "Em Pinheiros, roupas, livros e alimentos secos podem apresentar insetos diferentes chamados de traças. Registre o material afetado.",
+    "head": "Separação por tipo de material",
+    "body": "Informe condições de armazenamento e umidade. Não aplique produtos diretamente sobre roupas, documentos ou alimentos.",
+    "q": "É preciso esvaziar tudo?",
+    "a": "Não necessariamente. A preparação depende do inseto identificado."
+  },
+  "pinheiros/brocas": {
+    "intro": "Furos e pó em móveis ou peças de madeira em Pinheiros podem ser sinais antigos ou recentes. Observe se o resíduo reaparece.",
+    "head": "Avaliação antes do acabamento",
+    "body": "Informe a função e o acabamento da peça. Elementos estruturais com perda de resistência exigem avaliação especializada.",
+    "q": "Verniz resolve?",
+    "a": "Não há garantia. O acabamento pode ocultar sinais sem atingir insetos internos."
+  },
+  "pinheiros/lacraias": {
+    "intro": "Lacraias encontradas em Pinheiros perto de áreas úmidas, subsolos ou depósitos podem indicar condições de abrigo. Mantenha distância e registre a recorrência.",
+    "head": "Manutenção de áreas úmidas",
+    "body": "Informe infiltrações, frestas e objetos apoiados no piso. A prevenção deve ser coordenada com reparos.",
+    "q": "A dedetização substitui a manutenção?",
+    "a": "Não. Corrigir a causa da umidade é parte importante da prevenção."
+  },
+  "butanta/baratas": {
+    "intro": "Em Butantã, uma residência com jardim e cozinha próxima à área externa pode apresentar baratas em pontos diferentes. Registre se surgem junto a ralos, portas ou armários.",
+    "head": "Inspeção entre jardim e cozinha",
+    "body": "Informe alimentos, resíduos e passagens de tubulação. A avaliação deve diferenciar entradas externas de abrigos internos.",
+    "q": "É preciso tratar o jardim inteiro?",
+    "a": "Não necessariamente. A intervenção deve acompanhar os sinais encontrados."
+  },
+  "butanta/ratos": {
+    "intro": "Em Butantã, garagens, depósitos e áreas externas podem apresentar sinais de roedores. Registre marcas e ruídos e evite contato com dejetos.",
+    "head": "Avaliação do perímetro residencial",
+    "body": "Descreva portões, frestas e locais com ração ou alimentos. O plano deve combinar monitoramento e exclusão de acessos.",
+    "q": "Fechar as frestas basta?",
+    "a": "Ajuda, mas deve ser feito após avaliar a atividade e os trajetos."
+  },
+  "butanta/cupins": {
+    "intro": "Em Butantã, decks, móveis e portas de madeira podem apresentar vestígios de cupins ou desgaste por umidade. Preserve os sinais antes de restaurar.",
+    "head": "Madeira interna e externa",
+    "body": "Informe quais peças ficam expostas ao tempo e se existem sinais em outros ambientes. A identificação da espécie orienta o tratamento.",
+    "q": "O deck afetado significa foco interno?",
+    "a": "Não necessariamente. A inspeção deve verificar se os focos têm relação."
+  },
+  "butanta/formigas": {
+    "intro": "Uma trilha de formigas entre jardim e cozinha no Butantã pode indicar uma rota de alimentação. Observe entradas e pontos de água.",
+    "head": "Rotas entre área verde e interior",
+    "body": "Proteja alimentos e informe vasos, frestas e umidade próximos às trilhas.",
+    "q": "É necessário tratar todo o jardim?",
+    "a": "Não. A intervenção deve ser direcionada às rotas e focos relevantes."
+  },
+  "butanta/escorpioes": {
+    "intro": "Se um escorpião for encontrado no Butantã entre materiais de jardim ou depósito, afaste pessoas e animais. Não tente capturá-lo.",
+    "head": "Prevenção em áreas externas",
+    "body": "Informe telhas, madeiras, frestas e materiais pouco movimentados. A avaliação deve orientar redução de abrigos.",
+    "q": "Posso reorganizar tudo antes da visita?",
+    "a": "Evite movimentar materiais suspeitos quando houver risco de contato."
+  },
+  "butanta/aranhas": {
+    "intro": "No Butantã, áreas verdes podem ter aranhas sem que isso represente infestação dentro da casa. Registre se há avistamentos internos recorrentes.",
+    "head": "Avaliação da transição entre jardim e residência",
+    "body": "Informe frestas, objetos armazenados e pontos pouco movimentados. A prevenção deve ser proporcional ao risco.",
+    "q": "Toda aranha do jardim precisa ser eliminada?",
+    "a": "Não. A presença externa deve ser avaliada no contexto da exposição."
+  },
+  "butanta/pulgas": {
+    "intro": "No Butantã, animais que circulam pelo jardim e pela casa podem levar pulgas a tapetes e camas. Registre os locais de repouso.",
+    "head": "Cuidados com pets e ambiente",
+    "body": "Combine orientação veterinária com avaliação ambiental e evite mover tecidos suspeitos sem instruções.",
+    "q": "Tratar só o quintal resolve?",
+    "a": "Depende da distribuição dos sinais e dos locais frequentados pelos animais."
+  },
+  "butanta/carrapatos": {
+    "intro": "Carrapatos encontrados no Butantã em áreas usadas por cães exigem investigação do pet e do ambiente. Registre os pontos de ocorrência.",
+    "head": "Avaliação de circulação dos animais",
+    "body": "Informe jardim, garagem e locais de repouso. O veterinário cuida do animal e a avaliação ambiental define as medidas no imóvel.",
+    "q": "É preciso tratar toda a área verde?",
+    "a": "Não necessariamente. A abrangência depende dos focos."
+  },
+  "butanta/percevejos": {
+    "intro": "No Butantã, móveis usados ou bagagens podem introduzir sinais de percevejos em quartos e estofados. Preserve os vestígios.",
+    "head": "Inspeção antes de movimentar",
+    "body": "Informe quais itens foram trazidos ou deslocados e evite espalhar objetos suspeitos.",
+    "q": "Descartar o móvel resolve?",
+    "a": "Não há garantia e o transporte pode espalhar insetos."
+  },
+  "butanta/mosquitos": {
+    "intro": "No Butantã, jardins, vasos e calhas podem acumular água. A presença de mosquitos dentro da residência não identifica automaticamente o criadouro.",
+    "head": "Prevenção em áreas verdes",
+    "body": "Elimine água parada acessível e encaminhe problemas de drenagem à manutenção.",
+    "q": "Pulverizar substitui a retirada de água?",
+    "a": "Não. A redução de criadouros é essencial."
+  },
+  "butanta/moscas": {
+    "intro": "No Butantã, cozinhas e áreas externas de refeição podem atrair moscas. Observe os horários e os pontos de maior concentração.",
+    "head": "Manejo de resíduos e alimentos",
+    "body": "Proteja alimentos, mantenha recipientes fechados e informe onde a atividade é maior.",
+    "q": "Fechar portas resolve?",
+    "a": "Pode reduzir a entrada, mas não elimina fontes internas."
+  },
+  "butanta/tracas": {
+    "intro": "No Butantã, armários, despensas e livros podem apresentar insetos diferentes conhecidos como traças. Registre o material afetado.",
+    "head": "Conservação de tecidos, papéis e alimentos",
+    "body": "Informe armazenamento e umidade. Não aplique produtos diretamente sobre itens sensíveis.",
+    "q": "É preciso descartar tudo?",
+    "a": "Não automaticamente. A identificação orienta os cuidados."
+  },
+  "butanta/brocas": {
+    "intro": "Furos em móveis, portas ou estruturas de madeira no Butantã podem ser antigos ou recentes. Observe se há pó novo.",
+    "head": "Inspeção antes da restauração",
+    "body": "Informe a função e o acabamento da peça. Componentes estruturais com perda de resistência exigem avaliação especializada.",
+    "q": "Tapar os furos resolve?",
+    "a": "Não. Isso pode ocultar sinais sem eliminar a atividade."
+  },
+  "butanta/lacraias": {
+    "intro": "Lacraias encontradas no Butantã perto de jardins e áreas úmidas podem indicar condições favoráveis de abrigo. Mantenha distância.",
+    "head": "Investigação de umidade e frestas",
+    "body": "Informe infiltrações, drenagem e objetos apoiados no solo. A prevenção pode incluir manutenção e vedação.",
+    "q": "A dedetização substitui o reparo?",
+    "a": "Não. A manutenção das condições do imóvel é parte importante da prevenção."
+  },
+  "lapa/baratas": {
+    "intro": "Na Lapa, uma loja ou residência com depósito nos fundos pode apresentar baratas em áreas de estoque e preparo. Registre horários e pontos de ocorrência.",
+    "head": "Inspeção entre estoque e área de uso",
+    "body": "Informe embalagens, resíduos e passagens de tubulação. A avaliação deve localizar abrigos e acessos.",
+    "q": "É preciso tratar todos os setores?",
+    "a": "Não necessariamente. A intervenção depende dos sinais encontrados."
+  },
+  "lapa/ratos": {
+    "intro": "Na Lapa, depósitos, garagens e áreas de resíduos podem apresentar sinais de roedores. Registre marcas de roedura e evite contato com dejetos.",
+    "head": "Avaliação de acessos de serviço",
+    "body": "Descreva portas, corredores e locais de armazenamento. O plano deve integrar monitoramento e exclusão de entradas.",
+    "q": "A área externa precisa ser incluída?",
+    "a": "Somente se os indícios mostrarem relação com a ocorrência."
+  },
+  "lapa/cupins": {
+    "intro": "Na Lapa, móveis antigos, portas e pisos de madeira podem apresentar vestígios de cupins. Preserve os sinais antes de restaurar.",
+    "head": "Diagnóstico em elementos de madeira",
+    "body": "Informe se as peças são decorativas, móveis ou estruturais. A identificação da espécie orienta o tratamento.",
+    "q": "Restaurar resolve?",
+    "a": "Não necessariamente. O foco precisa ser identificado antes do acabamento."
+  },
+  "lapa/formigas": {
+    "intro": "Formigas que aparecem em cozinhas e copas da Lapa podem usar rotas sob balcões e divisórias. Observe por onde entram.",
+    "head": "Controle das rotas ativas",
+    "body": "Proteja alimentos e informe frestas e pontos de água. Evite aplicações improvisadas.",
+    "q": "A limpeza resolve?",
+    "a": "Ajuda a reduzir atração, mas não elimina necessariamente a colônia."
+  },
+  "lapa/escorpioes": {
+    "intro": "Se um escorpião aparecer na Lapa em depósito, garagem ou material armazenado, afaste pessoas e não tente capturá-lo.",
+    "head": "Prevenção em áreas de estoque",
+    "body": "Informe frestas, caixas e locais pouco movimentados. A avaliação deve orientar redução segura de abrigos.",
+    "q": "Posso mexer nas caixas?",
+    "a": "Evite movimentar materiais suspeitos sem orientação."
+  },
+  "lapa/aranhas": {
+    "intro": "Na Lapa, aranhas podem aparecer atrás de móveis, caixas ou equipamentos. Registre a recorrência e evite contato direto.",
+    "head": "Inspeção de depósitos e mobiliário",
+    "body": "Informe pontos pouco movimentados e presença de outros insetos. A prevenção deve ser proporcional ao risco.",
+    "q": "Toda aranha exige aplicação?",
+    "a": "Não. A necessidade depende da espécie e da recorrência."
+  },
+  "lapa/pulgas": {
+    "intro": "Na Lapa, pets em apartamentos ou casas podem deixar pulgas em sofás, camas e tapetes. Registre os locais de repouso.",
+    "head": "Cuidados com pets e tecidos",
+    "body": "Combine orientação veterinária com avaliação ambiental e evite mover tecidos suspeitos sem instruções.",
+    "q": "Tratar só o pet resolve?",
+    "a": "Não necessariamente. O ambiente pode manter estágios do inseto."
+  },
+  "lapa/carrapatos": {
+    "intro": "Carrapatos encontrados na Lapa em ambientes com animais exigem atenção ao pet e aos locais frequentados. Registre os pontos.",
+    "head": "Delimitação dos ambientes relacionados",
+    "body": "Informe a rotina do animal e consulte o veterinário. A avaliação ambiental define onde intervir.",
+    "q": "É preciso tratar todas as áreas?",
+    "a": "Não necessariamente. A abrangência depende dos focos."
+  },
+  "lapa/percevejos": {
+    "intro": "Na Lapa, móveis usados e bagagens podem introduzir percevejos em quartos e estofados. Preserve os vestígios.",
+    "head": "Inspeção sem dispersão",
+    "body": "Informe itens movimentados recentemente e evite transferir objetos suspeitos.",
+    "q": "Descartar o móvel resolve?",
+    "a": "Não há garantia e o transporte pode espalhar insetos."
+  },
+  "lapa/mosquitos": {
+    "intro": "Na Lapa, vasos, calhas e recipientes podem acumular água. A presença de mosquitos dentro do imóvel não identifica automaticamente o criadouro.",
+    "head": "Prevenção de criadouros acessíveis",
+    "body": "Elimine água parada e comunique problemas de drenagem à manutenção.",
+    "q": "Aplicação substitui a prevenção?",
+    "a": "Não. O controle de criadouros é fundamental."
+  },
+  "lapa/moscas": {
+    "intro": "Na Lapa, cozinhas, bares e comércios podem perceber moscas perto de resíduos ou portas de serviço. Observe os horários.",
+    "head": "Investigação do fluxo de resíduos",
+    "body": "Proteja alimentos, mantenha recipientes fechados e informe onde a atividade aumenta.",
+    "q": "Telas resolvem sozinhas?",
+    "a": "Podem ajudar, mas não eliminam fontes internas."
+  },
+  "lapa/tracas": {
+    "intro": "Na Lapa, roupas, livros e alimentos secos podem apresentar diferentes tipos de traças. Registre o material afetado.",
+    "head": "Separação dos materiais atingidos",
+    "body": "Informe armazenamento e umidade. Não aplique produtos diretamente sobre itens sensíveis.",
+    "q": "Preciso esvaziar tudo?",
+    "a": "Não necessariamente. A preparação depende do inseto e do compartimento."
+  },
+  "lapa/brocas": {
+    "intro": "Furos e pó em móveis ou portas de madeira na Lapa podem ser sinais antigos ou recentes. Observe se o resíduo reaparece.",
+    "head": "Inspeção antes do reparo",
+    "body": "Informe a função e o acabamento das peças. Elementos estruturais com perda de resistência exigem avaliação especializada.",
+    "q": "Verniz resolve?",
+    "a": "Não há garantia. O acabamento pode ocultar sinais."
+  },
+  "lapa/lacraias": {
+    "intro": "Lacraias encontradas na Lapa em subsolos, áreas de serviço ou locais úmidos podem indicar condições de abrigo. Mantenha distância.",
+    "head": "Manutenção de áreas úmidas",
+    "body": "Informe infiltrações, frestas e objetos apoiados no piso. A prevenção deve ser coordenada com reparos.",
+    "q": "A dedetização substitui a manutenção?",
+    "a": "Não. Corrigir a umidade é parte importante da prevenção."
+  },
+  "ribeirao-pires/baratas": {
+    "intro": "Em Ribeirão Pires, uma casa com áreas externas pode registrar baratas junto a ralos, cozinha ou portas para o quintal. Anote horários e pontos de ocorrência.",
+    "head": "Inspeção entre áreas internas e externas",
+    "body": "Informe alimentos, resíduos e pontos de água. A avaliação deve diferenciar entradas ocasionais de abrigos internos.",
+    "q": "É preciso tratar todo o quintal?",
+    "a": "Não necessariamente. A intervenção deve acompanhar os sinais encontrados."
+  },
+  "ribeirao-pires/ratos": {
+    "intro": "Em Ribeirão Pires, garagens, depósitos e quintais podem apresentar sinais de roedores antes do interior da casa. Registre marcas e evite contato com dejetos.",
+    "head": "Avaliação do perímetro do imóvel",
+    "body": "Descreva portões, frestas e locais de ração. O plano deve combinar monitoramento e exclusão de acessos.",
+    "q": "Fechar as entradas resolve?",
+    "a": "Ajuda, mas deve ser feito após avaliar a atividade e os trajetos."
+  },
+  "ribeirao-pires/cupins": {
+    "intro": "Em Ribeirão Pires, madeira exposta à umidade ou próxima ao solo pode apresentar sinais de cupins ou desgaste. Preserve os vestígios.",
+    "head": "Madeira externa e interna",
+    "body": "Informe quais peças são estruturais, decorativas ou móveis. A identificação da espécie orienta a intervenção.",
+    "q": "Trocar a madeira resolve?",
+    "a": "Não necessariamente. Outros focos podem existir."
+  },
+  "ribeirao-pires/formigas": {
+    "intro": "Uma trilha de formigas entre jardim e cozinha em Ribeirão Pires pode revelar uma rota de alimentação. Observe entradas e pontos de água.",
+    "head": "Investigação das rotas",
+    "body": "Proteja alimentos e informe vasos, frestas e umidade. A espécie deve orientar as medidas.",
+    "q": "É necessário tratar todo o jardim?",
+    "a": "Não. A intervenção deve ser proporcional ao problema identificado."
+  },
+  "ribeirao-pires/escorpioes": {
+    "intro": "Se um escorpião for encontrado em Ribeirão Pires entre materiais externos, afaste pessoas e animais. Não tente capturá-lo.",
+    "head": "Prevenção em quintais e depósitos",
+    "body": "Informe telhas, madeiras, frestas e locais pouco movimentados. A avaliação deve orientar redução de abrigos.",
+    "q": "Posso reorganizar o material?",
+    "a": "Evite movimentar locais suspeitos sem orientação."
+  },
+  "ribeirao-pires/aranhas": {
+    "intro": "Em Ribeirão Pires, áreas verdes podem ter aranhas sem representar infestação interna. Registre se os avistamentos também ocorrem dentro da residência.",
+    "head": "Avaliação entre jardim e casa",
+    "body": "Informe frestas, objetos armazenados e pontos pouco movimentados. A prevenção deve ser proporcional ao risco.",
+    "q": "Toda aranha externa precisa ser eliminada?",
+    "a": "Não. A presença externa deve ser avaliada no contexto da exposição."
+  },
+  "ribeirao-pires/pulgas": {
+    "intro": "Em Ribeirão Pires, pets que circulam pelo quintal e pela casa podem levar pulgas a tecidos e camas. Registre os locais de repouso.",
+    "head": "Cuidados com animais e ambiente",
+    "body": "Combine orientação veterinária com avaliação ambiental e evite mover tecidos suspeitos sem instruções.",
+    "q": "Tratar só o quintal resolve?",
+    "a": "Depende dos sinais e dos locais frequentados pelos animais."
+  },
+  "ribeirao-pires/carrapatos": {
+    "intro": "Carrapatos encontrados em Ribeirão Pires perto de cães, canis ou áreas de descanso exigem investigação do animal e do ambiente.",
+    "head": "Avaliação de circulação dos pets",
+    "body": "Informe quintal, áreas verdes e locais de repouso. O veterinário cuida do animal e a avaliação ambiental define as medidas no imóvel.",
+    "q": "É preciso tratar todo o terreno?",
+    "a": "Não necessariamente. A abrangência depende dos focos."
+  },
+  "ribeirao-pires/percevejos": {
+    "intro": "Em Ribeirão Pires, móveis trazidos de outro imóvel podem apresentar sinais de percevejos em quartos e estofados. Preserve os vestígios.",
+    "head": "Inspeção antes de movimentar objetos",
+    "body": "Informe quais itens foram deslocados e evite transferi-los novamente.",
+    "q": "Descartar o móvel resolve?",
+    "a": "Não há garantia e o transporte pode espalhar insetos."
+  },
+  "ribeirao-pires/mosquitos": {
+    "intro": "Em Ribeirão Pires, jardins, calhas e recipientes podem acumular água depois da chuva. A presença de mosquitos dentro da casa não identifica automaticamente o criadouro.",
+    "head": "Prevenção em áreas abertas",
+    "body": "Elimine água parada acessível e encaminhe problemas de drenagem à manutenção.",
+    "q": "Pulverizar substitui a retirada da água?",
+    "a": "Não. A redução de criadouros é essencial."
+  },
+  "ribeirao-pires/moscas": {
+    "intro": "Em Ribeirão Pires, áreas de refeição externas e resíduos podem atrair moscas. Observe os horários e os pontos de maior concentração.",
+    "head": "Manejo de resíduos e alimentos",
+    "body": "Proteja alimentos, mantenha recipientes fechados e informe onde a atividade aumenta.",
+    "q": "Fechar portas resolve?",
+    "a": "Pode reduzir a entrada, mas não elimina fontes internas."
+  },
+  "ribeirao-pires/tracas": {
+    "intro": "Em Ribeirão Pires, armários, despensas e depósitos podem apresentar diferentes tipos de traças. Registre o material afetado.",
+    "head": "Conservação dos itens armazenados",
+    "body": "Informe as condições de armazenamento e umidade. Não aplique produtos diretamente sobre roupas ou alimentos.",
+    "q": "É preciso descartar tudo?",
+    "a": "Não automaticamente. A identificação orienta os cuidados."
+  },
+  "ribeirao-pires/brocas": {
+    "intro": "Furos em móveis ou estruturas de madeira em Ribeirão Pires podem ser antigos ou recentes. Observe se há pó novo.",
+    "head": "Avaliação antes da restauração",
+    "body": "Informe a função e o acabamento da peça. Componentes estruturais com perda de resistência exigem avaliação especializada.",
+    "q": "Tapar os furos resolve?",
+    "a": "Não. Isso pode ocultar sinais sem eliminar a atividade."
+  },
+  "ribeirao-pires/lacraias": {
+    "intro": "Lacraias encontradas em Ribeirão Pires perto de jardins, áreas úmidas ou depósitos podem indicar condições favoráveis de abrigo.",
+    "head": "Investigação de umidade e frestas",
+    "body": "Informe infiltrações, drenagem e objetos apoiados no solo. A prevenção pode incluir manutenção e vedação.",
+    "q": "A dedetização substitui o reparo?",
+    "a": "Não. A manutenção das condições do imóvel é parte importante da prevenção."
+  },
+  "santana-de-parnaiba/baratas": {
+    "intro": "Em Santana de Parnaíba, uma residência em condomínio pode apresentar baratas em cozinha, áreas gourmet ou pontos de acesso externos. Registre os locais e horários dos avistamentos.",
+    "head": "Inspeção entre áreas privativas e externas",
+    "body": "Informe alimentos, resíduos e possíveis entradas. A avaliação deve diferenciar ocorrências internas de acessos vindos de áreas compartilhadas.",
+    "q": "É preciso envolver a administração?",
+    "a": "Quando houver indícios em áreas comuns ou limites compartilhados, a coordenação pode ser necessária."
+  },
+  "santana-de-parnaiba/ratos": {
+    "intro": "Em Santana de Parnaíba, garagens, depósitos e áreas externas de residências podem apresentar sinais de roedores. Registre marcas e evite contato com dejetos.",
+    "head": "Avaliação de acessos em imóveis amplos",
+    "body": "Descreva portões, depósitos e locais com ração. O plano deve combinar monitoramento e exclusão de entradas.",
+    "q": "Preciso tratar toda a área externa?",
+    "a": "Não necessariamente. A abrangência depende dos trajetos e sinais identificados."
+  },
+  "santana-de-parnaiba/cupins": {
+    "intro": "Em Santana de Parnaíba, decks, pergolados e móveis de madeira podem apresentar sinais de cupins ou desgaste por umidade. Preserve os vestígios.",
+    "head": "Madeira em áreas de lazer e interiores",
+    "body": "Informe se as peças são estruturais, decorativas ou móveis. A identificação da espécie orienta o tratamento.",
+    "q": "O deck afetado significa foco dentro da casa?",
+    "a": "Não necessariamente. A inspeção deve verificar se os focos têm relação."
+  },
+  "santana-de-parnaiba/formigas": {
+    "intro": "Em Santana de Parnaíba, formigas podem transitar entre jardim, área gourmet e cozinha. Observe as rotas e os pontos de alimento ou água.",
+    "head": "Controle orientado pelas rotas",
+    "body": "Proteja alimentos e informe frestas, vasos e pontos de umidade. A espécie deve orientar as medidas.",
+    "q": "É necessário tratar todo o jardim?",
+    "a": "Não. A intervenção deve ser proporcional aos focos e rotas identificados."
+  },
+  "santana-de-parnaiba/escorpioes": {
+    "intro": "Se um escorpião for encontrado em Santana de Parnaíba em área externa, garagem ou depósito, afaste pessoas e animais. Não tente capturá-lo.",
+    "head": "Prevenção em áreas de armazenamento",
+    "body": "Informe materiais acumulados, frestas e locais pouco movimentados. A avaliação deve orientar redução segura de abrigos.",
+    "q": "Posso reorganizar o local antes da visita?",
+    "a": "Evite movimentar materiais suspeitos sem orientação quando houver risco de contato."
   }
 };
 const expansion=[];
