@@ -116,6 +116,162 @@ const editorial={
     "Quantidade de acessos, áreas úmidas e condições do imóvel influenciam a proposta."
   ]
 };
+const geography={
+  "santo-amaro": {
+    "kind": "Distrito administrativo de São Paulo",
+    "context": "Subprefeitura de Santo Amaro.",
+    "source": "https://legislacao.prefeitura.sp.gov.br/lei-13399-de-01-de-agosto-de-2002/consolidado"
+  },
+  "moema": {
+    "kind": "Distrito administrativo de São Paulo",
+    "context": "Subprefeitura de Vila Mariana.",
+    "source": "https://legislacao.prefeitura.sp.gov.br/lei-13399-de-01-de-agosto-de-2002/consolidado"
+  },
+  "campo-belo": {
+    "kind": "Distrito administrativo de São Paulo",
+    "context": "Subprefeitura de Santo Amaro.",
+    "source": "https://legislacao.prefeitura.sp.gov.br/lei-13399-de-01-de-agosto-de-2002/consolidado"
+  },
+  "jabaquara": {
+    "kind": "Distrito administrativo de São Paulo",
+    "context": "Subprefeitura de Jabaquara.",
+    "source": "https://legislacao.prefeitura.sp.gov.br/lei-13399-de-01-de-agosto-de-2002/consolidado"
+  },
+  "vila-mariana": {
+    "kind": "Distrito administrativo de São Paulo",
+    "context": "Subprefeitura de Vila Mariana.",
+    "source": "https://legislacao.prefeitura.sp.gov.br/lei-13399-de-01-de-agosto-de-2002/consolidado"
+  },
+  "saude": {
+    "kind": "Distrito administrativo de São Paulo",
+    "context": "Subprefeitura de Vila Mariana.",
+    "source": "https://legislacao.prefeitura.sp.gov.br/lei-13399-de-01-de-agosto-de-2002/consolidado"
+  },
+  "socorro": {
+    "kind": "Distrito administrativo de São Paulo",
+    "context": "Subprefeitura de Socorro.",
+    "source": "https://legislacao.prefeitura.sp.gov.br/lei-13399-de-01-de-agosto-de-2002/consolidado"
+  },
+  "cidade-ademar": {
+    "kind": "Distrito administrativo de São Paulo",
+    "context": "Subprefeitura de Cidade Ademar.",
+    "source": "https://legislacao.prefeitura.sp.gov.br/lei-13399-de-01-de-agosto-de-2002/consolidado"
+  },
+  "ipiranga": {
+    "kind": "Distrito administrativo de São Paulo",
+    "context": "Subprefeitura de Ipiranga.",
+    "source": "https://legislacao.prefeitura.sp.gov.br/lei-13399-de-01-de-agosto-de-2002/consolidado"
+  },
+  "pinheiros": {
+    "kind": "Distrito administrativo de São Paulo",
+    "context": "Subprefeitura de Pinheiros.",
+    "source": "https://legislacao.prefeitura.sp.gov.br/lei-13399-de-01-de-agosto-de-2002/consolidado"
+  },
+  "butanta": {
+    "kind": "Distrito administrativo de São Paulo",
+    "context": "Subprefeitura de Butantã.",
+    "source": "https://legislacao.prefeitura.sp.gov.br/lei-13399-de-01-de-agosto-de-2002/consolidado"
+  },
+  "lapa": {
+    "kind": "Distrito administrativo de São Paulo",
+    "context": "Subprefeitura de Lapa.",
+    "source": "https://legislacao.prefeitura.sp.gov.br/lei-13399-de-01-de-agosto-de-2002/consolidado"
+  },
+  "santo-andre": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor sudeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "sao-bernardo-do-campo": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor sudeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "diadema": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor sudeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "sao-caetano-do-sul": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor sudeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "maua": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor sudeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "ribeirao-pires": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor sudeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "osasco": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor oeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "carapicuiba": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor oeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "barueri": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor oeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "santana-de-parnaiba": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor oeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "jandira": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor oeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "taboao-da-serra": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor sudoeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "embu-das-artes": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor sudoeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "cotia": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor sudoeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "itapecerica-da-serra": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor sudoeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "embu-guacu": {
+    "kind": "Município da Região Metropolitana de São Paulo",
+    "context": "Integra o setor sudoeste da metrópole conforme a organização regional descrita na legislação estadual.",
+    "source": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2003/lei-11605-24.12.2003.html"
+  },
+  "brooklin": {
+    "kind": "Bairro de São Paulo",
+    "context": "O Brooklin é reconhecido em documentação municipal de proteção ambiental, incluindo áreas residenciais arborizadas.",
+    "source": "https://legislacao.prefeitura.sp.gov.br/resolucao-secretaria-municipal-do-verde-e-do-meio-ambiente-81-de-16-de-dezembro-de-2003/consolidado"
+  },
+  "interlagos": {
+    "kind": "Bairro de São Paulo",
+    "context": "O bairro está associado à represa Guarapiranga e ao Autódromo; a área de intervenção urbana de Interlagos abrange partes de Cidade Dutra e Campo Grande.",
+    "source": "https://gestaourbana.prefeitura.sp.gov.br/estruturacao-territorial/areas-de-intervencao-urbana/aiu-interlagos/",
+    "extraSource": "https://prefeitura.sp.gov.br/web/capela_do_socorro/w/parab%C3%A9ns-interlagos-%C2%A0completa-105-anos-de-hist%C3%B3ria-%C2%A0"
+  }
+};
+if(territories.some(([id])=>!geography[id])||Object.keys(geography).length!==territories.length)throw new Error('Inventário geográfico incompleto');
+const geographicBlock=id=>{const g=geography[id];return '<h2>Localização e referência territorial</h2><p>'+g.kind+'. '+g.context+' Para verificar disponibilidade, informe o endereço completo e CEP; a classificação geográfica não confirma cobertura comercial.</p><p>Fonte: <a href="'+g.source+'">documentação pública oficial</a>'+(g.extraSource?' · <a href="'+g.extraSource+'">referência municipal complementar</a>':'')+'.</p>';};
+for(const p of pages.filter(p=>p.path.startsWith('/regioes/'))){const id=p.path.split('/')[2];p.body+=geographicBlock(id);}
 const localScenarios={
   "santo-amaro": [
     "estabelecimento com atendimento ao público",
@@ -305,9 +461,9 @@ for(const [id,name,region,detail] of territories){
   const [scenario,access]=localScenarios[id];
   const [focus,question]=pestQuestions[sid];
   const localBlock='<h2>Exemplo de avaliação em '+name+'</h2><p>Se o endereço for um '+scenario+', a visita deve considerar '+focus+'. Antes de agendar, confirme '+access+'. Este é um cenário de planejamento, não um registro de atendimento já realizado.</p><h3>'+question+'</h3><p>Registre a resposta e os locais observados para orientar a inspeção. '+inspection+'</p><h3>Existe equipe disponível no meu endereço?</h3><p>A disponibilidade para '+name+' depende da confirmação do endereço e do serviço. Não há prazo de chegada ou filial local presumidos.</p>';
-  editorialInventory.push({path:'/regioes/'+id+'/'+sid,territory:id,pest:sid,coverage:'unverified',localEvidence:[],editorialStatus:'scenario-draft',requiresHumanReview:true});
+  editorialInventory.push({path:'/regioes/'+id+'/'+sid,territory:id,pest:sid,coverage:'unverified',localEvidence:[],geographyEvidence:geography[id],geographyStatus:'classification-verified',editorialStatus:'scenario-draft',requiresHumanReview:true});
   const body='<p><a href="/regioes/'+id+'">Dedetização em '+name+'</a> · <a href="/servicos/'+sid+'">'+title+'</a></p><h2>Como reconhecer o problema</h2><p>'+signs+'</p><h2>Onde a inspeção deve se concentrar</h2><p>'+inspection+'</p><p>'+desc+'</p><h2>Planejamento para imóveis em '+name+'</h2><p>'+detail+' Para confirmar atendimento na região '+region+', informe endereço, tipo de imóvel e restrições de acesso. Em residências, comunique a presença de crianças e animais. Em empresas e condomínios, alinhe horários e áreas compartilhadas com o responsável.</p><h2>Preparação e prevenção</h2><p>'+prep+'</p><p>'+followup+'</p><h2>Orçamento e acompanhamento</h2><p>'+price+' O valor e a necessidade de retorno só podem ser definidos após avaliação.</p><h2>Perguntas frequentes</h2><h3>Como saber se preciso de '+title.toLowerCase()+'?</h3><p>'+signs+'</p><h3>O que devo informar ao solicitar atendimento em '+name+'?</h3><p>Informe os sinais observados, endereço e características do imóvel. '+inspection+'</p><h3>Quando posso voltar ao ambiente?</h3><p>O responsável pelo serviço deve informar o prazo de reentrada conforme o produto e o ambiente. Siga as instruções de segurança recebidas.</p><p>Leia também: <a href="/guias/preparar-imovel">preparação do imóvel</a> e <a href="/guias/orcamento-dedetizacao">fatores do orçamento</a>.</p>';
-  expansion.push({path:'/regioes/'+id+'/'+sid,title:title+' em '+name,desc:price+' Consulte disponibilidade em '+name,service:true,review:true,body:body+localBlock});
+  expansion.push({path:'/regioes/'+id+'/'+sid,title:title+' em '+name,desc:price+' Consulte disponibilidade em '+name,service:true,review:true,body:body+localBlock+geographicBlock(id)});
  }
 }
 pages.push(...expansion);
