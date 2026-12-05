@@ -1,1 +1,7 @@
-# Homologação e expansão\n\nFase inicial: páginas de serviços estáticas, HTML completo, canonical, JSON-LD, robots, sitemap e auditoria. SITE_URL deve ser configurado com domínio definitivo para liberar indexação; PUBLIC_PHONE deve conter telefone internacional confirmado. Não publicar bairros sem cobertura comprovada e conteúdo local útil. Não fabricar avaliações, licenças, endereços ou prazos. Validar lista de serviços e responsável técnico. Próximas fases: cidades e bairros aprovados, páginas por intenção, casos reais, GA4/GTM com consentimento, CRM, Search Console, Bing, monitoramento CDN e aquisição editorial de backlinks. DR 40+ é objetivo externo, não garantido. Meta de 450 páginas condicionada à qualidade e cobertura. Validar todas as URLs públicas e CWV antes de liberar indexação.
+# Homologação e expansão — Brava Dedetizadora
+
+Domínio oficial e único: https://bravadedetizadora.com.br (sem WWW).
+
+O build gera HTML estático, canonical autorreferencial por rota, JSON-LD, Open Graph, robots.txt, sitemap.xml único e llms.txt. As 397 combinações serviço/território com revisão editorial pendente ficam em `noindex,follow` e fora do sitemap; só entram na lista indexável após validação humana do conteúdo e da disponibilidade real. As outras páginas públicas, indexáveis e canônicas são listadas automaticamente no sitemap a cada build.
+
+Não fabricar avaliações, licenças, endereços ou prazos. Não liberar páginas territoriais sem cobertura comprovada e conteúdo local útil. Validar todas as URLs públicas, respostas HTTP, redirecionamentos e experiência de usuário depois de cada publicação. A indexação final depende dos mecanismos de busca e não pode ser garantida.
