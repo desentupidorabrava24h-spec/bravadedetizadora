@@ -3,5 +3,25 @@
   "buildCommand": "npm run test",
   "outputDirectory": "dist",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, s-maxage=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(style\\.css|site\\.js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, s-maxage=31536000, immutable"
+        }
+      ]
+    }
+  ]
 }
