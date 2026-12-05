@@ -123,7 +123,7 @@ h3{font-size:20px;line-height:1.25;color:var(--ink)}
 
 .site-footer{background:#071b42;color:#dfeaff}
 .footer-inner{width:min(100%,var(--max));margin:auto;padding:44px 20px;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:28px}
-.footer-brand img{width:160px;height:70px;object-fit:contain;filter:brightness(0) invert(1)}
+.footer-brand img{width:180px;height:78px;object-fit:contain;filter:none}
 .footer-title{color:#fff;font-weight:900;margin-bottom:9px}
 .site-footer a{color:#e8f1ff;text-decoration:none}
 .footer-links{display:grid;gap:7px}
