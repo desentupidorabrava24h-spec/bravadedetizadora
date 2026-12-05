@@ -1,1 +1,3 @@
 dist/\nmanifest.json\nnode_modules/\n.vercel/\n.env*\n
+editorial-inventory.json
+editorial-similarity.json

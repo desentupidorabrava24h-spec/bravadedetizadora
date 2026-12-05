@@ -1,0 +1,2 @@
+# Controle editorial
+Cenários de imóveis são hipotéticos e não representam ocorrências locais verificadas. A cobertura de cada combinação requer confirmação operacional e evidência local verificável. O build gera inventário de 397 combinações e relatório de similaridade lexical por pares; limiar 0,65 é um sinal interno, não uma regra do Google. As rotas continuam noindex até aprovação individual. Não criar avaliações, endereços, prazos ou casos fictícios.

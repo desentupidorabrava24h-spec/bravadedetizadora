@@ -116,13 +116,198 @@ const editorial={
     "Quantidade de acessos, áreas úmidas e condições do imóvel influenciam a proposta."
   ]
 };
+const localScenarios={
+  "santo-amaro": [
+    "estabelecimento com atendimento ao público",
+    "horário de fechamento e acesso aos fundos"
+  ],
+  "moema": [
+    "apartamento em condomínio",
+    "autorização de acesso às áreas comuns e comunicação com o síndico"
+  ],
+  "brooklin": [
+    "escritório ou edifício de uso misto",
+    "horário de funcionamento das copas e acesso às salas técnicas"
+  ],
+  "campo-belo": [
+    "casa ou apartamento com lavanderia",
+    "acesso às áreas de serviço e pontos de umidade"
+  ],
+  "jabaquara": [
+    "residência com quintal",
+    "presença de animais e objetos guardados na área externa"
+  ],
+  "interlagos": [
+    "imóvel com jardim ou garagem",
+    "acesso ao perímetro e pontos de água"
+  ],
+  "vila-mariana": [
+    "prédio residencial ou comercial",
+    "coordenação da visita com portaria e administração"
+  ],
+  "saude": [
+    "residência com despensa",
+    "acesso a armários e instalações de serviço"
+  ],
+  "santo-andre": [
+    "loja ou restaurante",
+    "intervalo de funcionamento e proteção de alimentos"
+  ],
+  "sao-bernardo-do-campo": [
+    "galpão ou depósito",
+    "fluxo de mercadorias e acesso ao estoque"
+  ],
+  "diadema": [
+    "ambiente de produção",
+    "áreas que podem ser isoladas e turnos de trabalho"
+  ],
+  "sao-caetano-do-sul": [
+    "edifício residencial",
+    "distinção entre foco privativo e compartilhado"
+  ],
+  "osasco": [
+    "loja com estoque",
+    "horário de recebimento e acesso às embalagens"
+  ],
+  "taboao-da-serra": [
+    "casa com área externa",
+    "acesso ao quintal e identificação de umidade"
+  ],
+  "socorro": [
+    "imóvel com garagem",
+    "acessos externos e locais de armazenamento"
+  ],
+  "cidade-ademar": [
+    "residência com área de serviço",
+    "condições de vedação e pontos de entrada"
+  ],
+  "ipiranga": [
+    "imóvel com mobiliário e instalações antigas",
+    "estado de conservação e acesso aos elementos afetados"
+  ],
+  "pinheiros": [
+    "estabelecimento de alimentação",
+    "intervalos sem manipulação de alimentos"
+  ],
+  "butanta": [
+    "casa com jardim",
+    "limites do terreno e circulação de animais"
+  ],
+  "lapa": [
+    "depósito ou comércio",
+    "áreas de carga e descarga e estoque"
+  ],
+  "embu-das-artes": [
+    "residência com terreno externo",
+    "dimensão da área e acesso às dependências"
+  ],
+  "cotia": [
+    "casa em condomínio",
+    "regras de portaria e acesso às áreas verdes"
+  ],
+  "carapicuiba": [
+    "imóvel residencial ou comercial",
+    "armazenamento de alimentos e vedação"
+  ],
+  "maua": [
+    "imóvel comercial ou industrial",
+    "acesso às áreas técnicas e horários de operação"
+  ],
+  "barueri": [
+    "escritório ou condomínio",
+    "agendamento com administração e controle de acesso"
+  ],
+  "itapecerica-da-serra": [
+    "residência com áreas úmidas",
+    "acesso aos abrigos e áreas externas"
+  ],
+  "embu-guacu": [
+    "imóvel com quintal ou depósito",
+    "distância entre dependências e pontos de armazenamento"
+  ],
+  "ribeirao-pires": [
+    "casa com área externa",
+    "extensão do terreno e acessos"
+  ],
+  "santana-de-parnaiba": [
+    "condomínio residencial",
+    "autorização de entrada e divisão de responsabilidades"
+  ],
+  "jandira": [
+    "imóvel com depósito",
+    "acesso a materiais armazenados e entradas de serviço"
+  ]
+};
+const pestQuestions={
+  "baratas": [
+    "cozinha, copa ou área de preparo",
+    "Há avistamentos durante o dia ou apenas à noite?"
+  ],
+  "ratos": [
+    "estoque, acessos e perímetro",
+    "Há embalagens roídas ou ruídos em locais inacessíveis?"
+  ],
+  "cupins": [
+    "móveis, batentes e peças de madeira",
+    "Os sinais aparecem em uma peça ou em vários ambientes?"
+  ],
+  "formigas": [
+    "trilhas, frestas e fontes de alimento",
+    "A trilha reaparece após a limpeza?"
+  ],
+  "escorpioes": [
+    "abrigos externos, frestas e entulho",
+    "O avistamento ocorreu dentro ou fora do imóvel?"
+  ],
+  "aranhas": [
+    "cantos, depósitos e abrigos",
+    "Há avistamentos frequentes ou apenas teias isoladas?"
+  ],
+  "pulgas": [
+    "locais de descanso dos animais e estofados",
+    "Há animais no imóvel ou histórico recente de sua presença?"
+  ],
+  "carrapatos": [
+    "abrigos de animais e áreas externas",
+    "Os sinais estão restritos ao animal ou também ao ambiente?"
+  ],
+  "percevejos": [
+    "costuras de colchões, cabeceiras e mobiliário",
+    "Houve mudança recente de móveis ou circulação de bagagens?"
+  ],
+  "mosquitos": [
+    "recipientes e pontos de água acumulada",
+    "Há água parada em locais de acesso seguro?"
+  ],
+  "moscas": [
+    "resíduos orgânicos e entradas de serviço",
+    "A atividade aumenta perto de resíduos ou alimentos?"
+  ],
+  "tracas": [
+    "armários, tecidos ou despensas",
+    "Os sinais aparecem em alimentos ou materiais têxteis?"
+  ],
+  "brocas": [
+    "peças de madeira com orifícios",
+    "O pó reaparece depois da limpeza?"
+  ],
+  "lacraias": [
+    "frestas e locais úmidos",
+    "Os avistamentos coincidem com pontos de umidade?"
+  ]
+};
 const expansion=[];
+const editorialInventory=[];
 for(const [id,name,region,detail] of territories){
  for(const [sid,title,desc] of services){
   if(expansion.length>=397)break;
   const [signs,inspection,prep,followup,price]=editorial[sid];
+  const [scenario,access]=localScenarios[id];
+  const [focus,question]=pestQuestions[sid];
+  const localBlock='<h2>Exemplo de avaliação em '+name+'</h2><p>Se o endereço for um '+scenario+', a visita deve considerar '+focus+'. Antes de agendar, confirme '+access+'. Este é um cenário de planejamento, não um registro de atendimento já realizado.</p><h3>'+question+'</h3><p>Registre a resposta e os locais observados para orientar a inspeção. '+inspection+'</p><h3>Existe equipe disponível no meu endereço?</h3><p>A disponibilidade para '+name+' depende da confirmação do endereço e do serviço. Não há prazo de chegada ou filial local presumidos.</p>';
+  editorialInventory.push({path:'/regioes/'+id+'/'+sid,territory:id,pest:sid,coverage:'unverified',localEvidence:[],editorialStatus:'scenario-draft',requiresHumanReview:true});
   const body='<p><a href="/regioes/'+id+'">Dedetização em '+name+'</a> · <a href="/servicos/'+sid+'">'+title+'</a></p><h2>Como reconhecer o problema</h2><p>'+signs+'</p><h2>Onde a inspeção deve se concentrar</h2><p>'+inspection+'</p><p>'+desc+'</p><h2>Planejamento para imóveis em '+name+'</h2><p>'+detail+' Para confirmar atendimento na região '+region+', informe endereço, tipo de imóvel e restrições de acesso. Em residências, comunique a presença de crianças e animais. Em empresas e condomínios, alinhe horários e áreas compartilhadas com o responsável.</p><h2>Preparação e prevenção</h2><p>'+prep+'</p><p>'+followup+'</p><h2>Orçamento e acompanhamento</h2><p>'+price+' O valor e a necessidade de retorno só podem ser definidos após avaliação.</p><h2>Perguntas frequentes</h2><h3>Como saber se preciso de '+title.toLowerCase()+'?</h3><p>'+signs+'</p><h3>O que devo informar ao solicitar atendimento em '+name+'?</h3><p>Informe os sinais observados, endereço e características do imóvel. '+inspection+'</p><h3>Quando posso voltar ao ambiente?</h3><p>O responsável pelo serviço deve informar o prazo de reentrada conforme o produto e o ambiente. Siga as instruções de segurança recebidas.</p><p>Leia também: <a href="/guias/preparar-imovel">preparação do imóvel</a> e <a href="/guias/orcamento-dedetizacao">fatores do orçamento</a>.</p>';
-  expansion.push({path:'/regioes/'+id+'/'+sid,title:title+' em '+name,desc:price+' Consulte disponibilidade em '+name,service:true,review:true,body});
+  expansion.push({path:'/regioes/'+id+'/'+sid,title:title+' em '+name,desc:price+' Consulte disponibilidade em '+name,service:true,review:true,body:body+localBlock});
  }
 }
 pages.push(...expansion);
@@ -149,4 +334,5 @@ for(const [key,group] of Object.entries(categories))fs.writeFileSync('dist/sitem
 fs.writeFileSync('dist/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+(live?Object.keys(categories).map(k=>'<sitemap><loc>'+root+'/sitemap-'+k+'.xml</loc></sitemap>').join(''):'')+'</sitemapindex>');
 fs.writeFileSync('dist/404.html','<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Página não encontrada</title><h1>Página não encontrada</h1><a href="/">Voltar ao início</a></html>');
 fs.writeFileSync('dist/llms.txt','# Brava Dedetizadora\n\n'+services.map(([s,t])=>'- ['+t+']('+root+'/servicos/'+s+')').join('\n'));
+fs.writeFileSync('editorial-inventory.json',JSON.stringify(editorialInventory,null,2));
 fs.writeFileSync('manifest.json',JSON.stringify({root,live,pages:pages.map(p=>p.path),review:pages.filter(p=>p.review).map(p=>p.path)}));
