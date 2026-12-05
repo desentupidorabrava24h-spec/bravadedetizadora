@@ -3286,7 +3286,7 @@ const pexelsHero=width=>'https://img.magnific.com/fotos-gratis/pessoa-irreconhec
 const imageMap={
   baratas:'Common cockroach.jpg',
   ratos:'Brown Rat (Rattus norvegicus).jpg',
-  cupins:'Termite damaged wood.jpg',
+  cupins:'https://casaeconstrucao.org/wp-content/uploads/2022/04/1-o-que-e-descupinizacao.jpg',
   formigas:'Ant Macro.jpg',
   escorpioes:'Scorpiones Moreira.jpg',
   aranhas:'Spider macro picture.jpg',
@@ -3319,8 +3319,9 @@ const cityImageMap={
   'jandira':'Jandira.jpg'
 };
 const defaultCityFile='Cidade de São Paulo.jpg';
-const imageForSlug=slug=>publicImage(imageMap[slug]||imageMap.baratas,960);
-const imageSrcset=slug=>[480,760,960].map(w=>publicImage(imageMap[slug]||imageMap.baratas,w)+' '+w+'w').join(', ');
+const imageValue=slug=>imageMap[slug]||imageMap.baratas;
+const imageForSlug=slug=>/^https?:\/\//.test(imageValue(slug))?imageValue(slug):publicImage(imageValue(slug),960);
+const imageSrcset=slug=>/^https?:\/\//.test(imageValue(slug))?imageValue(slug):[480,760,960].map(w=>publicImage(imageValue(slug),w)+' '+w+'w').join(', ');
 const slugForPage=p=>{const last=p.path.split('/').filter(Boolean).at(-1)||'';return services.some(([s])=>s===last)?last:''};
 const territoryIdForPage=p=>p.path.startsWith('/regioes/')?p.path.split('/').filter(Boolean)[1]||'':(p.path==='/regioes'?'sao-paulo':'');
 const territoryNameMap=new Map(territories.map(([id,name])=>[id,name]));
