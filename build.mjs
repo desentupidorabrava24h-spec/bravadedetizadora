@@ -1828,6 +1828,202 @@ const individualEditorial={
     "body": "Informe pontos de infiltração, objetos apoiados no piso e possíveis acessos entre os ambientes. O profissional deve orientar medidas proporcionais de prevenção, enquanto reparos de drenagem e umidade precisam ser encaminhados ao responsável pela manutenção.",
     "q": "O controle de lacraias substitui a impermeabilização?",
     "a": "Não. A correção das condições de umidade deve ser realizada separadamente quando necessária."
+  },
+  "embu-das-artes/baratas": {
+    "intro": "Em Embu das Artes, uma residência com cozinha próxima ao quintal pode apresentar baratas em pontos diferentes conforme o horário. Registre se os insetos aparecem perto de ralos, armários baixos ou recipientes de lixo, e se os episódios aumentam após chuva ou limpeza. Essas diferenças ajudam a separar acessos externos de possíveis abrigos internos.",
+    "head": "Ligação entre quintal, cozinha e área de serviço",
+    "body": "Informe quais portas permanecem abertas, onde os resíduos são armazenados e se existem frestas junto a tubulações. A inspeção deve localizar os pontos de abrigo e orientar a preparação dos ambientes sem expor alimentos ou utensílios.",
+    "q": "É preciso tratar o quintal e a cozinha ao mesmo tempo?",
+    "a": "A necessidade depende dos sinais encontrados em cada área. A inspeção deve determinar se existe relação entre os pontos de ocorrência."
+  },
+  "embu-das-artes/ratos": {
+    "intro": "Em uma casa de Embu das Artes com depósito no fundo do terreno, embalagens roídas e ruídos podem indicar atividade de roedores. Registre onde os sinais aparecem e se existe ligação com garagem, corredor lateral ou áreas externas. Evite tocar em dejetos ou varrê-los a seco.",
+    "head": "Investigação do perímetro residencial",
+    "body": "Descreva os acessos, materiais armazenados e locais onde ficam alimentos ou ração. O planejamento deve considerar monitoramento e exclusão de entradas, sem improvisar iscas em áreas frequentadas por pessoas e animais.",
+    "q": "Fechar todos os buracos de imediato resolve?",
+    "a": "Não necessariamente. A vedação deve ser planejada depois de avaliar a atividade existente e os trajetos utilizados pelos animais."
+  },
+  "embu-das-artes/cupins": {
+    "intro": "Em Embu das Artes, móveis de madeira, batentes e estruturas próximas a áreas externas podem apresentar resíduos ou asas descartadas. Fotografe os sinais antes de limpar e registre em quais peças aparecem. A exposição à umidade e ao tempo pode produzir danos que precisam ser diferenciados de atividade de cupins.",
+    "head": "Madeira exposta e elementos internos",
+    "body": "Informe se as peças são móveis, fixas ou estruturais e se existem outros sinais no imóvel. A identificação da espécie e do foco deve anteceder qualquer tratamento. Quando houver suspeita de perda de resistência, solicite avaliação especializada da estrutura.",
+    "q": "Um móvel afetado significa que a casa inteira está infestada?",
+    "a": "Não. A extensão do problema depende da espécie, dos focos identificados e das condições das demais peças de madeira."
+  },
+  "embu-das-artes/formigas": {
+    "intro": "Uma trilha de formigas que sai do jardim e alcança a cozinha em Embu das Artes pode indicar uma rota de alimentação, mas não revela automaticamente onde está o ninho. Observe por onde os insetos entram, se procuram água ou alimento e em quais horários a atividade aumenta.",
+    "head": "Observação das rotas entre área externa e interna",
+    "body": "Mantenha alimentos protegidos e informe se existem vasos, frestas ou pontos de umidade próximos às trilhas. A identificação da espécie deve orientar o controle, evitando aplicações indiscriminadas em áreas de convivência.",
+    "q": "Eliminar a trilha visível resolve?",
+    "a": "Não necessariamente. A trilha pode reaparecer enquanto o foco e os acessos não forem identificados."
+  },
+  "embu-das-artes/escorpioes": {
+    "intro": "Se um escorpião for encontrado em Embu das Artes junto a materiais guardados no quintal, afaste pessoas e animais e não tente capturá-lo com as mãos. Em caso de picada, procure atendimento médico imediatamente. Registre o local e as condições em que o animal apareceu.",
+    "head": "Prevenção em áreas com materiais armazenados",
+    "body": "Informe se há telhas, madeiras, entulho, frestas ou espaços pouco movimentados. A avaliação deve orientar redução segura de abrigos e medidas de vedação, sem depender apenas de aplicação química.",
+    "q": "Posso revirar o material para procurar outros escorpiões?",
+    "a": "Não é recomendado fazer uma busca improvisada. Mantenha o ponto restrito e solicite orientação profissional."
+  },
+  "embu-das-artes/aranhas": {
+    "intro": "Uma aranha encontrada atrás de caixas ou móveis de jardim em Embu das Artes deve ser observada sem contato direto. Registre se há recorrência e se os animais aparecem apenas em áreas externas ou também dentro da residência. Em caso de acidente, procure atendimento médico.",
+    "head": "Inspeção de áreas com abrigo natural",
+    "body": "Descreva locais sombreados, materiais guardados e pontos pouco movimentados. A prevenção pode incluir organização, redução de abrigos e controle de insetos associados, sem necessidade de aplicação generalizada em todo o imóvel.",
+    "q": "Teias no jardim indicam infestação?",
+    "a": "Não necessariamente. A presença de teias externas pode ocorrer sem representar uma infestação de risco dentro da residência."
+  },
+  "embu-das-artes/pulgas": {
+    "intro": "Em Embu das Artes, animais que circulam entre quintal, varanda e interior da casa podem carregar pulgas para diferentes superfícies. Registre onde os insetos são observados e quais tecidos ou camas são usados pelos pets. Coceira isolada não confirma a espécie.",
+    "head": "Cuidados com ambientes usados pelos animais",
+    "body": "Coordene orientação veterinária com a avaliação ambiental e informe os pontos de repouso dos pets. Antes de movimentar mantas e tapetes, solicite instruções para evitar espalhar possíveis focos.",
+    "q": "Tratar só o quintal resolve?",
+    "a": "Depende da distribuição dos sinais e dos locais frequentados pelos animais. A inspeção pode indicar necessidade de avaliar também ambientes internos."
+  },
+  "embu-das-artes/carrapatos": {
+    "intro": "Carrapatos encontrados no espaço onde cães repousam em Embu das Artes exigem atenção tanto ao animal quanto ao ambiente. Registre se os exemplares aparecem em muros, pisos, casinhas ou áreas internas. Não atribua a origem a um terreno vizinho sem evidência.",
+    "head": "Integração entre ambiente e acompanhamento veterinário",
+    "body": "Informe os trajetos dos animais, os locais de descanso e a existência de áreas verdes. O veterinário deve orientar o tratamento do pet, enquanto a avaliação ambiental define as medidas necessárias no imóvel.",
+    "q": "Preciso tratar toda a área verde?",
+    "a": "Não necessariamente. A abrangência depende dos sinais encontrados e dos ambientes realmente relacionados à ocorrência."
+  },
+  "embu-das-artes/percevejos": {
+    "intro": "Em uma residência de Embu das Artes com móveis usados ou quartos de hóspedes, manchas e insetos nas costuras de colchões ou sofás devem ser preservados para identificação. Marcas na pele não são suficientes para confirmar percevejos.",
+    "head": "Inspeção de móveis e dormitórios",
+    "body": "Informe quais itens foram movimentados recentemente e em quais cômodos surgiram os sinais. Evite transportar colchões e estofados para outros ambientes antes de receber orientação.",
+    "q": "Descartar o colchão resolve?",
+    "a": "Não há garantia, e o transporte pode espalhar insetos. A avaliação deve preceder qualquer descarte."
+  },
+  "embu-das-artes/mosquitos": {
+    "intro": "Em Embu das Artes, jardins, vasos, recipientes e áreas abertas podem acumular água após chuva. A presença de mosquitos dentro da casa não significa que o criadouro esteja no mesmo cômodo. Verifique apenas pontos acessíveis com segurança.",
+    "head": "Prevenção em áreas externas e jardins",
+    "body": "Elimine água parada de recipientes, mantenha reservatórios protegidos e comunique problemas de drenagem ou calhas à manutenção. O controle de criadouros deve acompanhar qualquer outra medida profissional.",
+    "q": "Uma aplicação contra mosquitos substitui a retirada de água parada?",
+    "a": "Não. A redução dos criadouros é essencial para diminuir a reprodução."
+  },
+  "embu-das-artes/moscas": {
+    "intro": "Em uma casa de Embu das Artes com churrasqueira ou área externa de refeições, moscas podem se concentrar junto a resíduos ou alimentos expostos. Observe se a atividade diminui após a limpeza e se os insetos também entram pela cozinha.",
+    "head": "Organização do descarte e das áreas de alimentação",
+    "body": "Proteja alimentos, mantenha recipientes fechados e informe os horários de maior ocorrência. A inspeção deve buscar fontes de proliferação e possíveis entradas, sem contaminar utensílios ou superfícies.",
+    "q": "Fechar as portas resolve o problema?",
+    "a": "Pode reduzir a entrada, mas não elimina fontes internas de proliferação que ainda estejam presentes."
+  },
+  "embu-das-artes/tracas": {
+    "intro": "Em Embu das Artes, roupas guardadas em armários e alimentos secos armazenados em despensas podem apresentar insetos diferentes chamados popularmente de traças. Registre o material afetado e evite tratar todos os sinais como um único problema.",
+    "head": "Separação dos materiais afetados",
+    "body": "Informe as condições de armazenamento, ventilação e umidade. Não aplique produtos diretamente sobre roupas, documentos ou alimentos. A identificação orienta medidas específicas para cada tipo de material.",
+    "q": "Preciso esvaziar todos os armários?",
+    "a": "A preparação depende dos compartimentos afetados e da espécie identificada. Aguarde orientação antes de retirar tudo."
+  },
+  "embu-das-artes/brocas": {
+    "intro": "Pequenos furos em móveis ou estruturas de madeira de uma residência em Embu das Artes podem ser antigos ou recentes. Observe se há pó novo após a limpeza e registre quais peças apresentam sinais. Não lixe ou pinte antes da inspeção.",
+    "head": "Avaliação antes de restaurar a madeira",
+    "body": "Informe o acabamento, a função e a idade conhecida das peças. Se houver componentes estruturais com suspeita de perda de resistência, solicite avaliação especializada além do controle de pragas.",
+    "q": "Tapar os furos encerra o problema?",
+    "a": "Não. O preenchimento pode esconder sinais sem eliminar a possível atividade de insetos no interior da madeira."
+  },
+  "embu-das-artes/lacraias": {
+    "intro": "Lacraias encontradas perto de áreas úmidas, vasos ou depósitos em Embu das Artes podem indicar locais de abrigo. Mantenha distância e registre se os episódios aumentam após chuva. Não tente pegar os animais com as mãos.",
+    "head": "Investigação de umidade e frestas",
+    "body": "Informe sobre infiltrações, objetos apoiados no solo e passagens entre o quintal e a residência. A prevenção pode envolver correções de umidade e vedação adequada.",
+    "q": "A dedetização substitui o reparo de infiltração?",
+    "a": "Não. O reparo da umidade deve ser realizado separadamente quando necessário."
+  },
+  "cotia/baratas": {
+    "intro": "Em Cotia, uma casa com cozinha integrada à varanda gourmet pode apresentar baratas tanto em áreas internas quanto externas. Registre se os insetos aparecem próximos a equipamentos, ralos, armários ou pontos de descarte. A comparação dos horários e locais ajuda a diferenciar entradas ocasionais de possíveis abrigos internos.",
+    "head": "Inspeção de cozinha e varanda gourmet",
+    "body": "Informe onde ficam alimentos, bebidas, resíduos e eletrodomésticos. A preparação deve proteger utensílios e superfícies de preparo, e a avaliação precisa identificar os pontos de abrigo antes de definir o tratamento.",
+    "q": "A varanda externa precisa ser incluída?",
+    "a": "Quando existem sinais ou possíveis acessos relacionados à ocorrência, ela deve ser considerada na inspeção."
+  },
+  "cotia/ratos": {
+    "intro": "Em uma propriedade de Cotia com garagem, jardim e depósito, sinais de roedores podem surgir longe do interior da casa. Registre onde aparecem marcas, ruídos ou danos e evite contato com dejetos. A investigação deve considerar os caminhos entre áreas externas e internas.",
+    "head": "Avaliação de acessos em imóveis maiores",
+    "body": "Descreva portões, depósitos, locais de ração e áreas de armazenamento. O plano deve combinar monitoramento e exclusão de entradas, evitando o uso improvisado de iscas.",
+    "q": "É preciso tratar toda a propriedade?",
+    "a": "Não necessariamente. A abrangência depende dos sinais e dos trajetos identificados durante a avaliação."
+  },
+  "cotia/cupins": {
+    "intro": "Em Cotia, decks, pergolados e móveis de madeira expostos ao tempo podem apresentar sinais que se confundem com desgaste natural. Fotografe grânulos, túneis ou asas antes de restaurar as peças. A inspeção deve diferenciar cupins de danos por umidade ou envelhecimento.",
+    "head": "Madeira em áreas externas e cobertas",
+    "body": "Informe se as peças estão em contato com o solo e se há sinais em estruturas internas. A identificação da espécie orienta o tratamento. Componentes com função estrutural e perda de resistência exigem avaliação especializada.",
+    "q": "O tratamento do deck protege toda a casa?",
+    "a": "Não. A avaliação deve determinar se existem focos relacionados ou independentes em outras áreas."
+  },
+  "cotia/formigas": {
+    "intro": "Uma trilha de formigas atravessando a varanda e entrando na cozinha de uma casa em Cotia oferece pistas sobre a rota dos insetos. Observe se aparecem em vasos, juntas do piso ou pontos de água. A presença em área externa não exige, por si só, tratamento generalizado.",
+    "head": "Controle direcionado às rotas ativas",
+    "body": "Informe os locais de entrada e os pontos onde os insetos buscam alimento ou água. A espécie e os abrigos identificados devem orientar o plano, evitando aplicações indiscriminadas no jardim.",
+    "q": "É necessário tratar todo o jardim?",
+    "a": "Não. A intervenção deve ser proporcional ao problema identificado e às rotas relacionadas à ocorrência."
+  },
+  "cotia/escorpioes": {
+    "intro": "Se um escorpião aparecer em Cotia junto a lenha, telhas ou materiais de manutenção, afaste pessoas e animais e não tente capturá-lo. Em caso de picada, procure atendimento médico imediatamente. Registre o ponto exato para orientar a inspeção.",
+    "head": "Prevenção em áreas de armazenamento externo",
+    "body": "Informe se há materiais empilhados, frestas ou locais pouco movimentados. A avaliação deve orientar redução segura de abrigos e vedação adequada, sem prometer proteção absoluta por aplicação química.",
+    "q": "Posso reorganizar a lenha antes da visita?",
+    "a": "Evite movimentar materiais suspeitos sem orientação quando houver risco de contato."
+  },
+  "cotia/aranhas": {
+    "intro": "Em Cotia, áreas ajardinadas e depósitos externos podem abrigar aranhas sem que isso represente uma infestação dentro da residência. Registre se os avistamentos também ocorrem em quartos, garagens ou áreas de serviço. Não tente capturar os animais com as mãos.",
+    "head": "Investigação de transição entre jardim e casa",
+    "body": "A inspeção deve considerar pontos de entrada, objetos armazenados e locais pouco movimentados. As medidas devem ser proporcionais ao risco e às condições observadas.",
+    "q": "Toda aranha no jardim precisa ser eliminada?",
+    "a": "Não. A presença externa deve ser avaliada no contexto do risco e da recorrência."
+  },
+  "cotia/pulgas": {
+    "intro": "Em Cotia, cães que passam parte do dia no quintal e parte dentro da casa podem levar pulgas para tapetes, camas e estofados. Registre os locais de repouso e os pontos onde os insetos foram observados. A coceira isolada não confirma a espécie.",
+    "head": "Planejamento dos ambientes usados pelos pets",
+    "body": "Combine o acompanhamento veterinário com a avaliação ambiental. Informe as áreas frequentadas pelos animais e solicite orientação antes de mover tecidos ou camas.",
+    "q": "Tratar apenas o animal resolve?",
+    "a": "Não necessariamente. O ambiente pode conter estágios do inseto e precisa ser avaliado quando houver sinais."
+  },
+  "cotia/carrapatos": {
+    "intro": "Carrapatos encontrados em áreas de descanso de cães em Cotia exigem investigação do animal e do ambiente. Registre se aparecem no canil, no gramado, em muros ou dentro da residência. A origem não deve ser atribuída automaticamente a áreas externas.",
+    "head": "Avaliação de circulação dos animais",
+    "body": "Informe onde os pets passam o dia e a noite e consulte o veterinário sobre os cuidados necessários. A avaliação ambiental deve focar os locais com sinais e condições favoráveis.",
+    "q": "Preciso tratar o gramado inteiro?",
+    "a": "Não necessariamente. A extensão depende dos focos e da circulação dos animais."
+  },
+  "cotia/percevejos": {
+    "intro": "Em uma residência de Cotia com quartos de hóspedes ou móveis trazidos de outro imóvel, sinais junto a colchões e cabeceiras precisam ser preservados. Manchas na pele não confirmam percevejos. Registre os móveis e objetos envolvidos.",
+    "head": "Inspeção de dormitórios e estofados",
+    "body": "Informe a movimentação recente de móveis, bagagens e roupas. Evite transportar itens suspeitos para outros cômodos antes de receber orientação.",
+    "q": "Posso levar o colchão para a garagem?",
+    "a": "Não é recomendado sem orientação, pois o deslocamento pode espalhar insetos."
+  },
+  "cotia/mosquitos": {
+    "intro": "Em Cotia, jardins amplos, calhas, recipientes e áreas de lazer podem acumular água depois da chuva. A presença de mosquitos perto da casa não identifica automaticamente a origem. Verifique apenas pontos seguros e acessíveis.",
+    "head": "Prevenção em jardins e áreas de lazer",
+    "body": "Elimine água parada de recipientes, mantenha reservatórios protegidos e encaminhe problemas de drenagem à manutenção. Não acesse telhados ou estruturas elevadas sem segurança.",
+    "q": "Uma piscina exige tratamento contra mosquitos?",
+    "a": "Piscinas bem mantidas não devem ser tratadas de forma improvisada. A avaliação deve considerar pontos de água parada e manutenção adequada."
+  },
+  "cotia/moscas": {
+    "intro": "Em uma casa de Cotia com churrasqueira e refeições frequentes ao ar livre, moscas podem se concentrar perto de resíduos, alimentos ou recipientes dos pets. Observe os horários de maior atividade e se o problema continua após a limpeza.",
+    "head": "Manejo das fontes de atração",
+    "body": "Proteja alimentos, mantenha resíduos fechados e informe onde ocorre a maior concentração de insetos. A investigação deve diferenciar entrada externa de fontes internas de proliferação.",
+    "q": "Telas resolvem sozinhas?",
+    "a": "Podem ajudar a reduzir a entrada, mas não eliminam fontes de proliferação que estejam presentes."
+  },
+  "cotia/tracas": {
+    "intro": "Em Cotia, armários de roupas, despensas e depósitos podem apresentar insetos diferentes conhecidos como traças. Registre o material afetado e a localização dos sinais antes de aplicar qualquer produto. A identificação é necessária para escolher a medida correta.",
+    "head": "Conservação de tecidos e alimentos armazenados",
+    "body": "Informe as condições de armazenamento, umidade e tempo de permanência dos itens. Não aplique produtos químicos diretamente em roupas ou alimentos.",
+    "q": "É preciso descartar tudo que estava guardado?",
+    "a": "Não automaticamente. A extensão dos danos e a identificação do inseto orientam o destino dos itens."
+  },
+  "cotia/brocas": {
+    "intro": "Móveis rústicos, portas ou estruturas de madeira em Cotia podem apresentar pequenos furos e pó. Observe se o resíduo reaparece e fotografe os sinais antes de restaurar. Furos antigos não comprovam atividade recente.",
+    "head": "Inspeção de peças internas e externas",
+    "body": "Informe se as peças ficam expostas à umidade ou ao tempo e se possuem função estrutural. A avaliação deve diferenciar brocas, cupins e outros danos.",
+    "q": "Verniz impede a continuidade do problema?",
+    "a": "Não há garantia. O acabamento pode ocultar sinais sem alcançar insetos no interior da madeira."
+  },
+  "cotia/lacraias": {
+    "intro": "Lacraias encontradas perto de jardins, garagens ou áreas úmidas de uma propriedade em Cotia podem estar relacionadas a condições de abrigo e umidade. Mantenha distância e registre onde aparecem com mais frequência.",
+    "head": "Prevenção em áreas úmidas e externas",
+    "body": "Informe infiltrações, pontos de drenagem e materiais apoiados no solo. A inspeção pode orientar vedação e redução de abrigos, enquanto reparos de manutenção devem ser realizados separadamente.",
+    "q": "É necessário retirar toda a vegetação?",
+    "a": "Não. A prevenção deve ser direcionada às condições específicas de abrigo e acesso."
   }
 };
 const expansion=[];
