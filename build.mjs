@@ -946,6 +946,104 @@ const individualEditorial={
     "body": "Informe sobre pontos que permanecem úmidos, vazamentos e materiais apoiados diretamente no piso. A prevenção pode envolver correção de umidade, redução de abrigos e vedação adequada. A inspeção não substitui reparos necessários no imóvel.",
     "q": "Devo remover todos os vasos do quintal?",
     "a": "Não necessariamente. A avaliação deve identificar condições específicas de abrigo e orientar mudanças proporcionais, sem manipular locais suspeitos de forma arriscada."
+  },
+  "interlagos/baratas": {
+    "intro": "Uma barata encontrada na garagem de uma casa em Interlagos após a abertura do portão pode ter vindo do exterior. Já insetos pequenos observados repetidamente perto da pia justificam investigar abrigos internos. Ao solicitar a avaliação, diferencie esses episódios e informe se a garagem se comunica diretamente com a cozinha ou com uma despensa.",
+    "head": "Da entrada de veículos à despensa",
+    "body": "Mostre os locais onde ficam caixas, sacos de lixo e alimentos de animais. Registre também possíveis passagens sob as portas e os horários de maior atividade. O profissional poderá distinguir as medidas de prevenção no perímetro daquelas necessárias dentro do imóvel, sem aplicar produtos indiscriminadamente.",
+    "q": "A visita precisa incluir a garagem?",
+    "a": "Quando os avistamentos se concentram nesse ambiente ou existem sinais de passagem para a residência, vale incluí-lo na inspeção. A necessidade de tratamento será definida a partir dos achados."
+  },
+  "interlagos/ratos": {
+    "intro": "Marcas em embalagens guardadas junto a uma garagem em Interlagos podem ser o primeiro indício de atividade de roedores. Se houver um jardim conectado ao imóvel, relate também buracos suspeitos, ruídos e danos observados nas entradas. Não toque em animais mortos ou dejetos nem faça varrição a seco desses resíduos.",
+    "head": "Perímetro e armazenamento",
+    "body": "Informe quais compartimentos dão acesso ao exterior e onde alimentos, sementes e rações são armazenados. A estratégia de desratização deve considerar monitoramento, vedação e segurança de moradores, animais domésticos e fauna que circula fora da residência. Evite distribuir iscas sem orientação.",
+    "q": "Fechar uma abertura resolve imediatamente?",
+    "a": "A vedação ajuda na prevenção, mas deve ser planejada considerando a atividade existente, para não aprisionar animais dentro do imóvel."
+  },
+  "interlagos/cupins": {
+    "intro": "Em uma propriedade de Interlagos com deck, pergolado ou outras peças externas de madeira, o desgaste pela exposição ao tempo pode ser confundido com ataque de cupins. Resíduos granulados, túneis de terra e asas descartadas devem ser registrados antes de lixar ou pintar as superfícies. Cada sinal fornece pistas diferentes para a identificação.",
+    "head": "Madeira exposta e contato com o terreno",
+    "body": "Descreva as peças atingidas e a proximidade com o solo, o jardim e os elementos de madeira internos. Se uma estrutura apresentar perda de resistência, interrompa seu uso quando necessário e procure avaliação especializada da integridade. A descupinização não substitui reparos estruturais.",
+    "q": "O tratamento de um deck protege os móveis internos?",
+    "a": "Não há garantia. A inspeção deve determinar a espécie envolvida, a extensão dos focos e a existência de ocorrências independentes."
+  },
+  "interlagos/formigas": {
+    "intro": "Quando formigas chegam à mesa de uma varanda em Interlagos durante refeições ao ar livre, observe se o trajeto começa em vasos, juntas do piso ou no interior da construção. Retirar os restos de alimentos ajuda a reduzir a atração, mas uma trilha que reaparece pode justificar investigação mais detalhada.",
+    "head": "Uso do jardim e das áreas de convivência",
+    "body": "Relate se existem vasos próximos às portas, plantas com atividade intensa de insetos e recipientes utilizados para alimentar animais. O planejamento deve distinguir o manejo ambiental externo do controle de focos que alcançam a residência. Preserve áreas frequentadas por crianças e pets de aplicações improvisadas.",
+    "q": "É preciso eliminar formigas de toda a área verde?",
+    "a": "Não. A existência de formigas no jardim não exige, por si só, tratamento generalizado. A avaliação considera o problema concreto e a espécie."
+  },
+  "interlagos/escorpioes": {
+    "intro": "Um escorpião avistado perto de uma pilha de materiais ou de um acesso à garagem em Interlagos deve ser tratado como situação de risco. Afaste pessoas e animais, não tente manuseá-lo e procure atendimento médico imediatamente em caso de picada. A inspeção posterior precisa investigar as condições que permitem sua entrada ou abrigo.",
+    "head": "Segurança nos limites da propriedade",
+    "body": "Informe se há materiais de construção acumulados, frestas em muros e objetos pouco movimentados. Evite revolver esses locais por conta própria. O plano de prevenção pode incluir redução de abrigos, vedação apropriada e controle de insetos que servem de alimento, sem prometer proteção absoluta por pulverização.",
+    "q": "O que fazer com o jardim antes da visita?",
+    "a": "Não é necessário desmontar ou revirar áreas suspeitas para preparar a avaliação. Mantenha o acesso restrito e aguarde orientação profissional."
+  },
+  "interlagos/aranhas": {
+    "intro": "Em Interlagos, uma teia entre plantas do jardim e uma aranha encontrada dentro de um armário de garagem representam situações que merecem avaliações diferentes. Registre os pontos de ocorrência sem aproximar as mãos. A existência de aranhas em áreas verdes não indica automaticamente necessidade de aplicação química.",
+    "head": "Convivência com áreas externas",
+    "body": "Mostre ao responsável pela inspeção as entradas para a residência, os abrigos em depósitos e os pontos onde os avistamentos se repetem. A estratégia deve considerar a exposição humana e medidas proporcionais de prevenção, preservando a fauna quando possível. Em caso de acidente, procure atendimento médico.",
+    "q": "Toda aranha encontrada dentro da casa é perigosa?",
+    "a": "Não. A identificação não deve ser baseada somente na aparência ou no local do avistamento. Evite contato e solicite orientação quando houver risco."
+  },
+  "interlagos/pulgas": {
+    "intro": "Em um imóvel de Interlagos onde cães alternam entre o jardim, a varanda e a sala, a investigação de pulgas precisa acompanhar os locais reais de repouso dos animais. Pequenos insetos saltadores observados no tapete ou na cama do pet constituem indícios que precisam ser confirmados, não um diagnóstico baseado somente em coceira.",
+    "head": "Planejamento da circulação dos animais",
+    "body": "Informe quais superfícies são utilizadas durante o dia e à noite e se os animais recebem cuidados veterinários. Combine a preparação dos tecidos e ambientes com o profissional responsável. Não aplique produtos ambientais diretamente nos pets e respeite as condições de reentrada.",
+    "q": "O gramado inteiro precisa receber tratamento?",
+    "a": "Não necessariamente. A avaliação deve localizar áreas relevantes de exposição e repouso, evitando intervenções indiscriminadas no jardim."
+  },
+  "interlagos/carrapatos": {
+    "intro": "Carrapatos encontrados nas proximidades de um abrigo de cães em Interlagos justificam atenção aos animais e aos ambientes frequentados por eles. Relate onde foram vistos: canil, muro, piso da varanda ou áreas internas. Evite concluir que todos os insetos vieram do jardim ou de um terreno vizinho sem investigação.",
+    "head": "Integração entre perímetro e cuidados veterinários",
+    "body": "A inspeção ambiental deve considerar locais protegidos, frestas e pontos de descanso dos pets. Informe a existência de áreas verdes e os trajetos de circulação dos animais. O veterinário é responsável pelo tratamento dos pets; a intervenção ambiental deve ser planejada separadamente.",
+    "q": "Devo investigar sintomas em pessoas expostas?",
+    "a": "Sim. Caso surjam febre, mal-estar ou outros sintomas após contato com carrapatos, procure assistência médica e informe a exposição."
+  },
+  "interlagos/percevejos": {
+    "intro": "Em uma residência de Interlagos utilizada para receber familiares ou visitantes, a suspeita de percevejos pode surgir após notar manchas escuras junto à cabeceira ou insetos nas costuras de um sofá-cama. A origem não deve ser atribuída a uma pessoa específica. Picadas isoladas não confirmam a identificação.",
+    "head": "Quartos de hóspedes e móveis compartilhados",
+    "body": "Informe quais dormitórios e estofados foram utilizados e se algum item foi deslocado recentemente. Evite levar colchões para a garagem ou varanda para tentar eliminar o problema. A preparação deve preservar os vestígios e reduzir a dispersão durante a inspeção.",
+    "q": "Expor o colchão ao sol resolve a infestação?",
+    "a": "Não é uma solução confiável. A avaliação profissional deve estabelecer o alcance dos focos e a estratégia apropriada."
+  },
+  "interlagos/mosquitos": {
+    "intro": "Em Interlagos, a presença de um jardim, de uma garagem descoberta ou de uma área de lazer torna útil verificar recipientes que acumulam água dentro da propriedade. A proximidade de corpos d'água não permite atribuir automaticamente a eles a origem dos mosquitos observados em casa. Investigue primeiro os pontos acessíveis e seguros.",
+    "head": "Manutenção de áreas de lazer e drenagem",
+    "body": "Verifique pratos de vasos, brinquedos, coberturas e recipientes esquecidos depois da chuva. Piscinas e sistemas de circulação de água precisam de manutenção apropriada, sem improvisos químicos. Comunique calhas inacessíveis e outros pontos que dependam de profissionais de manutenção.",
+    "q": "Uma aplicação contra mosquitos adultos substitui o cuidado com a água?",
+    "a": "Não. A redução dos criadouros é fundamental para prevenir novas gerações. A intervenção deve considerar a origem e as condições de cada ambiente."
+  },
+  "interlagos/moscas": {
+    "intro": "Em uma casa de Interlagos com churrasqueira ou espaço de refeições ao ar livre, a atividade de moscas pode aumentar durante o preparo de alimentos ou quando resíduos permanecem expostos. Observe se o problema continua após a limpeza e se há concentração junto aos recipientes de lixo, à área dos animais ou às entradas da casa.",
+    "head": "Organização após o uso da área de lazer",
+    "body": "Proteja os alimentos, recolha restos e mantenha recipientes fechados até a retirada. Informe se há locais de armazenamento de resíduos próximos à cozinha. A investigação deve distinguir atração temporária de fontes persistentes e orientar medidas físicas sem contaminar utensílios.",
+    "q": "É possível usar a churrasqueira após o serviço?",
+    "a": "O responsável técnico deve informar quais áreas precisam ser isoladas e quando podem voltar a ser utilizadas, conforme o método adotado."
+  },
+  "interlagos/tracas": {
+    "intro": "Capas de móveis, tecidos guardados e alimentos secos em uma propriedade de Interlagos podem apresentar vestígios atribuídos a traças, mas não devem ser tratados como um único foco. Identifique qual material foi atingido e se os sinais surgem em um depósito externo, armário de roupas ou despensa.",
+    "head": "Conservação de itens sazonais",
+    "body": "Informe como os objetos são armazenados quando não estão em uso e se as embalagens permanecem fechadas. Registre condições de ventilação e umidade sem presumir que sejam a causa. Evite aplicar produtos diretamente sobre alimentos ou tecidos; a inspeção orientará a preparação específica.",
+    "q": "É necessário descartar todas as capas e roupas guardadas?",
+    "a": "Não automaticamente. A identificação do inseto e a extensão dos danos ajudam a determinar quais itens precisam de cuidados."
+  },
+  "interlagos/brocas": {
+    "intro": "Uma mesa de jardim ou um móvel de varanda em Interlagos pode apresentar orifícios sem que exista atividade atual de brocas. O resíduo recente, a repetição dos sinais e as características da madeira ajudam a diferenciar danos antigos de uma possível infestação. Fotografe os vestígios antes de realizar restauração.",
+    "head": "Inspeção de móveis expostos ao tempo",
+    "body": "Informe se a peça recebeu verniz, se permanece protegida da chuva e se pode ser movimentada sem risco. A avaliação de insetos xilófagos não substitui a análise de resistência de componentes estruturais. Preserve os sinais até que o profissional possa examiná-los.",
+    "q": "Lixar a superfície elimina o foco?",
+    "a": "Não há como garantir. O lixamento pode ocultar sinais sem alcançar os insetos presentes no interior da madeira."
+  },
+  "interlagos/lacraias": {
+    "intro": "Lacraias avistadas perto de uma garagem, de vasos ou de uma área de lazer em Interlagos merecem investigação das condições de abrigo e umidade. Mantenha distância e não coloque as mãos sob objetos para procurar outros animais. Informe se os episódios também acontecem dentro da construção.",
+    "head": "Transição entre jardim e residência",
+    "body": "A avaliação deve considerar frestas, objetos apoiados no solo, pontos de água e locais protegidos da movimentação. Organize com o responsável pelo imóvel a correção de vazamentos ou problemas de drenagem que forem identificados. Medidas ambientais são parte da prevenção, sem substituir manutenção necessária.",
+    "q": "É preciso retirar toda a vegetação?",
+    "a": "Não. O objetivo é identificar abrigos e acessos relacionados ao problema, adotando medidas proporcionais e seguras."
   }
 };
 const expansion=[];
