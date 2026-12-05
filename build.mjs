@@ -554,6 +554,104 @@ const individualEditorial={
     "body": "A inspeção deve considerar frestas, pontos de umidade e materiais acumulados. Se o problema envolve instalações hidráulicas ou infiltração, informe o responsável pelo imóvel para organizar a correção correspondente. O controle ambiental não substitui a manutenção.",
     "q": "A aplicação de produto elimina a causa?",
     "a": "Não necessariamente. Reduzir abrigos e umidade é parte importante da prevenção de novos avistamentos."
+  },
+  "moema/baratas": {
+    "intro": "Em um apartamento de Moema, a ocorrência de baratas em armários da cozinha pode ter origem dentro da unidade ou em espaços compartilhados do prédio. Anote o cômodo, o horário e o tamanho aproximado dos insetos. Um pequeno foco atrás de um equipamento não exige necessariamente o mesmo plano de uma ocorrência em diversos andares.",
+    "head": "O que conversar com o síndico",
+    "body": "Se houver relatos de outras unidades, organize o acesso às instalações comuns com a administração. A avaliação privativa precisa respeitar as regras do condomínio e identificar abrigos acessíveis sem intervenções improvisadas em shafts.",
+    "q": "Preciso sair do apartamento?",
+    "a": "A orientação de reentrada depende do método definido e deve ser dada pelo responsável técnico antes da execução."
+  },
+  "moema/ratos": {
+    "intro": "Em um condomínio de Moema, ruídos na garagem ou no forro e marcas em embalagens podem levar à suspeita de roedores. O ponto de passagem pode pertencer a uma área comum, enquanto o dano aparece dentro da unidade. Comunique o problema à administração e evite manipular fezes ou animais.",
+    "head": "Inspeção compartilhada",
+    "body": "Diferencie os locais sob responsabilidade do morador daqueles administrados pelo condomínio. Informe sobre portas de garagem, depósitos e entradas de prestadores. O controle deve contemplar prevenção de novas entradas e acompanhamento, sem iscas improvisadas.",
+    "q": "Quem solicita a visita?",
+    "a": "O morador pode solicitar avaliação de sua unidade; a investigação das áreas comuns deve ser coordenada com quem administra o prédio."
+  },
+  "moema/cupins": {
+    "intro": "Ao notar grânulos sob um armário planejado de um apartamento em Moema, preserve o vestígio para a identificação. Um móvel pode apresentar sinais mesmo sem danos visíveis na parede, mas não é possível determinar a extensão apenas pela aparência externa.",
+    "head": "Descupinização sem intervenções desnecessárias",
+    "body": "Mostre quais peças são fixas, onde existem batentes afetados e se a atividade é observada em outros ambientes. Antes de qualquer retirada de acabamento, confirme com o profissional a necessidade de acesso. Se houver suspeita de comprometimento estrutural, solicite avaliação especializada.",
+    "q": "Todos os armários precisam receber tratamento?",
+    "a": "A identificação da espécie e a localização dos focos determinam a extensão da intervenção; não é necessário presumir que todas as peças estão afetadas."
+  },
+  "moema/formigas": {
+    "intro": "Formigas que percorrem a bancada de uma cozinha em Moema podem seguir rotas através de juntas, armários ou conduítes. Registre os trajetos sem pulverizar produtos sobre utensílios. É útil saber se a atividade ocorre após o preparo das refeições ou mesmo com a bancada limpa.",
+    "head": "Trajetos entre ambientes",
+    "body": "Caso a trilha atravesse paredes ou apareça em unidades diferentes, a administração pode ajudar a investigar espaços compartilhados. A prevenção inclui guardar alimentos e reduzir resíduos, enquanto o tratamento é definido após reconhecimento dos focos.",
+    "q": "A formiga que encontro na pia tem ninho ali?",
+    "a": "Não necessariamente. O local de alimentação pode estar distante do abrigo."
+  },
+  "moema/escorpioes": {
+    "intro": "Um escorpião avistado na garagem de um edifício em Moema deve ser comunicado à administração. Mantenha distância e não tente remover o animal com as mãos. Se houver picada, procure assistência médica imediatamente. A avaliação do ambiente deve considerar acessos e condições de abrigo.",
+    "head": "Responsabilidade pelas áreas coletivas",
+    "body": "Verifique com o síndico quais áreas podem ser inspecionadas, incluindo depósitos e locais com materiais acumulados. A redução de abrigos e a vedação adequada são componentes importantes da prevenção; produtos isolados não garantem proteção.",
+    "q": "A inspeção deve ficar restrita à unidade?",
+    "a": "Quando o avistamento acontece em espaços coletivos, o planejamento deve incluir a administração e os ambientes pertinentes."
+  },
+  "moema/aranhas": {
+    "intro": "Em uma varanda ou garagem de Moema, a presença de teias não significa automaticamente uma infestação perigosa. Evite tocar em animais desconhecidos e descreva a frequência dos avistamentos. A investigação deve distinguir ocorrência isolada de abrigos recorrentes.",
+    "head": "Onde observar com segurança",
+    "body": "Informe sobre móveis pouco movimentados, caixas e pontos de acesso às áreas externas. A inspeção profissional pode orientar a redução de abrigos e de insetos que servem de alimento. Em caso de acidente, busque atendimento médico.",
+    "q": "É possível saber a espécie pela cor?",
+    "a": "A cor isolada não é suficiente para uma identificação segura. Não se aproxime para tentar confirmar a espécie."
+  },
+  "moema/pulgas": {
+    "intro": "Em um apartamento de Moema com cães ou gatos, a presença de pequenos insetos saltadores perto do sofá ou da cama do animal merece investigação. O problema ambiental pode persistir mesmo quando o pet recebe cuidados veterinários. Registre onde o inseto é observado, sem presumir a origem.",
+    "head": "Planejamento com animais domésticos",
+    "body": "Combine com o veterinário as medidas apropriadas aos pets e com o responsável pelo controle ambiental as orientações de preparação. Informe o tipo de piso, os tecidos presentes e a possibilidade de afastar temporariamente os animais.",
+    "q": "Devo usar o mesmo produto no animal e no apartamento?",
+    "a": "Não. Produtos ambientais não devem ser aplicados em animais; siga a orientação veterinária."
+  },
+  "moema/carrapatos": {
+    "intro": "Se um morador de Moema percebe carrapatos próximos ao abrigo de um animal, registre se os avistamentos também ocorrem em rodapés e locais de circulação. Mesmo em um apartamento, o levantamento dos ambientes frequentados pelo pet ajuda a delimitar o foco.",
+    "head": "Cuidados com a circulação no condomínio",
+    "body": "Informe quais áreas privativas e coletivas o animal costuma frequentar, sem presumir que a infestação está nas áreas comuns. A avaliação ambiental complementa os cuidados veterinários e deve respeitar as regras de acesso ao prédio.",
+    "q": "O controle do ambiente substitui o veterinário?",
+    "a": "Não. As medidas destinadas ao animal são definidas por profissional veterinário. Se houver sintomas humanos após exposição, procure assistência médica."
+  },
+  "moema/percevejos": {
+    "intro": "Após uma viagem ou mudança de apartamento em Moema, manchas escuras junto à cabeceira e insetos nas costuras do colchão podem levantar suspeita de percevejos. A presença de picadas, por si só, não confirma a infestação. Evite mover a cama para outra unidade ou corredor.",
+    "head": "Preparação sem espalhar os focos",
+    "body": "Informe quais dormitórios foram utilizados e se houve circulação de bagagens ou móveis. Solicite instruções específicas antes de transportar roupas ou descartar objetos. A avaliação deve estabelecer quais áreas estão afetadas e se será preciso acompanhamento.",
+    "q": "Posso levar o colchão pelo elevador antes da avaliação?",
+    "a": "Evite fazê-lo sem orientação, pois o transporte de itens suspeitos pode dispersar insetos."
+  },
+  "moema/mosquitos": {
+    "intro": "Mosquitos observados em uma varanda de Moema podem estar associados a criadouros próximos ou a pontos externos à unidade. Verifique pratos de vasos e recipientes acessíveis com segurança, sem subir em locais elevados. O local onde os adultos aparecem não identifica necessariamente a origem.",
+    "head": "Coordenação de manutenção",
+    "body": "Se houver suspeita de água acumulada em área técnica, cobertura ou jardim coletivo, comunique o responsável pela manutenção. A redução de criadouros é fundamental e não deve depender somente de medidas contra mosquitos adultos.",
+    "q": "O condomínio precisa participar?",
+    "a": "Quando o ponto suspeito está fora da unidade, a administração precisa organizar o acesso e as medidas de manutenção."
+  },
+  "moema/moscas": {
+    "intro": "Em um apartamento de Moema, moscas frequentes perto de uma janela podem indicar entrada externa; atividade junto a resíduos da cozinha pode sugerir uma fonte interna. Registre onde e quando a ocorrência aumenta e observe o acondicionamento do lixo.",
+    "head": "Investigação das fontes",
+    "body": "Se os avistamentos coincidem com a coleta de resíduos do edifício, comunique a administração para avaliar a rotina compartilhada. Proteja alimentos e não aplique produtos químicos diretamente sobre superfícies de preparo.",
+    "q": "Fechar as janelas basta?",
+    "a": "A exclusão de acessos pode ajudar, mas o controle depende de identificar se existe uma fonte interna ou externa."
+  },
+  "moema/tracas": {
+    "intro": "Ao encontrar pequenos insetos ou danos dentro do guarda-roupa de um apartamento em Moema, identifique quais peças apresentam vestígios. Traças associadas a tecidos exigem avaliação diferente daquelas encontradas em alimentos armazenados.",
+    "head": "Organização dos armários",
+    "body": "Separe os itens suspeitos de maneira orientada, registre condições de armazenamento e informe se há sinais de umidade. Evite aplicar produtos diretamente nas roupas. A inspeção deverá distinguir os materiais afetados e a extensão dos focos.",
+    "q": "É necessário esvaziar todos os armários?",
+    "a": "A preparação deve ser definida conforme os ambientes envolvidos, e não por uma regra universal."
+  },
+  "moema/brocas": {
+    "intro": "Pequenos furos acompanhados de pó em um móvel de Moema podem indicar insetos xilófagos ou sinais antigos. Observe se o resíduo retorna e fotografe a peça antes de lixar ou restaurar a superfície. A identificação orienta o tratamento mais adequado.",
+    "head": "Mobiliário sob medida",
+    "body": "Informe se o móvel pode ser movimentado, se faz parte de um conjunto planejado ou se está integrado a acabamentos. Não desmonte componentes estruturais sem avaliação. A inspeção precisa considerar a possibilidade de acesso às superfícies afetadas.",
+    "q": "Um furo antigo significa atividade atual?",
+    "a": "Não. A presença de orifícios deve ser interpretada junto com outros vestígios e a inspeção da madeira."
+  },
+  "moema/lacraias": {
+    "intro": "Uma lacraia encontrada na lavanderia de um apartamento em Moema deve ser mantida fora do alcance de crianças e pets. Não tente pegá-la. Observe se há umidade persistente junto às paredes, frestas ou objetos acumulados em locais pouco ventilados.",
+    "head": "Manutenção e prevenção",
+    "body": "Se existe infiltração ou problema que ultrapassa a unidade, acione a administração para avaliar as responsabilidades de manutenção. O controle ambiental deve considerar condições de abrigo e entradas possíveis, não apenas o animal encontrado.",
+    "q": "A umidade tem relação com os avistamentos?",
+    "a": "Pode favorecer abrigos. Corrigir a causa da umidade e reduzir acessos são medidas relevantes para prevenção."
   }
 };
 const expansion=[];
