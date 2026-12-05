@@ -1436,6 +1436,104 @@ const individualEditorial={
     "body": "Comunique pontos de infiltração, vazamentos e falhas de drenagem ao responsável pelas instalações. A avaliação ambiental deve identificar acessos e abrigos, coordenando medidas preventivas com os reparos necessários. Não manuseie os animais encontrados.",
     "q": "É suficiente tratar o vestiário se a umidade vem de outro setor?",
     "a": "Não necessariamente. A correção da condição que favorece o abrigo deve integrar o planejamento, mesmo quando depende de manutenção em outra área."
+  },
+  "diadema/baratas": {
+    "intro": "Em uma cozinha de Diadema que prepara refeições para entrega, baratas encontradas na região das embalagens prontas exigem investigação cuidadosa. Anote se os insetos surgem durante a montagem dos pedidos, junto ao estoque de embalagens ou depois da lavagem do piso. A diferença entre esses episódios ajuda a determinar onde procurar abrigos e possíveis acessos.",
+    "head": "Proteção do fluxo de preparo e expedição",
+    "body": "Identifique as bancadas de manipulação, os equipamentos quentes, as caixas de papelão e as áreas de descarte. Combine a inspeção com quem responde pela operação, sem deixar alimentos expostos durante qualquer intervenção. O plano deve prever medidas de prevenção e acompanhamento adequadas à espécie encontrada.",
+    "q": "Posso continuar preparando pedidos durante a aplicação?",
+    "a": "A possibilidade de manter a operação depende do método e das áreas afetadas. O responsável técnico deve definir previamente o isolamento e as condições seguras de retomada."
+  },
+  "diadema/ratos": {
+    "intro": "Em Diadema, uma pequena empresa que mantém mercadorias em um depósito nos fundos pode notar embalagens roídas perto de uma passagem de serviço. Registre se os danos estão concentrados no chão ou também aparecem nas prateleiras superiores. Não manipule fezes, animais mortos ou materiais contaminados sem orientação e não varra os resíduos a seco.",
+    "head": "Investigação entre o estoque e os imóveis vizinhos",
+    "body": "Informe quais paredes, corredores e acessos são compartilhados, distinguindo as áreas sob sua responsabilidade. A desratização precisa considerar o caminho dos animais, a proteção das mercadorias e o monitoramento. Eventuais reparos em limites compartilhados devem ser acertados com os respectivos responsáveis.",
+    "q": "O controle no meu depósito pode depender de outra propriedade?",
+    "a": "Pode, quando a avaliação identifica conexões relevantes. Isso não deve ser presumido sem evidências, nem autoriza acessar imóveis de terceiros sem consentimento."
+  },
+  "diadema/cupins": {
+    "intro": "Uma porta de madeira próxima à entrada de uma casa em Diadema pode apresentar resíduos após uma temporada de umidade ou uma reforma. É importante diferenciar deterioração por água de sinais de insetos xilófagos. Fotografe a região afetada, observe a presença de túneis ou grânulos e preserve os vestígios até a identificação.",
+    "head": "Avaliação da madeira e das condições da construção",
+    "body": "Descreva se a porta está próxima ao piso, se existe infiltração e se há sinais em outros batentes. A descupinização deve ser definida pela espécie e pelo alcance dos focos. Se houver madeira de sustentação danificada, a avaliação da resistência da estrutura deve ser conduzida por profissional habilitado.",
+    "q": "Trocar o batente resolve definitivamente?",
+    "a": "Não é possível garantir. A substituição de uma peça não elimina automaticamente outros focos que possam existir no imóvel."
+  },
+  "diadema/formigas": {
+    "intro": "Em um imóvel de Diadema com cozinha próxima à área de lavagem, formigas podem aparecer junto a recipientes de açúcar pela manhã e perto da torneira em outros horários. Registrar essas diferenças ajuda a identificar os recursos procurados e os trajetos percorridos. Evite interromper a trilha com produtos improvisados antes de conhecer a espécie.",
+    "head": "Observação dos trajetos e da disponibilidade de água",
+    "body": "Informe onde os insetos entram e quais locais apresentam atividade recorrente. Proteja os alimentos, limpe resíduos e relate vazamentos que possam favorecer a presença de insetos. A avaliação deve distinguir os pontos de passagem dos possíveis abrigos.",
+    "q": "A presença de formigas perto da água muda a inspeção?",
+    "a": "Sim, pode ajudar a direcionar a investigação das condições ambientais. A espécie e a distribuição das trilhas continuam sendo necessárias para definir o controle."
+  },
+  "diadema/escorpioes": {
+    "intro": "Se um escorpião for avistado perto de uma passagem estreita entre construções em Diadema, mantenha crianças, animais e moradores afastados. Não tente retirá-lo com as mãos nem movimente materiais próximos sem orientação. Em caso de picada, procure atendimento médico imediatamente. O registro do ponto de ocorrência ajuda a investigação posterior.",
+    "head": "Proteção dos acessos e limites do imóvel",
+    "body": "Informe se a passagem possui materiais acumulados, frestas ou aberturas que se comunicam com outros espaços. A avaliação deve orientar redução segura de abrigos, vedação e controle das condições favoráveis. Quando houver área compartilhada, coordene os reparos com seus responsáveis.",
+    "q": "Dedetizar apenas o ponto em que apareceu o escorpião é suficiente?",
+    "a": "Não há garantia. A prevenção depende de identificar abrigos, acessos e fontes de alimento relevantes. Aplicações isoladas não asseguram proteção absoluta."
+  },
+  "diadema/aranhas": {
+    "intro": "Em Diadema, uma aranha descoberta atrás de ferramentas guardadas em uma área coberta deve ser abordada sem contato direto. Informe se o episódio ocorreu durante uma limpeza, retirada de objetos ou uso habitual do espaço. Uma ocorrência isolada não confirma infestação e a aparência não permite identificação segura por pessoas sem treinamento.",
+    "head": "Inspeção de ferramentas e materiais armazenados",
+    "body": "Descreva quais objetos permanecem pouco movimentados e onde existem aberturas para áreas externas. A avaliação pode orientar reorganização segura, redução de abrigos e controle de insetos associados. Não tente capturar o animal; em caso de acidente, procure atendimento médico.",
+    "q": "Posso usar o depósito normalmente antes da avaliação?",
+    "a": "Evite mexer no ponto suspeito enquanto houver risco de contato. A restrição deve ser proporcional ao local e às condições observadas."
+  },
+  "diadema/pulgas": {
+    "intro": "Uma residência de Diadema em que os animais descansam na área coberta e entram nos quartos à noite pode apresentar sinais suspeitos de pulgas em superfícies diferentes. Registre onde pequenos insetos saltadores foram observados e quais tecidos são utilizados pelos pets. Coceira em pessoas não comprova a espécie.",
+    "head": "Planejamento dos locais de repouso",
+    "body": "Descreva a circulação dos animais e combine as orientações ambientais com o acompanhamento veterinário. Antes de transferir camas, cobertores ou tapetes, solicite instruções para evitar espalhar possíveis focos. Produtos ambientais não devem ser usados diretamente nos pets.",
+    "q": "Lavar a caminha do animal resolve sozinho?",
+    "a": "Pode contribuir para a higiene, mas a necessidade de outras medidas depende da identificação e da extensão da ocorrência."
+  },
+  "diadema/carrapatos": {
+    "intro": "Em uma casa de Diadema onde cães utilizam um corredor lateral para chegar à área de descanso, carrapatos encontrados junto aos rodapés precisam ser registrados por ambiente. O fato de o animal circular pela rua não comprova onde ocorreu a exposição. A investigação deve considerar os sinais no pet e os locais que ele frequenta.",
+    "head": "Coordenação entre avaliação ambiental e veterinária",
+    "body": "Informe a disposição das áreas cobertas e descobertas e a localização dos objetos de repouso. O veterinário deve orientar os cuidados do animal, enquanto o responsável técnico avalia a intervenção no imóvel. Pessoas com sintomas após exposição a carrapatos devem procurar assistência médica.",
+    "q": "É necessário tratar todas as áreas usadas pelo cão?",
+    "a": "A extensão depende dos vestígios e das condições de cada espaço. Uma avaliação direcionada evita intervenções indiscriminadas."
+  },
+  "diadema/percevejos": {
+    "intro": "Em Diadema, a reorganização de uma residência com quartos compartilhados pode revelar manchas escuras e pequenos insetos nas junções das camas. Registre quais móveis apresentam os sinais e se foram deslocados entre os dormitórios. Marcas na pele não bastam para confirmar percevejos, e a ocorrência não deve ser atribuída a um morador sem evidência.",
+    "head": "Preparação quando os quartos são compartilhados",
+    "body": "Combine com os ocupantes a disponibilidade dos cômodos e a identificação dos objetos de uso comum. Evite transportar colchões, roupas ou estofados para outra residência sem orientação. A inspeção deve definir os focos, o método e o acompanhamento necessário.",
+    "q": "É melhor trocar todas as camas antes da visita?",
+    "a": "Não. A substituição precipitada pode causar despesas desnecessárias e dispersar insetos. Primeiro confirme a identificação e receba instruções."
+  },
+  "diadema/mosquitos": {
+    "intro": "Em uma área externa de Diadema utilizada para armazenar materiais de reforma, recipientes e superfícies irregulares podem acumular água após a chuva. Se mosquitos forem observados dentro do imóvel, verifique os pontos acessíveis sem presumir que a origem esteja em um terreno vizinho.",
+    "head": "Prevenção durante reformas e armazenamento",
+    "body": "Organize recipientes para impedir acúmulo de água e encaminhe problemas de drenagem ao responsável pela obra ou manutenção. Não suba em coberturas nem entre em espaços restritos para procurar criadouros. A eliminação segura da água parada deve integrar o plano de prevenção.",
+    "q": "A dedetização substitui o cuidado com os materiais da reforma?",
+    "a": "Não. O controle de criadouros é fundamental para reduzir novas gerações de mosquitos e deve continuar durante toda a obra."
+  },
+  "diadema/moscas": {
+    "intro": "Em uma cozinha de Diadema que prepara refeições para consumo familiar ou venda, a presença de moscas perto de embalagens descartadas pode estar relacionada à retenção de resíduos. Observe se a atividade diminui após a retirada do lixo e se os insetos também aparecem junto às portas de acesso.",
+    "head": "Organização do descarte e das superfícies de preparo",
+    "body": "Proteja os alimentos, acondicione resíduos em recipientes fechados e descreva os horários de retirada. Informe se existem locais de difícil limpeza sob equipamentos. A avaliação deve investigar fontes de proliferação e possíveis barreiras de entrada, sem contaminar utensílios.",
+    "q": "É suficiente instalar uma tela na porta da cozinha?",
+    "a": "A tela pode reduzir a entrada de insetos, mas não elimina fontes de proliferação já presentes no interior."
+  },
+  "diadema/tracas": {
+    "intro": "Um armário de Diadema utilizado para guardar peças de tecido e caixas de materiais pode apresentar insetos popularmente chamados de traças. Identifique se os sinais envolvem fibras, papel ou alimentos armazenados em outro compartimento. A distinção evita escolher medidas inadequadas para materiais diferentes.",
+    "head": "Separação dos materiais conforme os sinais",
+    "body": "Registre quais itens foram atingidos, as condições de armazenamento e a frequência de movimentação das caixas. Não aplique produtos químicos diretamente em roupas, documentos ou alimentos sem orientação apropriada. A inspeção deve identificar o inseto e orientar os cuidados específicos.",
+    "q": "Posso reutilizar caixas que estavam junto aos itens suspeitos?",
+    "a": "A decisão depende da inspeção e do material. Evite transferir caixas potencialmente afetadas para armários limpos antes de receber orientação."
+  },
+  "diadema/brocas": {
+    "intro": "Uma peça de madeira reaproveitada em uma oficina doméstica de Diadema pode apresentar furos antigos ou resíduos recentes. Observe se há produção de pó enquanto o objeto permanece sem uso e se outros móveis próximos apresentam sinais semelhantes. O histórico da peça ajuda, mas não substitui a identificação dos vestígios.",
+    "head": "Investigação antes de reutilizar a madeira",
+    "body": "Informe a origem conhecida do material, o acabamento e a função que terá no imóvel. Preserve as marcas antes de cortar, lixar ou pintar a peça. A madeira com função de sustentação exige avaliação especializada quando houver suspeita de comprometimento.",
+    "q": "O tratamento de uma peça reaproveitada protege as demais?",
+    "a": "Não necessariamente. A avaliação deve delimitar os focos existentes e orientar os cuidados com materiais que serão instalados ou movimentados."
+  },
+  "diadema/lacraias": {
+    "intro": "Uma lacraia avistada junto a um corredor de serviço ou sob objetos apoiados no piso de Diadema pode justificar investigação de umidade e abrigo. Afaste pessoas e animais, evite manuseio e informe se os episódios ocorrem principalmente após chuva ou lavagem do ambiente.",
+    "head": "Conservação de passagens e áreas pouco ventiladas",
+    "body": "Descreva os pontos em que a água permanece retida, as frestas e os materiais acumulados. A avaliação ambiental deve ser acompanhada dos reparos necessários quando houver falhas de drenagem ou infiltração. Em espaços compartilhados, organize a manutenção com os respectivos responsáveis.",
+    "q": "Fechar uma fresta sem corrigir a umidade resolve?",
+    "a": "Não há garantia. A prevenção deve considerar conjuntamente os acessos e as condições que favorecem o abrigo."
   }
 };
 const expansion=[];
