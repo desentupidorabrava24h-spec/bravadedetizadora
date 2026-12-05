@@ -1,0 +1,8 @@
+{
+  "name": "brava-dedetizadora",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node audit.mjs"
+  }
+}
