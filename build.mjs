@@ -750,6 +750,104 @@ const individualEditorial={
     "body": "Investigue, com autorização, a presença de umidade persistente, frestas e caixas guardadas. Se a condição exigir reparos, envolva a manutenção. Reduzir abrigos e corrigir entradas é parte da prevenção.",
     "q": "Uma visita resolve um vazamento existente?",
     "a": "Não. O controle de pragas não substitui reparos de manutenção que sejam necessários para eliminar condições favoráveis."
+  },
+  "campo-belo/baratas": {
+    "intro": "Em Campo Belo, o aparecimento de baratas junto ao tanque de uma lavanderia e atrás da geladeira pode representar ocorrências distintas. Antes de solicitar atendimento, anote o tamanho dos insetos, o horário em que aparecem e se existem sinais dentro dos armários. A descrição evita concentrar a avaliação apenas no cômodo em que ocorreu o último avistamento.",
+    "head": "O que avaliar na área de serviço",
+    "body": "Informe se há ralos, passagens de tubulação e eletrodomésticos encostados na parede. Não desmonte instalações nem aplique inseticidas em tomadas. A identificação dos abrigos e o acesso seguro orientam a proposta de controle.",
+    "q": "Uma barata grande indica infestação interna?",
+    "a": "Não necessariamente. É preciso investigar acessos externos e indícios de reprodução no imóvel."
+  },
+  "campo-belo/ratos": {
+    "intro": "Se uma residência de Campo Belo apresenta embalagens roídas na lavanderia ou ruídos na área de serviço, observe os locais sem tocar em resíduos. Um roedor pode circular pela garagem, alcançar um compartimento de armazenamento e deixar sinais em diferentes pontos da casa.",
+    "head": "Proteção da rotina doméstica",
+    "body": "Guarde alimentos e ração em recipientes fechados e mantenha crianças e animais longe das áreas suspeitas. Informe ao profissional quais entradas costumam permanecer abertas e se há espaço entre portas e piso. O monitoramento e a exclusão de acessos devem ser planejados conjuntamente.",
+    "q": "Encontrar fezes significa que o roedor ainda está dentro de casa?",
+    "a": "Os vestígios isolados não permitem determinar a atividade atual. A avaliação deve considerar sinais recentes e possíveis caminhos."
+  },
+  "campo-belo/cupins": {
+    "intro": "Ao encontrar pequenas partículas de madeira abaixo de um gabinete em Campo Belo, não conclua automaticamente que se trata de cupins. A umidade, outros insetos e o estado da peça também precisam ser considerados. Registre a distribuição dos resíduos antes de contratar reparos ou substituir o armário.",
+    "head": "Acesso ao gabinete e acabamentos",
+    "body": "Informe se o móvel é fixado à alvenaria, se está próximo a instalações hidráulicas e se outros elementos de madeira possuem danos. Não retire peças estruturais para procurar focos. A proposta de descupinização depende da identificação e das condições de acesso.",
+    "q": "Trocar a madeira afetada encerra o problema?",
+    "a": "Pode não encerrar. É necessário investigar a espécie e a possível existência de focos em outras partes do imóvel."
+  },
+  "campo-belo/formigas": {
+    "intro": "Uma trilha que aparece perto do tanque ou entre a cozinha e a varanda de uma casa em Campo Belo oferece pistas sobre a circulação de formigas. Observe se os insetos procuram alimento, água ou passam continuamente por uma junta. O ponto onde a trilha termina não é necessariamente o ninho.",
+    "head": "Preparação da residência",
+    "body": "Proteja alimentos, retire resíduos e informe se há produtos recentemente aplicados. A inspeção deve investigar conexões entre os ambientes e condições que permitem a entrada dos insetos, respeitando os locais frequentados por crianças e animais.",
+    "q": "Aparecem apenas quando há comida: preciso de avaliação?",
+    "a": "Se a atividade é persistente mesmo com os cuidados de armazenamento e limpeza, uma inspeção pode ajudar a localizar a origem."
+  },
+  "campo-belo/escorpioes": {
+    "intro": "Se um escorpião for encontrado junto à área de serviço de uma residência em Campo Belo, mantenha pessoas e animais afastados e não tente segurá-lo. Em caso de picada, procure atendimento médico imediatamente. Para prevenir novos avistamentos, investigam-se possíveis acessos e locais de abrigo.",
+    "head": "Frestas e materiais guardados",
+    "body": "Comunique se há materiais de reforma, objetos empilhados ou áreas de manutenção pouco acessadas. A avaliação profissional considera medidas de vedação, organização e redução de insetos que podem servir de alimento. Nenhuma aplicação isolada garante proteção permanente.",
+    "q": "Devo mexer nos objetos para procurar outros escorpiões?",
+    "a": "Não faça buscas arriscadas. Informe os pontos suspeitos e deixe a inspeção ser conduzida com segurança."
+  },
+  "campo-belo/aranhas": {
+    "intro": "Uma aranha observada perto da máquina de lavar em Campo Belo pode ter entrado por uma abertura ou encontrado abrigo em materiais pouco movimentados. Evite manuseá-la. Registre a localização e a frequência dos avistamentos sem tentar confirmar a espécie de perto.",
+    "head": "Investigação de abrigos domésticos",
+    "body": "Descreva a existência de caixas, móveis encostados nas paredes, janelas e ambientes de circulação de insetos. A prevenção deve considerar esses fatores. Se houver acidente, procure atendimento médico.",
+    "q": "Toda teia precisa de tratamento químico?",
+    "a": "Não. A conduta depende da identificação, do risco de exposição e das condições ambientais."
+  },
+  "campo-belo/pulgas": {
+    "intro": "Quando pequenos insetos saltadores são percebidos entre o tapete da sala e o local onde o animal dorme em Campo Belo, a investigação deve acompanhar a rotina do pet. Coceira por si só não identifica pulgas. Informe se houve visita recente de outros animais e quais superfícies são usadas para descanso.",
+    "head": "Cuidados integrados",
+    "body": "Organize o atendimento ambiental com as orientações do veterinário. Antes de lavar ou transportar tecidos, peça instruções sobre a preparação dos ambientes afetados. Produtos destinados ao imóvel não devem ser usados diretamente nos animais.",
+    "q": "O piso frio impede a presença de pulgas?",
+    "a": "Não. A avaliação também considera frestas, estofados, tapetes e outros locais que podem abrigar estágios do inseto."
+  },
+  "campo-belo/carrapatos": {
+    "intro": "Em uma casa de Campo Belo, carrapatos encontrados perto da caminha de um cachorro exigem atenção ao animal e ao ambiente. Registre os pontos de ocorrência sem espalhar objetos suspeitos para outros cômodos. A presença de um carrapato no piso não permite determinar sozinha a extensão do foco.",
+    "head": "Áreas internas e quintal",
+    "body": "Mostre ao responsável pela inspeção os trajetos habituais do pet, os locais de repouso e as áreas externas que ele utiliza. Combine a preparação ambiental com acompanhamento veterinário e mantenha os produtos químicos fora do alcance dos animais.",
+    "q": "O tratamento do quintal é sempre necessário?",
+    "a": "Não necessariamente. Depende da distribuição dos sinais e das condições do imóvel. Pessoas com sintomas após exposição devem procurar assistência médica."
+  },
+  "campo-belo/percevejos": {
+    "intro": "Se surgirem vestígios nas costuras da cama em Campo Belo, observe também a cabeceira e os móveis próximos. A ocorrência pode ter relação com a circulação de objetos, mas não se deve atribuir a origem sem investigação. Evite levar o colchão para a sala antes de receber orientação.",
+    "head": "Organização dos dormitórios",
+    "body": "Informe quais camas estão em uso, se existem móveis estofados próximos e se houve mudança recente de objetos. A preparação precisa limitar a dispersão e preservar os sinais para identificação. O orçamento considera o alcance dos focos e o acompanhamento necessário.",
+    "q": "Dormir em outro quarto pode espalhar o problema?",
+    "a": "A movimentação de pessoas e itens suspeitos merece orientação específica. Antes de reorganizar os dormitórios, consulte o responsável pela avaliação."
+  },
+  "campo-belo/mosquitos": {
+    "intro": "Na varanda ou área de serviço de um imóvel em Campo Belo, pratos de vasos, recipientes esquecidos e pontos que retêm água podem merecer atenção. A ocorrência de mosquitos dentro da casa não indica necessariamente que o criadouro esteja no mesmo cômodo.",
+    "head": "Verificação de pontos de água",
+    "body": "Esvazie recipientes acessíveis quando for seguro e mantenha reservatórios protegidos. Informe ao responsável pelo imóvel se existem calhas ou estruturas que exigem manutenção especializada. O plano de controle deve contemplar a origem da proliferação.",
+    "q": "Uma varanda fechada elimina todo risco?",
+    "a": "Não. É preciso verificar a existência de água acumulada em recipientes internos e possíveis entradas externas."
+  },
+  "campo-belo/moscas": {
+    "intro": "Em uma cozinha de Campo Belo, moscas que se concentram perto do recipiente de resíduos exigem investigação diferente das que entram repetidamente pela janela. Registre quando a atividade aumenta, se há frutas expostas e como o lixo é armazenado antes da retirada.",
+    "head": "Cuidados com alimentos e ventilação",
+    "body": "Mantenha resíduos fechados, proteja alimentos e informe se há telas ou portas usadas para ventilação. A avaliação deve distinguir fontes de proliferação de simples entrada de insetos, sem aplicar produtos em alimentos ou utensílios.",
+    "q": "É possível controlar moscas mantendo as janelas abertas?",
+    "a": "Barreiras físicas e manejo das fontes podem ajudar, dependendo do imóvel. A solução precisa considerar as condições de ventilação."
+  },
+  "campo-belo/tracas": {
+    "intro": "Danos em roupas guardadas no quarto de uma casa em Campo Belo não devem receber o mesmo tratamento presumido para insetos observados na despensa. Separe a descrição dos materiais afetados e fotografe os vestígios. Essa distinção ajuda a identificar qual problema precisa ser investigado.",
+    "head": "Conservação de roupas e alimentos",
+    "body": "Informe há quanto tempo os itens permanecem guardados e se os armários apresentam sinais de umidade. A preparação pode exigir separação orientada dos materiais, nunca aplicação indiscriminada de produtos diretamente sobre roupas ou alimentos.",
+    "q": "Lavar todas as peças resolve a ocorrência?",
+    "a": "A decisão depende da identificação e da extensão dos focos; também é necessário considerar as condições do compartimento de armazenamento."
+  },
+  "campo-belo/brocas": {
+    "intro": "Uma porta de madeira em Campo Belo com pequenos orifícios próximos à moldura merece avaliação antes de receber massa ou verniz. Observe se existe pó recente sob a peça e se os sinais se repetem em outros móveis. Furos antigos não demonstram, isoladamente, atividade de brocas.",
+    "head": "Preservação dos vestígios",
+    "body": "Mostre como a porta ou o móvel está instalado e se há possibilidade de inspecionar outras faces. Evite lixar as marcas antes da identificação. Se existirem danos em elementos de sustentação, solicite avaliação especializada da estrutura.",
+    "q": "O verniz impede que o inseto continue ativo?",
+    "a": "Não é possível garantir isso sem identificar a causa e o alcance dos danos."
+  },
+  "campo-belo/lacraias": {
+    "intro": "Uma lacraia avistada perto do tanque ou de uma parede com umidade em Campo Belo pode indicar a necessidade de investigar abrigos. Não manuseie o animal. Descreva se a ocorrência acontece em períodos de chuva ou após movimentar objetos guardados.",
+    "head": "Manutenção e controle ambiental",
+    "body": "A inspeção pode indicar frestas, pontos de umidade e materiais acumulados que favoreçam o abrigo. Se houver infiltração, organize o reparo correspondente com o responsável pelo imóvel. O controle de pragas não substitui a manutenção.",
+    "q": "Eliminar a umidade é suficiente?",
+    "a": "É uma medida importante, mas a avaliação também deve considerar acessos e outros abrigos possíveis."
   }
 };
 const expansion=[];
