@@ -1534,6 +1534,104 @@ const individualEditorial={
     "body": "Descreva os pontos em que a água permanece retida, as frestas e os materiais acumulados. A avaliação ambiental deve ser acompanhada dos reparos necessários quando houver falhas de drenagem ou infiltração. Em espaços compartilhados, organize a manutenção com os respectivos responsáveis.",
     "q": "Fechar uma fresta sem corrigir a umidade resolve?",
     "a": "Não há garantia. A prevenção deve considerar conjuntamente os acessos e as condições que favorecem o abrigo."
+  },
+  "sao-caetano-do-sul/baratas": {
+    "intro": "Em uma clínica ou consultório de São Caetano do Sul, um inseto observado na copa dos funcionários não deve ser tratado como se todos os ambientes de atendimento estivessem comprometidos. Registre o tamanho aproximado, o horário e o ponto de ocorrência. Se houver sinais repetidos próximos a eletrodomésticos ou armários, relate também a rotina de limpeza e armazenamento.",
+    "head": "Planejamento que respeita os ambientes de atendimento",
+    "body": "Diferencie a copa, as salas administrativas e os espaços que exigem protocolos específicos. O responsável pelo imóvel precisa informar os horários disponíveis e as restrições de acesso. A avaliação identifica os abrigos e define medidas compatíveis com a atividade, preservando materiais e superfícies sensíveis.",
+    "q": "É possível inspecionar somente a copa?",
+    "a": "A inspeção pode começar pelo local dos sinais. A necessidade de ampliar a avaliação depende dos vestígios encontrados e das conexões entre ambientes."
+  },
+  "sao-caetano-do-sul/ratos": {
+    "intro": "Em um edifício de São Caetano do Sul, ruídos ou embalagens roídas em um depósito coletivo exigem uma investigação que diferencie as áreas comuns das unidades privativas. Registre quando os sinais foram observados e comunique a administração. Evite contato com dejetos e não faça varrição a seco de resíduos suspeitos.",
+    "head": "Controle coordenado pelo responsável predial",
+    "body": "Informe a rotina de acesso às garagens, às salas de resíduos e aos depósitos. O plano deve considerar monitoramento, exclusão de entradas e proteção de moradores e animais. O acesso a unidades particulares depende da autorização de seus ocupantes.",
+    "q": "O síndico precisa contratar o controle de todas as unidades?",
+    "a": "Não automaticamente. A distribuição dos indícios e os trajetos identificados orientam quais espaços precisam ser avaliados e quem deve autorizar a intervenção."
+  },
+  "sao-caetano-do-sul/cupins": {
+    "intro": "Em São Caetano do Sul, um apartamento com piso de madeira pode apresentar alterações próximas aos rodapés sem que a origem seja imediatamente reconhecível. Registre se há grânulos, túneis, asas descartadas ou deformações. Um piso afetado por umidade pode ter aspecto semelhante ao de outros danos, e a inspeção precisa diferenciar essas condições.",
+    "head": "Diagnóstico antes de substituir o revestimento",
+    "body": "Informe se o piso é flutuante, fixado ou integrado a elementos antigos, quando souber. Preserve as evidências antes de remover tábuas ou aplicar acabamento. A escolha do método depende da espécie, dos focos e das possibilidades de acesso. Suspeitas de comprometimento estrutural exigem avaliação especializada.",
+    "q": "É possível tratar cupins sem retirar todo o piso?",
+    "a": "Isso depende da localização e do alcance dos focos. A inspeção deve anteceder decisões sobre a remoção de revestimentos."
+  },
+  "sao-caetano-do-sul/formigas": {
+    "intro": "Uma trilha que atravessa a recepção de uma empresa em São Caetano do Sul e chega a um vaso ou à copa pode revelar diferentes pontos de interesse das formigas. Observe se os insetos aparecem mesmo quando não existem alimentos expostos. Registre o percurso e as condições que coincidem com sua atividade, sem tentar eliminar a trilha por meios improvisados.",
+    "head": "Investigação em ambientes com público",
+    "body": "Informe onde estão os recipientes de alimentos e água, as plantas e os pontos de passagem sob divisórias. Organize o acesso conforme o funcionamento da recepção. A identificação da espécie orienta medidas direcionadas, evitando produtos em superfícies utilizadas pelo público.",
+    "q": "Formigas em vasos exigem tratar todas as plantas?",
+    "a": "Não. A presença de insetos em um vaso não basta para justificar uma intervenção generalizada. A avaliação deve considerar a espécie e os sinais observados."
+  },
+  "sao-caetano-do-sul/escorpioes": {
+    "intro": "Um escorpião observado em um bicicletário ou compartimento de garagem em São Caetano do Sul exige afastar usuários do ponto de risco. Não tente capturá-lo ou remover objetos suspeitos com as mãos. Se houver picada, procure atendimento médico imediatamente. Comunique a ocorrência à administração quando se tratar de espaço coletivo.",
+    "head": "Organização preventiva das áreas comuns",
+    "body": "Informe a localização exata, possíveis frestas, materiais pouco movimentados e obras recentes. A investigação deve orientar redução segura de abrigos, vedação e manejo de condições favoráveis. Qualquer intervenção precisa considerar os moradores e os animais que circulam no local; aplicações isoladas não garantem proteção.",
+    "q": "A garagem inteira precisa ser interditada?",
+    "a": "Isole imediatamente o ponto de risco. A necessidade de ampliar as restrições deve ser definida pelos responsáveis conforme as condições encontradas."
+  },
+  "sao-caetano-do-sul/aranhas": {
+    "intro": "Em São Caetano do Sul, uma aranha avistada em um compartimento de medidores ou em uma sala de manutenção requer cautela adicional pela presença de instalações técnicas. Não abra equipamentos nem tente capturar o animal. Registre a ocorrência e solicite orientação ao responsável pelo acesso. Em caso de acidente, procure atendimento médico.",
+    "head": "Avaliação conjunta com a manutenção do prédio",
+    "body": "Informe quais compartimentos são de acesso restrito e onde os avistamentos se repetem. A prevenção pode envolver organização, redução de abrigos e correção de entradas, sem interferir indevidamente em equipamentos. A presença de uma aranha não comprova infestação.",
+    "q": "Posso aplicar inseticida dentro da caixa de medidores?",
+    "a": "Não improvise aplicações em instalações elétricas. A avaliação precisa considerar tanto o risco biológico quanto a segurança técnica do equipamento."
+  },
+  "sao-caetano-do-sul/pulgas": {
+    "intro": "Em um apartamento de São Caetano do Sul, um cachorro pode utilizar a varanda como repouso durante o dia e permanecer no sofá à noite. Se forem observados pequenos insetos saltadores, registre a localização dos episódios e os tecidos utilizados pelo animal. A coceira dos moradores, isoladamente, não confirma pulgas.",
+    "head": "Preparação de varandas e estofados",
+    "body": "Coordene os cuidados veterinários com as orientações ambientais e descreva as superfícies frequentadas pelos pets. Informe as regras de acesso do edifício para organizar a visita. Evite transportar tecidos suspeitos para lavanderias coletivas sem instruções e nunca utilize produtos ambientais diretamente nos animais.",
+    "q": "A varanda precisa receber o mesmo tratamento que o sofá?",
+    "a": "A avaliação deve considerar os sinais e as características de cada superfície. As medidas não precisam ser idênticas em todos os ambientes."
+  },
+  "sao-caetano-do-sul/carrapatos": {
+    "intro": "Em um condomínio de São Caetano do Sul com espaço destinado aos cães, a descoberta de carrapatos em uma unidade não permite atribuir a origem à área coletiva. Registre os locais onde foram vistos e os ambientes frequentados pelo animal. Relate a exposição ao veterinário e informe a administração se houver sinais observados diretamente em áreas comuns.",
+    "head": "Delimitação das responsabilidades ambientais",
+    "body": "A investigação precisa distinguir o imóvel privativo das áreas administradas pelo condomínio. Informe os objetos de repouso e a circulação dos animais. O tratamento dos pets deve ser orientado pelo veterinário, e a avaliação do ambiente deve ser coordenada separadamente.",
+    "q": "É preciso interditar o espaço pet?",
+    "a": "A existência de risco no espaço deve ser avaliada a partir dos indícios e das orientações dos responsáveis. Pessoas com sintomas após exposição devem procurar assistência médica."
+  },
+  "sao-caetano-do-sul/percevejos": {
+    "intro": "Uma família que está organizando a mudança de um apartamento em São Caetano do Sul pode perceber manchas escuras e vestígios de insetos junto aos encaixes da cama desmontada. Se isso acontecer, preserve os sinais e evite misturar as peças com móveis de outros quartos. Picadas isoladas não confirmam a infestação.",
+    "head": "Inspeção antes do transporte da mudança",
+    "body": "Informe quais objetos já foram embalados, quais cômodos apresentam sinais e se existe previsão de transporte. A preparação deve ser coordenada para evitar dispersão em elevadores, veículos ou no novo endereço. A identificação e a extensão dos focos orientam o tratamento.",
+    "q": "Posso terminar de embalar a cama enquanto aguardo a inspeção?",
+    "a": "Evite movimentar itens suspeitos sem orientação. Solicite instruções específicas para que a preparação preserve os vestígios e limite a dispersão."
+  },
+  "sao-caetano-do-sul/mosquitos": {
+    "intro": "Em São Caetano do Sul, um morador que observa mosquitos em uma varanda envidraçada pode começar investigando recipientes, pratos de vasos e pontos de água acessíveis dentro da unidade. Se houver suspeita de acúmulo em coberturas ou instalações coletivas, a administração deve ser informada. O local onde o mosquito adulto aparece não determina necessariamente a origem.",
+    "head": "Prevenção compatível com o funcionamento do edifício",
+    "body": "Remova água parada de recipientes seguros e encaminhe problemas de drenagem ou manutenção aos responsáveis. Não acesse espaços elevados ou instalações técnicas por conta própria. O controle de criadouros deve continuar mesmo se uma avaliação indicar outras medidas profissionais.",
+    "q": "Fechar a varanda impede novas ocorrências?",
+    "a": "Pode reduzir a entrada de insetos, mas não elimina possíveis criadouros internos. A prevenção precisa considerar ambas as situações."
+  },
+  "sao-caetano-do-sul/moscas": {
+    "intro": "Em uma cafeteria de São Caetano do Sul, insetos pequenos observados próximo a recipientes de bebidas exigem investigar fontes diferentes daquelas associadas à abertura constante de portas. Registre se a atividade se concentra em resíduos de frutas, embalagens ou áreas de lavagem e se continua depois da higienização.",
+    "head": "Investigação das rotinas de bebidas e descarte",
+    "body": "Informe os horários de preparo, limpeza dos equipamentos e retirada de resíduos. Proteja alimentos e bebidas e permita a inspeção dos espaços acessíveis sem desmontagem improvisada. O controle deve identificar possíveis fontes de proliferação antes de determinar medidas adicionais.",
+    "q": "É suficiente eliminar as moscas visíveis no balcão?",
+    "a": "Não necessariamente. A atividade pode retornar enquanto houver condições que favoreçam a reprodução ou entradas frequentes."
+  },
+  "sao-caetano-do-sul/tracas": {
+    "intro": "Um apartamento de São Caetano do Sul com closet fechado e armário de documentos pode apresentar insetos popularmente chamados de traças em materiais distintos. Registre se os vestígios estão nas fibras dos tecidos, no papel ou em alimentos guardados em outros espaços. Não atribua todos os danos ao mesmo inseto sem identificação.",
+    "head": "Preservação de roupas, papéis e acabamentos",
+    "body": "Informe as condições de armazenamento, a frequência de uso dos itens e se existem materiais que exigem cuidados especiais. A preparação deve orientar a separação dos objetos suspeitos e evitar aplicações diretas de químicos sobre roupas, documentos ou alimentos.",
+    "q": "A avaliação pode preservar peças delicadas?",
+    "a": "Sim, o planejamento deve considerar as características dos materiais. A identificação orienta as medidas adequadas e evita intervenções incompatíveis com os itens."
+  },
+  "sao-caetano-do-sul/brocas": {
+    "intro": "Em São Caetano do Sul, uma porta laqueada ou uma peça de marcenaria sob medida pode apresentar pó próximo a uma junção e pequenos orifícios difíceis de perceber no acabamento. Observe se o resíduo reaparece e registre os sinais sem raspar a superfície. Nem todo furo indica atividade recente de brocas.",
+    "head": "Investigação de marcenaria com acabamento especial",
+    "body": "Informe a função do móvel, se ele é fixado e quais faces podem ser examinadas. Preserve os vestígios para distinguir outros insetos e danos antigos. A inspeção precisa respeitar as limitações de acesso e, quando houver elementos estruturais, considerar a necessidade de avaliação especializada da resistência.",
+    "q": "É necessário remover a laca para identificar o problema?",
+    "a": "Não necessariamente. O profissional deve avaliar os vestígios e os acessos existentes antes de propor qualquer alteração no acabamento."
+  },
+  "sao-caetano-do-sul/lacraias": {
+    "intro": "Uma lacraia encontrada junto a uma porta corta-fogo ou a um corredor de subsolo em São Caetano do Sul merece investigação dos abrigos próximos, sobretudo quando existem áreas úmidas. Mantenha distância e informe o ponto de ocorrência à administração. Não modifique portas de segurança ou instalações por conta própria para tentar bloquear o acesso.",
+    "head": "Prevenção sem comprometer a segurança predial",
+    "body": "Relate os locais com umidade, frestas e materiais armazenados. A manutenção deve investigar possíveis infiltrações e adotar correções compatíveis com as funções de segurança das instalações. A avaliação de pragas orienta medidas ambientais, mas não substitui reparos necessários.",
+    "q": "Posso vedar a abertura de uma porta de emergência?",
+    "a": "Não altere componentes de segurança sem avaliação e autorização dos responsáveis técnicos. A prevenção deve preservar as funções originais da instalação."
   }
 };
 const expansion=[];
