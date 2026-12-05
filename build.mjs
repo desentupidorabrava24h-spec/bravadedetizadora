@@ -1338,6 +1338,104 @@ const individualEditorial={
     "body": "Informe quais setores apresentam umidade persistente e se existem reparos pendentes. A avaliação profissional deve considerar frestas, acessos e organização do armazenamento. A manutenção das instalações precisa ser coordenada com o responsável pelo imóvel.",
     "q": "O controle ambiental dispensa o reparo de infiltrações?",
     "a": "Não. A correção das causas de umidade é parte importante da prevenção e deve ser realizada independentemente de eventual intervenção contra pragas."
+  },
+  "sao-bernardo-do-campo/baratas": {
+    "intro": "Em um refeitório de empresa em São Bernardo do Campo, baratas encontradas junto aos equipamentos de aquecimento exigem investigação dos abrigos e da rotina de higienização. Registre se os insetos aparecem durante a preparação das refeições ou depois do fechamento. A ocorrência em uma máquina não demonstra que todos os setores estejam infestados.",
+    "head": "Inspeção compatível com os turnos de trabalho",
+    "body": "Informe os intervalos disponíveis, os equipamentos que exigem acesso acompanhado e os locais de guarda dos alimentos. A equipe técnica deve definir as restrições de uso e proteger as superfícies de preparo. O controle depende da identificação e da distribuição dos focos.",
+    "q": "A limpeza industrial substitui o controle de baratas?",
+    "a": "Não necessariamente. A higiene reduz fontes de alimento, mas abrigos e acessos persistentes podem exigir medidas específicas."
+  },
+  "sao-bernardo-do-campo/ratos": {
+    "intro": "Em São Bernardo do Campo, um estabelecimento com oficinas e áreas de circulação de veículos pode perceber danos em materiais armazenados antes de avistar roedores. Relate marcas de roedura, ruídos e vestígios por setor, sem tocar em dejetos nem realizar varrição a seco. A presença de alimento em um refeitório deve ser investigada separadamente dos possíveis acessos pela oficina.",
+    "head": "Avaliação dos limites da instalação",
+    "body": "Descreva os horários de abertura dos portões, os depósitos e as passagens entre setores. O planejamento deve integrar monitoramento, exclusão de acessos e proteção de trabalhadores, visitantes e animais. Não distribua rodenticidas por conta própria.",
+    "q": "O controle pode ser programado sem interromper todos os setores?",
+    "a": "Depende da avaliação e das restrições de segurança. A operação pode ser organizada por áreas quando o método e as condições permitirem."
+  },
+  "sao-bernardo-do-campo/cupins": {
+    "intro": "Uma sala administrativa com divisórias e armários de madeira em São Bernardo do Campo pode apresentar resíduos granulados ou asas descartadas mesmo quando os equipamentos de produção não possuem sinais. Fotografe os pontos afetados e informe se as peças são fixas ou removíveis. A presença de resíduos não identifica automaticamente a espécie.",
+    "head": "Delimitação das peças afetadas",
+    "body": "O profissional deve diferenciar mobiliário, revestimentos e componentes de sustentação antes de definir a descupinização. Se houver perda de resistência em estruturas, solicite avaliação especializada. Preserve os vestígios até a inspeção, evitando reparos que possam ocultá-los.",
+    "q": "A intervenção precisa alcançar toda a instalação?",
+    "a": "Não automaticamente. A distribuição dos focos, a espécie identificada e o acesso às peças definem o alcance."
+  },
+  "sao-bernardo-do-campo/formigas": {
+    "intro": "Formigas que reaparecem perto de uma máquina de bebidas ou de um armário de lanches em São Bernardo do Campo podem utilizar trajetos que atravessam divisórias e juntas do piso. Observe em quais intervalos a atividade aumenta e se a trilha permanece após a retirada dos alimentos.",
+    "head": "Investigação das áreas de pausa",
+    "body": "Relate como são armazenados os alimentos dos funcionários e quais produtos de limpeza são utilizados. A identificação da espécie e das rotas deve preceder o tratamento. Não aplique produtos diretamente em máquinas de bebidas, alimentos ou utensílios.",
+    "q": "É suficiente restringir o consumo de alimentos à copa?",
+    "a": "Essa organização pode reduzir fontes de atração, mas não comprova a eliminação de abrigos já existentes."
+  },
+  "sao-bernardo-do-campo/escorpioes": {
+    "intro": "Se um escorpião for visto em uma área de manutenção ou junto a peças armazenadas em São Bernardo do Campo, interrompa o acesso ao ponto e mantenha os trabalhadores afastados. Não tente capturá-lo nem introduza as mãos em espaços ocultos. Se houver picada, procure atendimento médico imediatamente.",
+    "head": "Prevenção integrada à segurança do trabalho",
+    "body": "Informe se houve movimentação de materiais, abertura de instalações ou obras recentes. A avaliação deve investigar abrigos, entradas e fontes de alimento, articulando medidas de organização e vedação com os responsáveis. Uma aplicação química isolada não garante proteção.",
+    "q": "É seguro continuar movimentando os materiais suspeitos?",
+    "a": "Não sem avaliação do risco e orientação apropriada. Restrinja o acesso e comunique o responsável pela segurança do local."
+  },
+  "sao-bernardo-do-campo/aranhas": {
+    "intro": "Em uma oficina de São Bernardo do Campo, uma aranha encontrada atrás de um equipamento pouco utilizado pode representar uma ocorrência diferente das teias observadas em locais externos. Registre a localização e a recorrência sem aproximar as mãos. Se ocorrer acidente, procure atendimento médico.",
+    "head": "Inspeção de espaços com equipamentos",
+    "body": "Informe quais máquinas não podem ser deslocadas e quais locais exigem autorização ou desligamento técnico. Não abra painéis ou desmonte instalações por conta própria. A investigação deve reconhecer abrigos e avaliar medidas proporcionais à exposição das pessoas.",
+    "q": "É necessário tratar o interior das máquinas?",
+    "a": "Essa decisão exige avaliação do risco, da espécie e da compatibilidade com o equipamento. Não realize aplicações improvisadas."
+  },
+  "sao-bernardo-do-campo/pulgas": {
+    "intro": "Em uma residência de São Bernardo do Campo, pequenos insetos saltadores encontrados perto de uma cama de cachorro ou no tapete da entrada justificam investigar onde o animal repousa e circula. Coceira isolada não confirma pulgas, e o foco pode envolver superfícies utilizadas em momentos diferentes do dia.",
+    "head": "Organização dos cuidados com o animal",
+    "body": "Combine avaliação ambiental com orientação veterinária e descreva os tecidos, pisos e áreas de descanso presentes. Planeje a retirada temporária dos pets conforme as instruções do responsável técnico. Produtos ambientais não devem ser utilizados diretamente sobre animais.",
+    "q": "É necessário retirar todos os tapetes?",
+    "a": "A preparação depende dos ambientes envolvidos. Solicite orientação antes de transferir tecidos suspeitos para outros locais."
+  },
+  "sao-bernardo-do-campo/carrapatos": {
+    "intro": "Em São Bernardo do Campo, um cão que utiliza tanto o quintal quanto uma garagem coberta pode ter diferentes locais de exposição a carrapatos. Ao encontrar exemplares no ambiente, registre os pontos de ocorrência e informe ao veterinário a rotina do animal. Não atribua a origem a terrenos próximos sem evidência.",
+    "head": "Delimitação das áreas frequentadas",
+    "body": "Mostre os abrigos dos pets, frestas próximas aos locais de repouso e os trajetos utilizados dentro do imóvel. O tratamento veterinário e a avaliação ambiental têm objetivos complementares. Pessoas com sintomas após exposição devem procurar assistência médica.",
+    "q": "A presença de carrapatos na garagem exige tratar toda a propriedade?",
+    "a": "A abrangência depende dos sinais observados e da circulação dos animais. O plano deve ser direcionado aos ambientes relevantes."
+  },
+  "sao-bernardo-do-campo/percevejos": {
+    "intro": "Um dormitório compartilhado ou uma residência que recebe móveis usados em São Bernardo do Campo pode apresentar sinais suspeitos junto às camas e cabeceiras. Manchas escuras, insetos e vestígios devem ser preservados para identificação. Marcas na pele, isoladamente, não confirmam percevejos.",
+    "head": "Planejamento sem transferência de focos",
+    "body": "Relate quais camas e estofados foram utilizados e se houve movimentação de bagagens ou roupas. Evite deslocar itens suspeitos para outros quartos ou veículos antes de receber instruções. A avaliação deve definir os ambientes envolvidos e o acompanhamento necessário.",
+    "q": "É possível liberar um dormitório logo após a intervenção?",
+    "a": "O responsável técnico deve determinar o prazo seguro de reentrada e as condições de uso, conforme o método empregado."
+  },
+  "sao-bernardo-do-campo/mosquitos": {
+    "intro": "Em pátios de empresas e imóveis residenciais de São Bernardo do Campo, materiais protegidos por lonas, recipientes e peças armazenadas podem acumular água da chuva. Se há mosquitos no interior do imóvel, investigue os pontos de retenção acessíveis sem presumir que sejam a única origem.",
+    "head": "Prevenção durante a armazenagem externa",
+    "body": "Organize os materiais para evitar bolsões de água e encaminhe à manutenção os problemas de drenagem. Não acesse coberturas ou instalações restritas sem autorização. A redução dos criadouros deve fazer parte do plano, independentemente de eventuais medidas contra adultos.",
+    "q": "A pulverização periódica elimina a necessidade de inspeção do pátio?",
+    "a": "Não. O manejo de criadouros é essencial para reduzir a reprodução e deve continuar mesmo quando houver intervenção contra mosquitos adultos."
+  },
+  "sao-bernardo-do-campo/moscas": {
+    "intro": "Quando moscas aparecem em um refeitório de São Bernardo do Campo, compare os horários de ocorrência com a retirada de resíduos, a abertura das portas e o preparo de refeições. A concentração perto das mesas não indica necessariamente que a fonte esteja naquele ambiente.",
+    "head": "Investigação do fluxo de resíduos",
+    "body": "Informe onde o lixo orgânico permanece até a coleta e como as áreas de recebimento e descarte se comunicam com o refeitório. O controle deve proteger alimentos, avaliar fontes de proliferação e considerar barreiras físicas e rotinas de limpeza.",
+    "q": "É necessário aplicar produtos durante o expediente?",
+    "a": "Não necessariamente. A programação deve considerar o funcionamento do local e as restrições de segurança definidas pelo responsável técnico."
+  },
+  "sao-bernardo-do-campo/tracas": {
+    "intro": "Em São Bernardo do Campo, uma empresa que guarda uniformes e alimentos secos em compartimentos diferentes pode encontrar insetos chamados popularmente de traças em ambos os materiais. Registre se há danos em tecidos ou sinais dentro de embalagens alimentícias. Essa diferença orienta a identificação e evita tratar ocorrências distintas como um único foco.",
+    "head": "Conservação dos uniformes e produtos",
+    "body": "Informe o tempo de armazenamento, as condições das embalagens e os compartimentos utilizados. Separe os itens suspeitos dos demais conforme orientação. Não aplique produtos químicos diretamente sobre alimentos ou vestimentas.",
+    "q": "Uma intervenção no almoxarifado resolve a ocorrência da copa?",
+    "a": "Somente a identificação dos insetos e dos focos permitirá determinar se as ocorrências têm relação ou exigem medidas independentes."
+  },
+  "sao-bernardo-do-campo/brocas": {
+    "intro": "Uma bancada de madeira utilizada em uma oficina de São Bernardo do Campo pode apresentar pó e pequenos orifícios que precisam ser diferenciados de resíduos produzidos pelo próprio trabalho. Registre se o pó reaparece quando a peça fica sem uso e se os furos estão presentes em outras superfícies. Preserve as evidências antes de restaurar a madeira.",
+    "head": "Inspeção considerando o uso da bancada",
+    "body": "Informe o tipo de acabamento, a função da peça e eventuais reparos anteriores. A avaliação deve distinguir danos mecânicos de sinais de insetos xilófagos. Componentes estruturais com suspeita de perda de resistência exigem análise especializada.",
+    "q": "O pó produzido pela oficina comprova a existência de brocas?",
+    "a": "Não. A origem do resíduo precisa ser examinada junto aos orifícios e demais vestígios."
+  },
+  "sao-bernardo-do-campo/lacraias": {
+    "intro": "Uma lacraia observada em um vestiário ou perto de uma instalação de lavagem em São Bernardo do Campo pode motivar investigação de umidade, frestas e materiais pouco movimentados. Mantenha distância e informe se os episódios acontecem após a lavagem ou também em períodos secos.",
+    "head": "Conservação das áreas molhadas",
+    "body": "Comunique pontos de infiltração, vazamentos e falhas de drenagem ao responsável pelas instalações. A avaliação ambiental deve identificar acessos e abrigos, coordenando medidas preventivas com os reparos necessários. Não manuseie os animais encontrados.",
+    "q": "É suficiente tratar o vestiário se a umidade vem de outro setor?",
+    "a": "Não necessariamente. A correção da condição que favorece o abrigo deve integrar o planejamento, mesmo quando depende de manutenção em outra área."
   }
 };
 const expansion=[];
