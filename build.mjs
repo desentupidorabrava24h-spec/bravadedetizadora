@@ -3303,38 +3303,49 @@ const imageMap={
   brocas:'Damage from woodboring beetles.jpg',
   lacraias:'Centipede.jpg'
 };
+
 const localImageSlugs=new Set();
 const imageCredits=[];
-const cleanMetadata=value=>String(value||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
-for(const [slug,file] of Object.entries(imageMap)){
- if(file.startsWith('http'))continue;
- try{
-  const query=new URLSearchParams({action:'query',format:'json',titles:'File:'+file,prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:'960'});
-  const metaResponse=await fetch('https://commons.wikimedia.org/w/api.php?'+query,{headers:{'User-Agent':'BravaDedetizadoraSiteBuild/1.0'},signal:AbortSignal.timeout(25000)});
-  if(!metaResponse.ok)throw new Error('Commons API HTTP '+metaResponse.status);
-  const meta=await metaResponse.json();
-  const page=Object.values(meta.query?.pages||{})[0];
-  const info=page?.imageinfo?.[0];
-  const ext=info?.extmetadata||{};
-  const license=cleanMetadata(ext.LicenseShortName?.value);
-  const licenseUrl=cleanMetadata(ext.LicenseUrl?.value);
-  if(!info||!license||!info.descriptionurl)throw new Error('Metadados de licença ausentes');
-  const sourceUrl=info.thumburl||info.url;
-  const imageResponse=await fetch(sourceUrl,{headers:{'User-Agent':'BravaDedetizadoraSiteBuild/1.0'},signal:AbortSignal.timeout(25000)});
-  if(!imageResponse.ok)throw new Error('Imagem HTTP '+imageResponse.status);
-  const input=Buffer.from(await imageResponse.arrayBuffer());
-  if(input.length<1024)throw new Error('Arquivo de imagem inválido');
-  for(const width of [480,760,960]){
-   await sharp(input).resize({width,withoutEnlargement:true}).webp({quality:80,effort:5}).toFile('dist/assets/'+slug+'-'+width+'.webp');
-  }
-  localImageSlugs.add(slug);
-  const author=cleanMetadata(ext.Artist?.value||ext.Credit?.value||'Autor não identificado');
-  imageCredits.push(file+' — '+author+' — '+license+(licenseUrl?' ('+licenseUrl+')':'')+' — '+info.descriptionurl);
- }catch(error){
-  console.warn('Imagem externa mantida para '+slug+': '+String(error));
+const cleanMetadata=value=>String(value||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/\\s+/g,' ').trim();
+const commonsEntries=Object.entries(imageMap).filter(([,file])=>!file.startsWith('http'));
+const titles=commonsEntries.map(([,file])=>'File:'+file).join('|');
+let commonsMetadata=null;
+for(let attempt=0;attempt<4&&!commonsMetadata;attempt++){
+ const query=new URLSearchParams({action:'query',format:'json',titles,prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:'960'});
+ const response=await fetch('https://commons.wikimedia.org/w/api.php?'+query,{headers:{'User-Agent':'BravaDedetizadoraSiteBuild/1.0 (https://bravadedetizadora.com.br)'},signal:AbortSignal.timeout(30000)});
+ if(response.status===429){await new Promise(resolve=>setTimeout(resolve,2500*(attempt+1)));continue;}
+ if(!response.ok)throw new Error('Commons API HTTP '+response.status);
+ commonsMetadata=await response.json();
+}
+if(!commonsMetadata)console.warn('Commons API indisponível; imagens externas mantidas como fallback');
+else{
+ const pages=Object.values(commonsMetadata.query?.pages||{});
+ for(const page of pages){
+  const fileTitle=String(page.title||'').replace(/^File:/,'').replace(/_/g,' ').toLowerCase();
+  const entry=commonsEntries.find(([,file])=>file.toLowerCase()===fileTitle);
+  if(!entry)continue;
+  const [slug,file]=entry;
+  try{
+   const info=page.imageinfo?.[0];
+   const ext=info?.extmetadata||{};
+   const license=cleanMetadata(ext.LicenseShortName?.value);
+   const licenseUrl=cleanMetadata(ext.LicenseUrl?.value);
+   if(!info||!license||!info.descriptionurl)throw new Error('Metadados de licença ausentes');
+   const imageResponse=await fetch(info.thumburl||info.url,{headers:{'User-Agent':'BravaDedetizadoraSiteBuild/1.0 (https://bravadedetizadora.com.br)'},signal:AbortSignal.timeout(30000)});
+   if(!imageResponse.ok)throw new Error('Imagem HTTP '+imageResponse.status);
+   const input=Buffer.from(await imageResponse.arrayBuffer());
+   if(input.length<1024)throw new Error('Arquivo de imagem inválido');
+   for(const width of [480,760,960]){
+    await sharp(input).resize({width,withoutEnlargement:true}).webp({quality:80,effort:5}).toFile('dist/assets/'+slug+'-'+width+'.webp');
+   }
+   localImageSlugs.add(slug);
+   const author=cleanMetadata(ext.Artist?.value||ext.Credit?.value||'Autor não identificado');
+   imageCredits.push(file+' — '+author+' — '+license+(licenseUrl?' ('+licenseUrl+')':'')+' — '+info.descriptionurl);
+   await new Promise(resolve=>setTimeout(resolve,350));
+  }catch(error){console.warn('Imagem externa mantida para '+slug+': '+String(error));}
  }
 }
-fs.writeFileSync('dist/assets/image-credits.txt','Créditos e licenças das imagens locais\n\n'+imageCredits.join('\n')+'\n');
+fs.writeFileSync('dist/assets/image-credits.txt','Créditos e licenças das imagens locais\\n\\n'+imageCredits.join('\\n')+'\\n');
 const capitalTerritoryImageMap={
   'santo-amaro':'Ciclovia da Marginal Pinheiros - Estação Santo Amaro para Grajaú - panoramio.jpg',
   'moema':'Moema e 23.jpg',
