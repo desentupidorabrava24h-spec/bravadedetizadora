@@ -136,8 +136,9 @@ h3{font-size:20px;line-height:1.25;color:var(--ink)}
 .float-phone{background:var(--orange)}
 .float-btn img{width:25px;height:25px}
 .phone-svg{filter:brightness(0) invert(1)}
+.float-btn svg,.mobile-cta svg{display:block;flex:0 0 auto;color:#fff}
 .mobile-cta{display:none}
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .45s ease,transform .45s ease}
+.reveal{opacity:1;transform:none;transition:none}
 .reveal.is-visible{opacity:1;transform:none}
 
 @media(max-width:1024px){
