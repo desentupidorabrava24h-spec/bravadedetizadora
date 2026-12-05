@@ -1142,6 +1142,104 @@ const individualEditorial={
     "body": "Informe se há infiltrações recorrentes, materiais apoiados em pisos úmidos ou aberturas entre dependências. Se o problema envolver partes comuns da construção, encaminhe a necessidade de reparo à administração. A redução de abrigos deve ser planejada com segurança e não substitui a correção das causas de umidade.",
     "q": "O aparecimento no subsolo exige tratar todos os apartamentos?",
     "a": "Não automaticamente. A distribuição dos avistamentos e as condições de acesso devem orientar o alcance da avaliação."
+  },
+  "saude/baratas": {
+    "intro": "Em uma despensa no bairro Saúde, a descoberta de pequenas baratas junto às dobradiças dos armários ou dentro de caixas de alimentos pede uma investigação diferente de um avistamento isolado na entrada da residência. Registre os pontos em que os insetos aparecem e se há vestígios em embalagens ou equipamentos. A identificação da espécie ajuda a determinar o tipo de intervenção.",
+    "head": "Inspeção dos compartimentos de alimentos",
+    "body": "Informe quais prateleiras podem ser acessadas e se há eletrodomésticos ou móveis fixos próximos aos sinais. Separe alimentos potencialmente contaminados e aguarde instruções sobre a preparação. A avaliação deve considerar abrigos, fontes de alimento e medidas de acompanhamento.",
+    "q": "Preciso esvaziar toda a despensa antes da visita?",
+    "a": "Não necessariamente. O responsável pela inspeção deve orientar a preparação conforme os compartimentos suspeitos e as condições do imóvel."
+  },
+  "saude/ratos": {
+    "intro": "Se aparecem marcas de roedura em pacotes de alimentos ou na parte inferior de armários de uma residência na Saúde, não se limite a procurar o animal no cômodo. Verifique visualmente, à distância, onde estão os vestígios e informe se a despensa se comunica com lavanderia, corredor ou garagem. Não toque em dejetos nem os varra a seco.",
+    "head": "Proteção do estoque doméstico",
+    "body": "Mantenha alimentos e rações em recipientes adequados e separe itens possivelmente contaminados. Descreva as aberturas e as rotinas de armazenamento ao profissional. A estratégia de desratização deve combinar investigação, exclusão de acessos e monitoramento, sem recorrer a iscas improvisadas.",
+    "q": "O desaparecimento de alimentos confirma a presença de ratos?",
+    "a": "Não sozinho. A avaliação considera marcas, vestígios recentes e outros sinais que permitam reconhecer a causa."
+  },
+  "saude/cupins": {
+    "intro": "Um armário embutido na Saúde pode apresentar pequenos grânulos sob suas divisórias sem que o dano seja visível nas portas. Antes de pedir a substituição do móvel, fotografe os resíduos e observe se reaparecem. A identificação deve distinguir cupins, outros insetos xilófagos e deterioração da madeira.",
+    "head": "Avaliação de armários fixados à construção",
+    "body": "Informe a localização das peças atingidas, o acesso às faces do móvel e se existem sinais em batentes próximos. Evite retirar revestimentos antes da inspeção. Se houver suspeita de comprometimento de elementos estruturais, solicite análise especializada da integridade da construção.",
+    "q": "Um armário com cupins condena todos os móveis do imóvel?",
+    "a": "Não. A espécie identificada, a distribuição dos sinais e as condições das peças orientam a abrangência do tratamento."
+  },
+  "saude/formigas": {
+    "intro": "Uma trilha de formigas que aparece junto a embalagens de açúcar ou cereais em uma residência da Saúde pode permanecer mesmo depois de o armário ser limpo. Observe se os insetos entram por uma junção da prateleira, pela parede ou por uma abertura próxima. O alimento encontrado não indica necessariamente onde fica o ninho.",
+    "head": "Controle da atração na despensa",
+    "body": "Guarde os produtos em recipientes fechados, retire resíduos e relate a frequência de reaparecimento das trilhas. Não aplique inseticidas diretamente nos alimentos ou sobre utensílios. A inspeção deve investigar a espécie e os caminhos utilizados antes de propor uma intervenção.",
+    "q": "A trilha mudou de lugar: significa que surgiram novas colônias?",
+    "a": "Não é possível concluir isso apenas pela mudança do percurso. A investigação precisa considerar os abrigos e o comportamento dos insetos."
+  },
+  "saude/escorpioes": {
+    "intro": "Se um escorpião for encontrado dentro de um depósito doméstico ou próximo a uma área de serviço na Saúde, afaste os ocupantes e os animais. Não introduza as mãos entre caixas ou atrás de objetos para procurar outros exemplares. Se houver picada, procure atendimento médico imediatamente.",
+    "head": "Segurança em depósitos e instalações",
+    "body": "Informe se existem materiais acumulados, frestas e acessos a espaços pouco movimentados. A avaliação profissional deve orientar a redução segura dos abrigos e a prevenção de novas entradas. O controle de insetos que servem de alimento pode integrar a estratégia, mas uma aplicação isolada não garante proteção.",
+    "q": "Posso abrir todas as caixas para preparar a inspeção?",
+    "a": "Evite movimentar materiais suspeitos sem orientação quando houver risco de contato. Mantenha o local isolado e descreva a ocorrência ao profissional."
+  },
+  "saude/aranhas": {
+    "intro": "Encontrar aranhas entre objetos armazenados em uma despensa ou quarto de serviço na Saúde não significa automaticamente uma infestação. Registre se os encontros são frequentes e se ocorrem em locais pouco movimentados. Não manuseie o animal para tentar identificá-lo.",
+    "head": "Investigação dos locais de abrigo",
+    "body": "Descreva as caixas, prateleiras e móveis próximos às ocorrências, bem como os pontos de entrada de outros insetos. A inspeção deve orientar medidas proporcionais ao risco e às condições ambientais, sem aplicação indiscriminada de produtos. Se ocorrer acidente, procure atendimento médico.",
+    "q": "É necessário retirar todos os objetos das prateleiras?",
+    "a": "A preparação depende dos pontos suspeitos. Quando houver possibilidade de contato com animais perigosos, a movimentação deve ser orientada por um profissional."
+  },
+  "saude/pulgas": {
+    "intro": "Em uma casa na Saúde, pequenos insetos saltadores encontrados perto de uma poltrona ou de uma manta guardada podem levantar suspeita de pulgas. Investigue se esses objetos são utilizados por animais e se os episódios ocorrem também em outros locais. Coceira nos moradores não é suficiente para identificar o inseto.",
+    "head": "Cuidados com os locais de repouso",
+    "body": "Informe onde os pets dormem, quais tecidos costumam ser utilizados e se há circulação por ambientes compartilhados. Coordene a orientação veterinária com a preparação ambiental. Produtos para dedetização do imóvel não devem ser aplicados diretamente nos animais.",
+    "q": "Guardar a manta em um armário elimina o problema?",
+    "a": "Não. O armazenamento de itens suspeitos pode transferir o problema para outro local; siga as instruções de preparação antes de movimentá-los."
+  },
+  "saude/carrapatos": {
+    "intro": "Quando carrapatos são encontrados no rodapé de uma área de serviço na Saúde, especialmente onde um cão costuma repousar, registre a distribuição dos avistamentos. O ambiente pode exigir avaliação mesmo quando o animal está recebendo cuidados. Não conclua que o foco está restrito ao local de repouso sem inspeção.",
+    "head": "Investigação dos trajetos dos animais",
+    "body": "Informe quais cômodos o animal utiliza, se há objetos de repouso armazenados e se existem áreas externas frequentadas por ele. O acompanhamento veterinário deve ser coordenado com as medidas ambientais. Não aplique produtos do imóvel sobre o pet.",
+    "q": "O tratamento ambiental substitui os cuidados veterinários?",
+    "a": "Não. Cada intervenção tem finalidade própria. Se uma pessoa desenvolver sintomas após exposição a carrapatos, deve procurar assistência médica."
+  },
+  "saude/percevejos": {
+    "intro": "Se uma cama com gavetas ou um móvel estofado em uma residência da Saúde apresenta manchas escuras e insetos junto às junções, preserve os sinais para avaliação. A presença de compartimentos de armazenamento pode exigir a inspeção de superfícies adicionais. Picadas isoladas não confirmam a presença de percevejos.",
+    "head": "Preparação de móveis com armazenamento integrado",
+    "body": "Descreva quais roupas e objetos estão guardados sob a cama, se o móvel foi transferido recentemente e quais cômodos são utilizados. Evite redistribuir os itens para outras gavetas antes de receber instruções, pois isso pode espalhar possíveis focos.",
+    "q": "Posso retirar as roupas das gavetas e colocá-las na sala?",
+    "a": "Evite transferir itens suspeitos sem orientação. A preparação deve limitar a dispersão e permitir a inspeção das áreas afetadas."
+  },
+  "saude/mosquitos": {
+    "intro": "Mesmo em um imóvel sem quintal na Saúde, pequenos recipientes de água junto a plantas, áreas de serviço ou acessórios domésticos podem merecer atenção. A presença de mosquitos dentro da residência não comprova que a origem esteja nas instalações internas. Verifique apenas locais acessíveis com segurança.",
+    "head": "Prevenção em ambientes compactos",
+    "body": "Elimine água parada de recipientes que possam ser manejados com segurança e mantenha reservatórios protegidos. Informe eventuais pontos de retenção de água que dependam da manutenção do prédio. O controle de criadouros deve integrar qualquer estratégia contra mosquitos.",
+    "q": "Preciso de dedetização se encontrei água acumulada em um vaso?",
+    "a": "A remoção segura da água e a prevenção de novos acúmulos são prioridades. A necessidade de intervenção adicional depende da avaliação da ocorrência."
+  },
+  "saude/moscas": {
+    "intro": "Em uma despensa ou cozinha da Saúde, pequenas moscas próximas de frutas maduras exigem investigação diferente de insetos que aparecem perto de resíduos ou entram pela janela. Registre os alimentos expostos, o horário dos avistamentos e se a atividade permanece depois que os produtos são retirados.",
+    "head": "Identificação das fontes de proliferação",
+    "body": "Organize a conservação de frutas e alimentos, a retirada de resíduos e a limpeza dos recipientes utilizados. Informe se existem locais de difícil acesso sob os móveis. O profissional deverá avaliar as possíveis fontes e orientar medidas que protejam alimentos e superfícies de preparo.",
+    "q": "Retirar as frutas maduras basta para resolver?",
+    "a": "Pode ajudar quando elas estão relacionadas à ocorrência, mas outras fontes precisam ser investigadas se a atividade persistir."
+  },
+  "saude/tracas": {
+    "intro": "Pequenos insetos encontrados em pacotes de grãos, farinha ou cereais no bairro Saúde podem estar relacionados a pragas de produtos armazenados. Se houver também danos em roupas ou papéis, descreva os dois problemas separadamente. O nome popular traça não identifica, por si só, qual inseto está envolvido.",
+    "head": "Conferência de embalagens e materiais guardados",
+    "body": "Registre quais pacotes apresentam sinais, as condições de fechamento e a existência de resíduos entre as prateleiras. Separe os alimentos suspeitos dos demais e não aplique produtos químicos diretamente sobre eles. A identificação permite orientar descarte, limpeza e prevenção apropriados.",
+    "q": "Um pacote afetado significa que toda a despensa está comprometida?",
+    "a": "Não necessariamente. A avaliação deve considerar os compartimentos, os produtos próximos e os sinais de atividade em cada embalagem."
+  },
+  "saude/brocas": {
+    "intro": "Um gaveteiro de madeira utilizado para guardar utensílios na Saúde pode apresentar pequenos furos acompanhados de resíduo fino. Antes de reparar a superfície, observe se o pó reaparece e se existem marcas semelhantes em outras peças. Furos antigos não bastam para confirmar atividade atual de brocas.",
+    "head": "Inspeção de gavetas e faces ocultas",
+    "body": "Informe se o móvel é desmontável, se possui acabamento delicado e se já recebeu algum tratamento. Preserve os vestígios para a diferenciação de cupins e outros insetos xilófagos. Caso a madeira tenha função estrutural, solicite avaliação especializada se houver sinais de perda de resistência.",
+    "q": "Devo preencher os furos antes da inspeção?",
+    "a": "Não. Cobrir as marcas pode dificultar a identificação sem demonstrar que a possível atividade foi interrompida."
+  },
+  "saude/lacraias": {
+    "intro": "Uma lacraia encontrada abaixo de um armário próximo à lavanderia no bairro Saúde pode indicar a necessidade de investigar frestas e umidade persistente. Não tente segurá-la nem alcançar outros animais sob os móveis. Informe se os episódios coincidem com vazamentos ou aparecem também em banheiros.",
+    "head": "Manutenção dos compartimentos pouco ventilados",
+    "body": "Descreva os pontos de umidade, objetos apoiados no piso e aberturas que ligam os ambientes. A inspeção pode orientar medidas de redução de abrigos e vedação adequada. Quando houver infiltração ou vazamento, organize a correção com o responsável pelo imóvel.",
+    "q": "Uma aplicação química corrige a causa da umidade?",
+    "a": "Não. A manutenção necessária deve ser realizada separadamente, pois a redução das condições de abrigo é parte da prevenção."
   }
 };
 const expansion=[];
