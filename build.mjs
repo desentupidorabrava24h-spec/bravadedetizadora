@@ -652,6 +652,104 @@ const individualEditorial={
     "body": "Se existe infiltração ou problema que ultrapassa a unidade, acione a administração para avaliar as responsabilidades de manutenção. O controle ambiental deve considerar condições de abrigo e entradas possíveis, não apenas o animal encontrado.",
     "q": "A umidade tem relação com os avistamentos?",
     "a": "Pode favorecer abrigos. Corrigir a causa da umidade e reduzir acessos são medidas relevantes para prevenção."
+  },
+  "brooklin/baratas": {
+    "intro": "Em uma copa de escritório no Brooklin, encontrar baratas dentro do armário de café exige distinguir o foco interno das ocorrências associadas ao recebimento de mercadorias. Registre se os insetos surgem junto à cafeteira, à geladeira ou às embalagens que chegam de fornecedores.",
+    "head": "Inspeção entre turnos",
+    "body": "A equipe administrativa pode indicar quando a copa fica livre para inspeção. Comunique equipamentos que não podem ser deslocados e produtos alimentícios que precisam ser protegidos. A proposta depende dos abrigos identificados e da necessidade de acompanhamento.",
+    "q": "É preciso interromper todo o escritório?",
+    "a": "A área a ser isolada e o período de reentrada dependem do método escolhido; combine as restrições antes da visita."
+  },
+  "brooklin/ratos": {
+    "intro": "Um escritório no Brooklin pode perceber indícios de roedores pelos cabos danificados em uma sala técnica ou por marcas nas caixas do almoxarifado. É importante evitar contato com resíduos e informar se as ocorrências coincidem com entregas ou movimentação de materiais.",
+    "head": "Acesso ao ambiente corporativo",
+    "body": "Organize a inspeção com a manutenção predial. Descreva a ligação entre áreas de carga, depósitos e instalações técnicas, sem abrir painéis elétricos por conta própria. O plano deve avaliar a entrada dos animais e medidas de monitoramento.",
+    "q": "O controle precisa incluir a garagem?",
+    "a": "Somente a investigação dos indícios e dos caminhos de acesso permite definir se outras dependências precisam participar."
+  },
+  "brooklin/cupins": {
+    "intro": "Divisórias de madeira, mesas e portas de uma sala comercial no Brooklin podem apresentar vestígios semelhantes apesar de terem origens distintas. Antes de acionar a marcenaria, fotografe os grânulos ou as asas encontradas e identifique se surgem em pontos separados.",
+    "head": "Avaliação do mobiliário corporativo",
+    "body": "Informe quais móveis pertencem ao locatário e quais instalações são administradas pelo edifício. O acesso às peças pode depender da autorização de terceiros. A identificação do inseto deve preceder a decisão sobre intervenções no acabamento.",
+    "q": "O tratamento prejudica os equipamentos eletrônicos?",
+    "a": "A preparação e a proteção de equipamentos dependem do método e das áreas envolvidas; solicite orientações específicas."
+  },
+  "brooklin/formigas": {
+    "intro": "Uma estação de café no Brooklin pode receber trilhas de formigas vindas de uma fresta distante do açúcar ou dos alimentos. Anote quando a atividade começa e por onde os insetos entram na bancada. Mesmo depois da limpeza, a repetição do trajeto merece investigação.",
+    "head": "Rotina de copa coletiva",
+    "body": "Converse com a equipe de limpeza para entender quais produtos foram usados e quais armários guardam alimentos. A visita deve considerar os horários de uso da copa e as conexões entre ambientes, evitando aplicações improvisadas sobre utensílios.",
+    "q": "A troca de produtos de limpeza resolve?",
+    "a": "Não é possível garantir. O manejo de resíduos ajuda, mas a localização do foco e a identificação da espécie orientam o controle."
+  },
+  "brooklin/escorpioes": {
+    "intro": "Ao encontrar um escorpião em uma área técnica de um prédio no Brooklin, interrompa o acesso imediato ao ponto sem tocar no animal. Caso alguém seja picado, procure atendimento médico imediatamente. A inspeção pode investigar frestas, materiais acumulados e entradas relacionadas à manutenção.",
+    "head": "Integração com a manutenção predial",
+    "body": "Informe se houve obras, movimentação de materiais ou abertura de áreas pouco utilizadas. O controle preventivo depende da identificação de abrigos e acessos, e não de promessas de proteção definitiva por aplicação química.",
+    "q": "É possível prevenir novos episódios?",
+    "a": "Redução de abrigos, vedação e controle de fontes de alimento são medidas relevantes, definidas conforme o imóvel."
+  },
+  "brooklin/aranhas": {
+    "intro": "Em uma sala de arquivo no Brooklin, teias entre caixas e mobiliário podem indicar espaços pouco movimentados. Um animal encontrado durante a abertura de volumes exige cautela: mantenha distância e não tente capturá-lo com as mãos. Procure atendimento médico se houver acidente.",
+    "head": "Organização de arquivos",
+    "body": "Identifique quais corredores e prateleiras podem ser acessados e se a movimentação dos documentos exige autorização. A investigação diferencia ocorrências ocasionais de condições que favorecem abrigos persistentes.",
+    "q": "Preciso tratar todos os arquivos?",
+    "a": "A necessidade depende dos pontos de ocorrência, da identificação e das condições observadas durante a inspeção."
+  },
+  "brooklin/pulgas": {
+    "intro": "Se um escritório no Brooklin permite a entrada de animais ou possui áreas de descanso com estofados, o aparecimento de insetos saltadores merece confirmação. Registre em quais assentos ou cômodos eles foram vistos e se houve circulação recente de pets. Coceira em funcionários não confirma pulgas por si só.",
+    "head": "Cuidados com tecidos e animais visitantes",
+    "body": "Identifique os estofados envolvidos e os horários disponíveis para preparação. Quando existem animais associados ao ambiente, oriente os responsáveis a consultar o veterinário; produtos ambientais não são destinados ao tratamento direto dos pets.",
+    "q": "Trocar o estofado resolve?",
+    "a": "A decisão depende da inspeção e da distribuição dos focos. Descartar um item sem avaliação pode ser desnecessário."
+  },
+  "brooklin/carrapatos": {
+    "intro": "Em um imóvel de uso misto no Brooklin com circulação de animais, carrapatos observados junto a uma área de descanso justificam investigação. Informe se o local possui jardim, garagem ou dependências externas usadas pelos pets. Não atribua automaticamente a origem a uma unidade vizinha.",
+    "head": "Delimitação das responsabilidades",
+    "body": "Combine com o gestor do imóvel o acesso aos espaços pertinentes. O tratamento ambiental não substitui os cuidados veterinários, e a avaliação deve considerar as áreas efetivamente frequentadas pelos animais.",
+    "q": "Quem deve orientar o tratamento do pet?",
+    "a": "O médico-veterinário. Se uma pessoa apresentar sintomas após exposição a carrapatos, deve procurar assistência médica."
+  },
+  "brooklin/percevejos": {
+    "intro": "Uma sala de descanso ou imóvel mobiliado no Brooklin pode receber bagagens, visitantes ou móveis provenientes de outros locais. Se aparecerem insetos ou manchas junto às costuras dos tecidos, preserve os sinais e evite movimentar o mobiliário entre salas até a avaliação.",
+    "head": "Controle da circulação de itens",
+    "body": "Registre quais ambientes receberam os objetos suspeitos e quais continuam em uso. A preparação pode exigir coordenação com a administração ou locador. Picadas isoladas não permitem identificar percevejos.",
+    "q": "Devo mandar os tecidos para outra unidade?",
+    "a": "Não sem orientação. O transporte de itens suspeitos pode espalhar a infestação."
+  },
+  "brooklin/mosquitos": {
+    "intro": "Em uma cobertura ou terraço de prédio comercial no Brooklin, recipientes com água acumulada merecem atenção mesmo quando os mosquitos incomodam apenas nos escritórios. Observe os pontos acessíveis sem subir em áreas de risco. Avise a manutenção sobre locais que exigem acesso especializado.",
+    "head": "Responsabilidade pela água acumulada",
+    "body": "A investigação precisa distinguir pontos sob controle dos ocupantes daqueles administrados pelo condomínio. A eliminação segura de água parada e a manutenção de estruturas são prioridades.",
+    "q": "O ar-condicionado pode ser investigado?",
+    "a": "Locais de coleta ou retenção de água associados a equipamentos podem ser avaliados pela manutenção, sem desmontagem improvisada."
+  },
+  "brooklin/moscas": {
+    "intro": "Quando moscas circulam entre a copa e o corredor de serviço de um edifício no Brooklin, vale comparar os horários de ocorrência com a retirada de resíduos e a abertura de portas. A fonte pode estar fora da sala em que os insetos são percebidos.",
+    "head": "Fluxo de resíduos no edifício",
+    "body": "Informe como o lixo é acondicionado até a coleta e onde estão os acessos de entregas. Medidas de exclusão e organização da limpeza podem integrar o plano, sempre protegendo alimentos e superfícies de preparo.",
+    "q": "É suficiente instalar uma tela?",
+    "a": "Uma barreira pode reduzir a entrada, mas não resolve uma fonte interna de proliferação que ainda esteja presente."
+  },
+  "brooklin/tracas": {
+    "intro": "Em um armário de uniformes ou uma copa corporativa no Brooklin, vestígios atribuídos a traças devem ser relacionados ao material afetado. Produtos secos armazenados e tecidos exigem investigações distintas. Fotografe os sinais e identifique quais compartimentos foram atingidos.",
+    "head": "Separação do material",
+    "body": "Informe os intervalos de reposição dos produtos e como os uniformes ou materiais são guardados. Evite aplicar químicos nos alimentos ou nas roupas. A preparação depende do foco identificado.",
+    "q": "Posso manter os demais itens no armário?",
+    "a": "A decisão depende da inspeção e das orientações de separação e proteção dos materiais."
+  },
+  "brooklin/brocas": {
+    "intro": "Orifícios em uma mesa de reunião de madeira no Brooklin podem ser antigos ou acompanhar atividade atual de insetos. Observe se há novo resíduo após a limpeza e identifique se as marcas aparecem em uma peça isolada ou em um conjunto de móveis.",
+    "head": "Preservação do patrimônio",
+    "body": "Avise se o móvel possui acabamento especial, valor patrimonial ou componentes fixados à construção. Antes de restaurar a superfície, solicite identificação dos vestígios. A avaliação estrutural é necessária quando houver suspeita de dano em elementos de sustentação.",
+    "q": "Preciso substituir o móvel?",
+    "a": "Não necessariamente. A extensão do dano e a possibilidade de acesso ao foco orientam a decisão."
+  },
+  "brooklin/lacraias": {
+    "intro": "Encontrar uma lacraia perto da entrada de uma garagem no Brooklin pode justificar uma inspeção de pontos úmidos e materiais abrigados. Mantenha distância e comunique o local à administração; não tente pegar o animal. A ocorrência não comprova por si só um foco permanente.",
+    "head": "Inspeção com o responsável pelo prédio",
+    "body": "Investigue, com autorização, a presença de umidade persistente, frestas e caixas guardadas. Se a condição exigir reparos, envolva a manutenção. Reduzir abrigos e corrigir entradas é parte da prevenção.",
+    "q": "Uma visita resolve um vazamento existente?",
+    "a": "Não. O controle de pragas não substitui reparos de manutenção que sejam necessários para eliminar condições favoráveis."
   }
 };
 const expansion=[];
