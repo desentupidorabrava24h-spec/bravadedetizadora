@@ -1,0 +1,29 @@
+name: Export repository ZIP
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact source commit
+        uses: actions/checkout@v4
+        with:
+          ref: 17c4cbfc12a84555169aac4034c1b81574bd7ee7
+          persist-credentials: false
+      - name: Prepare archive tree
+        run: |
+          mkdir -p export/bravadedetizadora-main
+          rsync -a --exclude='.git' --exclude='export' ./ export/bravadedetizadora-main/
+      - name: Upload repository archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: bravadedetizadora-main-completo
+          path: export/
+          compression-level: 6
+          include-hidden-files: true
+          if-no-files-found: error
