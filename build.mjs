@@ -1730,6 +1730,104 @@ const individualEditorial={
     "body": "Informe os pontos em que a água permanece retida e os materiais armazenados diretamente no piso. A inspeção deve orientar redução de abrigos e correções de acessos sem comprometer a circulação. Reparos de drenagem e infiltração devem ser encaminhados à manutenção.",
     "q": "Mudar as caixas de lugar elimina a ocorrência?",
     "a": "Pode reduzir abrigos, mas a prevenção também depende de investigar umidade e possíveis entradas. A movimentação deve ser feita com segurança."
+  },
+  "taboao-da-serra/baratas": {
+    "intro": "Em uma residência de Taboão da Serra com cozinha ligada diretamente à área de serviço, o registro de baratas em horários diferentes ajuda a distinguir possíveis abrigos internos de entradas ocasionais. Observe se os insetos aparecem junto à máquina de lavar, sob armários ou perto de embalagens recém-abertas, sem presumir que todos os pontos tenham a mesma origem.",
+    "head": "Investigação da ligação entre cozinha e lavanderia",
+    "body": "Informe quais móveis são fixos, onde ficam os alimentos e como os resíduos são armazenados. A inspeção deve identificar os insetos e avaliar os abrigos acessíveis antes de determinar o método. Proteja utensílios e alimentos conforme as instruções do responsável técnico.",
+    "q": "É necessário afastar os eletrodomésticos antes da visita?",
+    "a": "Somente quando for seguro e houver orientação. Equipamentos conectados a instalações elétricas ou hidráulicas não devem ser desmontados por conta própria."
+  },
+  "taboao-da-serra/ratos": {
+    "intro": "Em uma casa de Taboão da Serra com depósito sob a escada, embalagens danificadas e ruídos podem indicar atividade de roedores. Registre se os sinais aparecem também na garagem ou em passagens que dão acesso ao exterior. Evite tocar nos dejetos e não faça varrição a seco de resíduos suspeitos.",
+    "head": "Avaliação de compartimentos de difícil acesso",
+    "body": "Descreva os materiais guardados, as possíveis entradas e os horários de ocorrência dos ruídos. O planejamento deve combinar monitoramento, proteção de alimentos e exclusão de acessos, considerando crianças e animais. Não distribua rodenticidas sem orientação.",
+    "q": "Fechar o depósito impede novas ocorrências?",
+    "a": "Não necessariamente. A medida depende de identificar os trajetos e avaliar a atividade dos animais antes de vedar acessos."
+  },
+  "taboao-da-serra/cupins": {
+    "intro": "Em Taboão da Serra, uma escada de madeira ou armário instalado abaixo dela pode apresentar grânulos, asas ou alterações no acabamento. Fotografe os sinais antes de limpar ou restaurar a peça. A investigação deve diferenciar danos de umidade, insetos xilófagos e desgaste pelo uso.",
+    "head": "Madeira integrada à circulação da residência",
+    "body": "Informe se os elementos afetados são decorativos ou possuem função de sustentação. A escolha da intervenção depende da identificação da espécie e das possibilidades de acesso ao foco. Suspeitas de perda de resistência exigem avaliação estrutural especializada.",
+    "q": "Posso continuar usando uma escada com sinais de comprometimento?",
+    "a": "Se houver suspeita de perda de resistência, restrinja o uso conforme necessário e solicite avaliação da estrutura antes de qualquer intervenção."
+  },
+  "taboao-da-serra/formigas": {
+    "intro": "Uma trilha de formigas que atravessa a janela de uma cozinha em Taboão da Serra e alcança recipientes de alimentos pode continuar ativa após a limpeza. Registre os pontos de entrada e se os insetos também circulam em paredes ou armários sem alimentos aparentes. A observação ajuda a reconhecer as rotas utilizadas.",
+    "head": "Prevenção nos encontros entre esquadrias e paredes",
+    "body": "Proteja alimentos, retire resíduos e informe se há aberturas ou umidade perto das janelas. A avaliação deve identificar a espécie e os possíveis abrigos antes de propor medidas de controle. Evite aplicações improvisadas sobre bancadas e utensílios.",
+    "q": "Vedação da janela encerra a atividade?",
+    "a": "Pode reduzir uma rota de acesso, mas não confirma a eliminação de focos internos. A inspeção deve orientar a sequência adequada."
+  },
+  "taboao-da-serra/escorpioes": {
+    "intro": "Se um escorpião aparecer junto a um muro de contenção ou a uma passagem de serviço de um imóvel em Taboão da Serra, afaste moradores e animais do local. Não introduza as mãos nas frestas nem tente capturar o animal. Em caso de picada, procure atendimento médico imediatamente.",
+    "head": "Prevenção em passagens e desníveis",
+    "body": "Informe a existência de materiais acumulados, aberturas e locais pouco acessíveis. A avaliação deve orientar medidas seguras de organização, vedação e redução de condições favoráveis, sem interferir indevidamente em elementos estruturais. Uma aplicação química isolada não garante proteção.",
+    "q": "Devo preencher todas as aberturas do muro?",
+    "a": "Não faça alterações estruturais ou de drenagem sem orientação dos responsáveis. A vedação deve ser compatível com a segurança da construção."
+  },
+  "taboao-da-serra/aranhas": {
+    "intro": "Em Taboão da Serra, a descoberta de uma aranha atrás de objetos guardados sob uma escada ou em um depósito exige cuidado durante a movimentação dos materiais. Registre a frequência e os pontos de ocorrência sem aproximar as mãos. Em caso de acidente, procure assistência médica.",
+    "head": "Organização segura de espaços estreitos",
+    "body": "Informe quais compartimentos permanecem fechados e quais objetos podem ser acessados com segurança. A avaliação considera abrigos, entradas e disponibilidade de outros insetos. A presença de teias isoladas não justifica automaticamente aplicação química em todo o imóvel.",
+    "q": "Posso retirar as caixas antes da inspeção?",
+    "a": "Evite movimentar objetos de locais suspeitos se houver risco de contato. Solicite orientação sobre a preparação adequada."
+  },
+  "taboao-da-serra/pulgas": {
+    "intro": "Em uma residência de Taboão da Serra onde um gato circula entre o quarto e uma área coberta, pequenos insetos saltadores observados em mantas ou almofadas justificam investigação. Registre os locais de repouso e a frequência dos avistamentos. A coceira dos moradores não confirma a espécie.",
+    "head": "Cuidados com superfícies de descanso",
+    "body": "Combine orientação veterinária com avaliação ambiental e informe quais tecidos são utilizados pelo animal. Evite transportar itens suspeitos para outros imóveis antes de receber instruções. Não utilize produtos destinados ao ambiente diretamente nos pets.",
+    "q": "O controle precisa incluir os locais mais altos usados pelo gato?",
+    "a": "Informe ao profissional todos os pontos de repouso relevantes. A necessidade de intervenção depende dos sinais e das características das superfícies."
+  },
+  "taboao-da-serra/carrapatos": {
+    "intro": "Carrapatos encontrados perto de uma entrada de residência em Taboão da Serra podem motivar uma investigação dos trajetos percorridos pelos animais domésticos. Registre se há exemplares também junto a camas, rodapés ou objetos de transporte. Não atribua a origem a uma área pública ou propriedade vizinha sem evidência.",
+    "head": "Coordenação dos cuidados com o animal e a residência",
+    "body": "Descreva os locais frequentados pelos pets e consulte o veterinário sobre sua exposição. A avaliação ambiental deve definir os pontos relevantes de intervenção e orientar a preparação. Pessoas que apresentem sintomas após exposição devem procurar assistência médica.",
+    "q": "Preciso tratar uma área que o animal não frequenta?",
+    "a": "A decisão depende dos vestígios encontrados e da possibilidade de circulação dos carrapatos, não apenas da presença habitual do pet."
+  },
+  "taboao-da-serra/percevejos": {
+    "intro": "Em Taboão da Serra, a montagem de uma cama adquirida de segunda mão pode revelar insetos ou manchas nas junções que estavam ocultas. Preserve esses sinais para identificação e registre os ambientes pelos quais o móvel passou. Picadas isoladas não confirmam percevejos, e não é necessário descartar a cama precipitadamente.",
+    "head": "Inspeção de encaixes e móveis desmontáveis",
+    "body": "Informe quais peças foram desmontadas, onde estão armazenadas e se houve contato com outros móveis. A preparação deve evitar dispersão de possíveis focos e permitir acesso seguro às superfícies. O plano depende da identificação e do acompanhamento necessário.",
+    "q": "Posso desmontar o móvel novamente antes da visita?",
+    "a": "Solicite instruções antes de movimentar as peças. A desmontagem sem planejamento pode dispersar insetos ou ocultar evidências."
+  },
+  "taboao-da-serra/mosquitos": {
+    "intro": "Em imóveis de Taboão da Serra com áreas externas em diferentes níveis, recipientes esquecidos e pontos de drenagem podem acumular água após a chuva. A presença de mosquitos dentro da residência não identifica automaticamente o criadouro. Verifique os recipientes que possam ser alcançados com segurança.",
+    "head": "Prevenção em áreas externas com desníveis",
+    "body": "Elimine água parada de recipientes acessíveis e informe problemas de drenagem ao responsável pelo imóvel. Não suba em coberturas nem altere estruturas de contenção por conta própria. A redução de criadouros deve orientar o controle, mesmo quando houver necessidade de outras medidas.",
+    "q": "A água que permanece junto ao muro precisa de avaliação?",
+    "a": "Sim, quando o acúmulo é persistente. O responsável pela manutenção deve investigar a causa e definir a correção segura."
+  },
+  "taboao-da-serra/moscas": {
+    "intro": "Em um pequeno comércio de Taboão da Serra que utiliza um corredor lateral para retirada de resíduos, moscas podem ser percebidas tanto na área de descarte quanto na entrada de clientes. Observe se os episódios coincidem com a coleta, com a abertura de portas ou com o preparo de alimentos. Isso auxilia na investigação de fontes e acessos.",
+    "head": "Organização dos trajetos de resíduos",
+    "body": "Mantenha recipientes fechados, proteja alimentos e relate os horários de retirada. A inspeção deve verificar possíveis locais de proliferação e barreiras físicas, considerando a circulação de funcionários e clientes. Não aplique produtos sobre superfícies de preparo sem orientação técnica.",
+    "q": "Mudar o horário de retirada do lixo ajuda?",
+    "a": "Pode reduzir períodos de exposição dos resíduos, mas a efetividade depende também do acondicionamento e das fontes identificadas."
+  },
+  "taboao-da-serra/tracas": {
+    "intro": "Um armário instalado em uma área pouco ventilada de Taboão da Serra pode guardar roupas, papéis e caixas com materiais distintos. Ao encontrar danos atribuídos a traças, identifique o tipo de material afetado e registre os compartimentos envolvidos. A identificação precisa anteceder qualquer decisão sobre tratamento.",
+    "head": "Separação de materiais em espaços de armazenamento",
+    "body": "Informe se existem itens guardados por longos períodos e se há sinais de umidade. Não transfira objetos suspeitos para compartimentos limpos sem orientação, nem aplique químicos diretamente sobre roupas, documentos ou alimentos. A avaliação deve orientar medidas compatíveis com cada material.",
+    "q": "A falta de ventilação confirma a presença de traças?",
+    "a": "Não. As condições de armazenamento podem ser relevantes, mas a identificação depende dos insetos e dos vestígios encontrados."
+  },
+  "taboao-da-serra/brocas": {
+    "intro": "Em uma casa de Taboão da Serra, um corrimão ou móvel de madeira instalado há vários anos pode apresentar pequenos furos e resíduos. Observe se o pó reaparece após a limpeza, fotografe os sinais e informe se houve reparos recentes. Furos antigos não demonstram necessariamente atividade atual de brocas.",
+    "head": "Avaliação antes de reparar a madeira",
+    "body": "Descreva a função da peça e as faces que podem ser examinadas. Evite cobrir os furos ou lixar a superfície antes da identificação. Quando houver dúvida sobre a resistência de componentes de segurança ou sustentação, solicite avaliação especializada.",
+    "q": "Posso preencher os furos com massa?",
+    "a": "Aguarde a inspeção. O preenchimento pode esconder vestígios sem comprovar que a atividade dos insetos foi interrompida."
+  },
+  "taboao-da-serra/lacraias": {
+    "intro": "Uma lacraia encontrada em uma área de serviço próxima a um muro de Taboão da Serra pode motivar investigação de umidade e espaços de abrigo. Mantenha distância e registre se os episódios aparecem depois de chuvas ou também em períodos secos. Não tente procurar outros animais sob objetos com as mãos.",
+    "head": "Investigação de umidade em áreas de passagem",
+    "body": "Informe pontos de infiltração, objetos apoiados no piso e possíveis acessos entre os ambientes. O profissional deve orientar medidas proporcionais de prevenção, enquanto reparos de drenagem e umidade precisam ser encaminhados ao responsável pela manutenção.",
+    "q": "O controle de lacraias substitui a impermeabilização?",
+    "a": "Não. A correção das condições de umidade deve ser realizada separadamente quando necessária."
   }
 };
 const expansion=[];
