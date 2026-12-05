@@ -268,3 +268,7 @@ h3{font-size:20px;line-height:1.25;color:var(--ink)}
   .reviews-section{padding:22px 15px;border-radius:20px}
   .review-card{flex-basis:88vw;padding:18px}
 }
+
+.kicker{color:#b34b00}
+.section-shell.blue .kicker,.cta-panel .kicker{color:#fff}
+.service-card .service-card-body b{color:#b34b00}
