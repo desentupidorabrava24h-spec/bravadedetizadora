@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-const root='https://www.bravadedetizadora.com.br';
+const root='https://bravadedetizadora.com.br';
 const live=true;
 const brand='Brava Dedetizadora';
 const businessPhone='(11) 97500-6171';
