@@ -15,12 +15,114 @@ const guideLinks=guides.map(([id,title])=>'<a href="/guias/'+id+'">'+title+'</a>
 pages.push({path:'/guias',title:'Guias de prevenção e controle de pragas',desc:'Orientações para reconhecer sinais e preparar o imóvel.',body:'<div class="grid">'+guideLinks+'</div>'});
 for(const [id,title,desc] of guides)pages.push({path:'/guias/'+id,title,desc,body:'<h2>Orientação prática</h2><p>'+desc+'</p><h2>Quando solicitar ajuda</h2><p>Se houver sinais persistentes ou risco à saúde, procure avaliação profissional. Não misture produtos químicos.</p>'});
 
-// Rotas de expansão: revisão editorial e confirmação de cobertura antes da indexação.
+// Conteúdo editorial específico por praga; cobertura local exige validação independente.
+const editorial={
+  "baratas": [
+    "Baratas pequenas próximas a eletrodomésticos e baratas maiores em áreas de circulação podem indicar focos diferentes.",
+    "Observe frestas, rodapés, armários, motores de refrigeradores e locais com alimento ou umidade.",
+    "Retire resíduos alimentares e registre os pontos de avistamento sem aplicar produtos antes da inspeção.",
+    "O reaparecimento pode estar ligado a abrigos, acesso externo ou focos compartilhados.",
+    "A espécie, os abrigos acessíveis e a necessidade de retorno influenciam a proposta."
+  ],
+  "ratos": [
+    "Fezes, embalagens roídas, ruídos e marcas de passagem são sinais que merecem avaliação.",
+    "Verifique visualmente acessos, portas, depósitos e passagens de tubulação, sem tocar nos resíduos.",
+    "Mantenha alimentos protegidos e impeça o acesso de crianças e animais aos locais suspeitos.",
+    "O controle precisa considerar entrada, abrigo e alimento, não apenas a captura de indivíduos.",
+    "O perímetro, os pontos de acesso e o monitoramento necessário influenciam o orçamento."
+  ],
+  "cupins": [
+    "Asas descartadas, pequenos grânulos e túneis de terra são pistas, mas não confirmam a espécie isoladamente.",
+    "Examine visualmente batentes, móveis, rodapés e estruturas de madeira; danos estruturais exigem avaliação especializada.",
+    "Preserve amostras fotográficas dos sinais e evite desmontar peças comprometidas sem orientação.",
+    "Cupins de solo e de madeira seca exigem avaliações e tratamentos distintos.",
+    "Tipo de cupim, extensão da madeira afetada e acesso ao foco determinam a proposta."
+  ],
+  "formigas": [
+    "Trilhas recorrentes e atividade em frestas ou alimentos podem indicar pontos de forrageamento.",
+    "Observe horários de atividade, trajetos e possíveis entradas sem perturbar os ninhos.",
+    "Guarde alimentos em recipientes fechados e limpe resíduos; informe os trajetos observados.",
+    "Eliminar apenas as formigas visíveis pode não resolver a origem do problema.",
+    "Quantidade de focos, espécie e condições do imóvel afetam o plano de controle."
+  ],
+  "escorpioes": [
+    "Um escorpião encontrado no imóvel justifica atenção aos abrigos e aos acessos.",
+    "A avaliação considera frestas, entulho, materiais armazenados e presença de insetos que servem de alimento.",
+    "Não manuseie o animal. Afaste crianças e pets; em caso de picada procure atendimento médico imediatamente.",
+    "Redução de abrigos e vedação são medidas importantes; não há garantia de eliminação por uma aplicação isolada.",
+    "Área externa, acessos e medidas preventivas necessárias influenciam o orçamento."
+  ],
+  "aranhas": [
+    "Teias recorrentes e avistamentos em áreas pouco movimentadas ajudam a orientar a inspeção.",
+    "Observe depósitos, cantos, frestas e ambientes com insetos, mantendo distância de animais desconhecidos.",
+    "Evite manusear aranhas; em caso de acidente procure orientação médica.",
+    "Nem toda aranha representa o mesmo risco; a identificação orienta a conduta.",
+    "A extensão dos abrigos e os acessos condicionam a avaliação."
+  ],
+  "pulgas": [
+    "Coceira em animais e pequenos insetos saltadores no ambiente podem justificar investigação, sem confirmar o diagnóstico.",
+    "A inspeção ambiental considera tapetes, frestas, estofados e locais de descanso dos animais.",
+    "Combine a avaliação ambiental com orientação veterinária para os animais; não use produtos ambientais diretamente neles.",
+    "Estágios imaturos podem persistir no ambiente e exigir acompanhamento.",
+    "Área afetada, características dos tecidos e necessidade de retorno influenciam a proposta."
+  ],
+  "carrapatos": [
+    "Carrapatos observados em animais ou superfícies indicam necessidade de investigar os possíveis focos.",
+    "Examine visualmente abrigos, frestas e áreas externas frequentadas por animais.",
+    "Procure orientação veterinária para os pets e assistência médica se houver sintomas após exposição.",
+    "Controle ambiental e cuidados veterinários são medidas complementares.",
+    "Dimensão das áreas externas, abrigos e acompanhamento necessário determinam o orçamento."
+  ],
+  "percevejos": [
+    "Manchas escuras em costuras, exúvias e insetos próximos ao leito são pistas; picadas isoladas não confirmam infestação.",
+    "Cabeceiras, costuras de colchões, mobiliário e frestas próximas ao descanso merecem inspeção.",
+    "Evite transportar objetos suspeitos para outros cômodos antes de receber orientação.",
+    "A dispersão e os ovos podem exigir acompanhamento após a intervenção.",
+    "Quantidade de ambientes, mobiliário e extensão do foco influenciam a proposta."
+  ],
+  "mosquitos": [
+    "Mosquitos recorrentes e recipientes com água parada justificam investigação de criadouros.",
+    "Observe recipientes, calhas e áreas de acúmulo de água acessíveis com segurança.",
+    "Elimine água parada quando isso puder ser feito com segurança e mantenha reservatórios protegidos.",
+    "A prevenção depende do controle dos criadouros, não apenas de medidas contra adultos.",
+    "Número de pontos de água, extensão externa e frequência de monitoramento influenciam o plano."
+  ],
+  "moscas": [
+    "Moscas recorrentes próximas a resíduos ou alimentos podem indicar fontes de atração.",
+    "Avalie recipientes de lixo, acessos, áreas de preparo e locais com matéria orgânica.",
+    "Proteja alimentos e mantenha resíduos acondicionados; não aplique produtos sobre superfícies alimentares.",
+    "A remoção da fonte de atração é parte essencial da prevenção.",
+    "Tipo de estabelecimento, fontes de atração e medidas de exclusão determinam o orçamento."
+  ],
+  "tracas": [
+    "Danos em tecidos ou alimentos armazenados podem ter causas distintas e exigem identificação.",
+    "Verifique armários, despensas e materiais armazenados para localizar sinais.",
+    "Separe itens suspeitos conforme orientação e evite aplicar químicos em roupas ou alimentos.",
+    "Identificar se o foco está em alimentos ou fibras ajuda a escolher medidas adequadas.",
+    "Tipo de material afetado, quantidade de armários e extensão da infestação influenciam a proposta."
+  ],
+  "brocas": [
+    "Orifícios e pó fino em madeira podem indicar atividade de insetos, mas é necessário distinguir a origem.",
+    "Registre fotos de móveis e peças afetadas, sem comprometer elementos estruturais.",
+    "Não cubra os sinais antes da avaliação e evite intervenções improvisadas na madeira.",
+    "A identificação diferencia brocas de outros insetos xilófagos.",
+    "Tipo de madeira, extensão e acesso às peças influenciam o orçamento."
+  ],
+  "lacraias": [
+    "Avistamentos em ambientes úmidos e abrigados podem indicar condições favoráveis à presença desses animais.",
+    "A inspeção considera frestas, materiais acumulados e áreas úmidas.",
+    "Não manuseie o animal; mantenha crianças e pets afastados.",
+    "Correção de umidade, redução de abrigos e vedação ajudam na prevenção.",
+    "Quantidade de acessos, áreas úmidas e condições do imóvel influenciam a proposta."
+  ]
+};
 const expansion=[];
 for(const [id,name,region,detail] of territories){
  for(const [sid,title,desc] of services){
   if(expansion.length>=397)break;
-  expansion.push({path:'/regioes/'+id+'/'+sid,title:title+' em '+name,desc:desc+' Consulte disponibilidade em '+name,service:true,review:true,body:'<p><a href="/regioes/'+id+'">Dedetização em '+name+'</a> · <a href="/servicos/'+sid+'">'+title+'</a></p><h2>O que será avaliado</h2><p>'+desc+'</p><h2>Planejamento do atendimento</h2><p>'+detail+' Informe o endereço em '+name+' e os sinais observados para confirmar disponibilidade, acesso e orçamento.</p><h2>Cuidados com o imóvel</h2><p>Informe a presença de animais, crianças e pessoas sensíveis. O responsável pelo serviço deve orientar a preparação e o retorno ao ambiente de acordo com o tratamento selecionado.</p><h2>Solicitação de avaliação</h2><p>Descreva o tipo de imóvel, a extensão do problema e os locais em que observou sinais da praga. Não aplique misturas químicas antes da inspeção.</p>'});
+  const [signs,inspection,prep,followup,price]=editorial[sid];
+  const body='<p><a href="/regioes/'+id+'">Dedetização em '+name+'</a> · <a href="/servicos/'+sid+'">'+title+'</a></p><h2>Como reconhecer o problema</h2><p>'+signs+'</p><h2>Onde a inspeção deve se concentrar</h2><p>'+inspection+'</p><p>'+desc+'</p><h2>Planejamento para imóveis em '+name+'</h2><p>'+detail+' Para confirmar atendimento na região '+region+', informe endereço, tipo de imóvel e restrições de acesso. Em residências, comunique a presença de crianças e animais. Em empresas e condomínios, alinhe horários e áreas compartilhadas com o responsável.</p><h2>Preparação e prevenção</h2><p>'+prep+'</p><p>'+followup+'</p><h2>Orçamento e acompanhamento</h2><p>'+price+' O valor e a necessidade de retorno só podem ser definidos após avaliação.</p><h2>Perguntas frequentes</h2><h3>Como saber se preciso de '+title.toLowerCase()+'?</h3><p>'+signs+'</p><h3>O que devo informar ao solicitar atendimento em '+name+'?</h3><p>Informe os sinais observados, endereço e características do imóvel. '+inspection+'</p><h3>Quando posso voltar ao ambiente?</h3><p>O responsável pelo serviço deve informar o prazo de reentrada conforme o produto e o ambiente. Siga as instruções de segurança recebidas.</p><p>Leia também: <a href="/guias/preparar-imovel">preparação do imóvel</a> e <a href="/guias/orcamento-dedetizacao">fatores do orçamento</a>.</p>';
+  expansion.push({path:'/regioes/'+id+'/'+sid,title:title+' em '+name,desc:price+' Consulte disponibilidade em '+name,service:true,review:true,body});
  }
 }
 pages.push(...expansion);
