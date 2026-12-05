@@ -1632,6 +1632,104 @@ const individualEditorial={
     "body": "Relate os locais com umidade, frestas e materiais armazenados. A manutenção deve investigar possíveis infiltrações e adotar correções compatíveis com as funções de segurança das instalações. A avaliação de pragas orienta medidas ambientais, mas não substitui reparos necessários.",
     "q": "Posso vedar a abertura de uma porta de emergência?",
     "a": "Não altere componentes de segurança sem avaliação e autorização dos responsáveis técnicos. A prevenção deve preservar as funções originais da instalação."
+  },
+  "osasco/baratas": {
+    "intro": "Em Osasco, uma loja com estoque no mezanino e atendimento no térreo pode perceber baratas em locais diferentes ao longo do dia. Registre se os insetos aparecem durante a abertura de caixas, perto de uma copa ou ao fechar o estabelecimento. Esses detalhes ajudam a distinguir entradas ocasionais de abrigos que permanecem ativos no imóvel.",
+    "head": "Inspeção em dois níveis de operação",
+    "body": "Informe como são transportadas as mercadorias entre os pavimentos e quais áreas ficam fechadas durante o expediente. A avaliação deve contemplar os pontos com sinais, proteger produtos e orientar a preparação de cada setor antes de qualquer aplicação.",
+    "q": "É preciso fechar a loja inteira?",
+    "a": "O isolamento necessário depende dos focos, do método indicado e da circulação de pessoas. As condições de retomada devem ser informadas pelo responsável técnico."
+  },
+  "osasco/ratos": {
+    "intro": "Em um centro de distribuição de Osasco, danos em volumes próximos às docas podem levantar suspeita de roedores sem que existam sinais no escritório. Registre a posição das mercadorias afetadas e as ocorrências durante os turnos. Não toque em dejetos nem os remova por varrição a seco.",
+    "head": "Investigação de docas e rotas de armazenagem",
+    "body": "Descreva os horários em que as portas permanecem abertas, a disposição das cargas e os pontos de descarte. A avaliação deve integrar monitoramento e exclusão de acessos, protegendo funcionários e produtos. Não distribua rodenticidas por conta própria.",
+    "q": "O controle precisa acompanhar a movimentação das cargas?",
+    "a": "Sim, quando os trajetos de mercadorias interferem nos acessos e nos pontos de monitoramento. A programação depende das condições observadas."
+  },
+  "osasco/cupins": {
+    "intro": "Uma estante de exposição em Osasco pode apresentar grânulos na base ou asas descartadas junto à vitrine. Antes de substituir a peça, fotografe os sinais e registre se há vestígios em outras estruturas de madeira. O desgaste causado pela montagem e desmontagem de expositores não deve ser confundido automaticamente com atividade de cupins.",
+    "head": "Avaliação de expositores e instalações fixas",
+    "body": "Informe se a peça é modular, se pertence ao estabelecimento ou ao proprietário do imóvel e se possui acabamento especial. A identificação da espécie e do foco orienta a intervenção. Danos em componentes de sustentação exigem análise estrutural especializada.",
+    "q": "Desmontar a vitrine facilita o controle?",
+    "a": "Pode facilitar o acesso em alguns casos, mas a desmontagem deve ser discutida após a inspeção para preservar vestígios e evitar intervenções desnecessárias."
+  },
+  "osasco/formigas": {
+    "intro": "Em uma loja de Osasco, formigas que atravessam a área de atendimento até uma máquina de café podem seguir trajetos pouco visíveis sob os balcões. Observe se aparecem antes da abertura, depois das pausas dos funcionários ou mesmo sem alimentos expostos. A recorrência ajuda a direcionar a investigação.",
+    "head": "Controle de rotas em espaços de atendimento",
+    "body": "Informe onde ficam os recipientes de bebidas e os pontos de limpeza, além das áreas acessíveis atrás dos balcões. Proteja os produtos e evite aplicações improvisadas. A espécie e a distribuição das trilhas devem orientar as medidas adotadas.",
+    "q": "Mudar a máquina de café de lugar resolve?",
+    "a": "Não necessariamente. A mudança pode alterar a atração, mas não confirma que os abrigos ou acessos tenham sido eliminados."
+  },
+  "osasco/escorpioes": {
+    "intro": "Um escorpião avistado durante a retirada de caixas de uma sala de armazenamento em Osasco exige restringir o acesso imediato. Não tente capturá-lo nem procure outros exemplares introduzindo as mãos entre os volumes. Em caso de picada, procure atendimento médico imediatamente.",
+    "head": "Segurança durante inventários e reorganizações",
+    "body": "Informe se os materiais permaneciam guardados há muito tempo, se há frestas e se houve mudanças recentes no ambiente. O profissional deve orientar a redução segura dos abrigos e a prevenção de entradas. Uma aplicação química isolada não garante proteção contra acidentes.",
+    "q": "Posso continuar o inventário em outro corredor?",
+    "a": "A área suspeita deve permanecer isolada. Os responsáveis pelo local precisam avaliar a possibilidade de continuar atividades em espaços não afetados."
+  },
+  "osasco/aranhas": {
+    "intro": "Uma aranha encontrada atrás de painéis de exposição ou sob uma prateleira de estoque em Osasco não confirma, por si só, uma infestação. Informe se houve outros avistamentos e em quais circunstâncias. Mantenha distância e não tente manusear o animal; em caso de acidente, procure atendimento médico.",
+    "head": "Avaliação antes de reorganizar prateleiras",
+    "body": "Descreva quais expositores podem ser deslocados com segurança e quais áreas ficam pouco movimentadas. A inspeção considera abrigos, entradas e presença de outros insetos. As medidas devem ser proporcionais ao risco identificado e preservar os produtos armazenados.",
+    "q": "É necessário retirar todos os produtos do estoque?",
+    "a": "A preparação depende dos locais suspeitos e do acesso necessário. Evite movimentar materiais com risco de contato antes de receber orientação."
+  },
+  "osasco/pulgas": {
+    "intro": "Em Osasco, um apartamento com sofá utilizado por animais visitantes pode apresentar pequenos insetos saltadores após uma mudança na rotina. Registre os assentos, tapetes e locais de repouso relacionados aos avistamentos. Não atribua a origem a um visitante sem evidência, e não use coceira isolada como confirmação.",
+    "head": "Investigação de estofados de uso compartilhado",
+    "body": "Descreva quais animais frequentam o imóvel e organize orientação veterinária quando pertinente. Antes de encaminhar capas ou tecidos para limpeza externa, solicite instruções para limitar a dispersão. Produtos ambientais não devem ser aplicados diretamente nos pets.",
+    "q": "O controle precisa incluir um cômodo sem animais?",
+    "a": "Somente se houver sinais ou condições relevantes identificadas na avaliação. A circulação de objetos também deve ser considerada."
+  },
+  "osasco/carrapatos": {
+    "intro": "Ao encontrar carrapatos perto de uma caixa de transporte de animais em Osasco, registre se os exemplares aparecem também nas áreas onde o pet permanece depois das viagens. A ocorrência pode envolver o animal e o ambiente, mas a origem não deve ser presumida a partir de um único achado.",
+    "head": "Cuidados com objetos de transporte e repouso",
+    "body": "Informe ao veterinário a rotina do animal e descreva ao profissional ambiental os locais de guarda da caixa, mantas e camas. Planeje a preparação sem espalhar itens suspeitos. Pessoas que apresentem sintomas após exposição devem procurar assistência médica.",
+    "q": "Higienizar a caixa de transporte basta?",
+    "a": "Não necessariamente. A necessidade de outras medidas depende dos sinais encontrados no animal e nos ambientes que ele frequenta."
+  },
+  "osasco/percevejos": {
+    "intro": "Um imóvel de Osasco que recebe bagagens e visitantes com frequência pode precisar de avaliação quando surgem vestígios nas costuras de um sofá ou junto à cabeceira. Registre os sinais e a movimentação recente dos objetos sem atribuir responsabilidade a determinada pessoa. Marcas na pele não confirmam a espécie.",
+    "head": "Organização de bagagens sem dispersão",
+    "body": "Informe quais móveis e cômodos foram utilizados e onde as malas permanecem guardadas. Evite levar objetos suspeitos para o carro, depósitos ou outros imóveis. A inspeção deve identificar os focos e orientar a preparação e o acompanhamento.",
+    "q": "Posso guardar as malas em outro endereço?",
+    "a": "Evite transferi-las sem instruções. O deslocamento de itens suspeitos pode disseminar insetos e dificultar a investigação."
+  },
+  "osasco/mosquitos": {
+    "intro": "Em Osasco, um estabelecimento que utiliza uma área externa para guardar carrinhos, recipientes ou materiais de exposição deve verificar possíveis acúmulos de água após a chuva. Mosquitos observados junto à entrada não demonstram que a origem esteja naquele ponto. A investigação deve começar pelos locais acessíveis com segurança.",
+    "head": "Rotina de inspeção entre períodos de abertura",
+    "body": "Organize os objetos para que não retenham água e comunique à manutenção os problemas de drenagem. Evite acessar estruturas elevadas por conta própria. O controle de criadouros deve continuar mesmo se forem indicadas medidas adicionais contra mosquitos adultos.",
+    "q": "Uma porta fechada evita a necessidade de verificar o pátio?",
+    "a": "Não. Barreiras podem reduzir entradas, mas não substituem a prevenção de criadouros na propriedade."
+  },
+  "osasco/moscas": {
+    "intro": "Uma praça de alimentação ou cozinha comercial em Osasco pode apresentar moscas próximo a bandejas devolvidas e recipientes de resíduos. Observe se os insetos se concentram nesses pontos ou se chegam pelas entradas durante horários de maior movimento. Essa distinção ajuda a investigar as fontes sem presumir que a área inteira esteja comprometida.",
+    "head": "Organização do retorno de bandejas e descarte",
+    "body": "Descreva os horários de recolhimento, a limpeza dos recipientes e os trajetos até o armazenamento de resíduos. O controle deve proteger alimentos e superfícies, investigar locais de proliferação e considerar barreiras físicas quando adequadas.",
+    "q": "A limpeza das mesas encerra o problema?",
+    "a": "Pode reduzir a atração, mas não elimina necessariamente fontes que permaneçam em recipientes ou setores de descarte."
+  },
+  "osasco/tracas": {
+    "intro": "Em um comércio de Osasco que recebe tecidos embalados ou produtos secos, sinais de insetos em um lote recém-aberto precisam ser registrados antes que os itens sejam distribuídos. Diferencie danos em fibras de vestígios em alimentos ou papéis. O termo traça abrange insetos que exigem avaliações diferentes.",
+    "head": "Rastreabilidade dos itens armazenados",
+    "body": "Preserve a identificação dos lotes, registre os compartimentos atingidos e separe os produtos suspeitos conforme orientação. A identificação deve preceder medidas de manejo, evitando aplicação direta de químicos sobre mercadorias sensíveis.",
+    "q": "É necessário devolver todos os lotes ao fornecedor?",
+    "a": "Não automaticamente. Primeiro identifique os materiais atingidos e receba orientação sobre sua separação e destinação."
+  },
+  "osasco/brocas": {
+    "intro": "Em Osasco, uma peça de madeira utilizada em montagem de estandes pode apresentar furos após sucessivos transportes. Registre se existe produção recente de pó quando a peça está parada e se os sinais estão concentrados em uma face. Danos de montagem e marcas antigas não confirmam brocas.",
+    "head": "Avaliação de peças modulares antes da remontagem",
+    "body": "Informe quais peças serão transportadas, como são armazenadas e se possuem função de sustentação. Preserve as evidências antes de lixar ou pintar. A inspeção diferencia insetos xilófagos de outros danos; suspeitas de perda de resistência exigem avaliação especializada.",
+    "q": "Posso remontar o estande com a peça suspeita?",
+    "a": "Solicite avaliação antes da reutilização, especialmente se houver comprometimento da resistência ou possibilidade de transportar insetos."
+  },
+  "osasco/lacraias": {
+    "intro": "Uma lacraia observada na passagem entre uma garagem comercial e uma sala de estoque em Osasco pode motivar a investigação de frestas e umidade. Mantenha distância e registre se os episódios ocorrem após chuva ou limpeza. Não tente procurar outros animais sob objetos com as mãos.",
+    "head": "Prevenção em transições de piso e áreas de serviço",
+    "body": "Informe os pontos em que a água permanece retida e os materiais armazenados diretamente no piso. A inspeção deve orientar redução de abrigos e correções de acessos sem comprometer a circulação. Reparos de drenagem e infiltração devem ser encaminhados à manutenção.",
+    "q": "Mudar as caixas de lugar elimina a ocorrência?",
+    "a": "Pode reduzir abrigos, mas a prevenção também depende de investigar umidade e possíveis entradas. A movimentação deve ser feita com segurança."
   }
 };
 const expansion=[];
