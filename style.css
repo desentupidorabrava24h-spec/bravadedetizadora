@@ -272,3 +272,5 @@ h3{font-size:20px;line-height:1.25;color:var(--ink)}
 .kicker{color:#b34b00}
 .section-shell.blue .kicker,.cta-panel .kicker{color:#fff}
 .service-card .service-card-body b{color:#b34b00}
+.float-whatsapp .whatsapp-brand-icon,.mobile-cta .whatsapp-brand-icon{display:block;object-fit:contain;filter:brightness(0) invert(1)}
+.mobile-cta .whatsapp-brand-icon{width:19px;height:19px;flex:0 0 19px}
