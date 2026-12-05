@@ -2024,6 +2024,202 @@ const individualEditorial={
     "body": "Informe infiltrações, pontos de drenagem e materiais apoiados no solo. A inspeção pode orientar vedação e redução de abrigos, enquanto reparos de manutenção devem ser realizados separadamente.",
     "q": "É necessário retirar toda a vegetação?",
     "a": "Não. A prevenção deve ser direcionada às condições específicas de abrigo e acesso."
+  },
+  "carapicuiba/baratas": {
+    "intro": "Em Carapicuíba, uma residência com cozinha compacta e área de serviço integrada pode apresentar baratas em pontos diferentes do mesmo ambiente. Registre se os insetos aparecem junto aos eletrodomésticos, ralos ou armários e em quais horários. A recorrência ajuda a diferenciar entradas ocasionais de possíveis abrigos internos.",
+    "head": "Inspeção em ambientes integrados",
+    "body": "Informe onde ficam os alimentos, os resíduos e os pontos de água. A avaliação deve considerar frestas, passagens de tubulação e áreas de difícil acesso sem desmontagem improvisada. Proteja utensílios e alimentos conforme orientação.",
+    "q": "Preciso retirar todos os eletrodomésticos?",
+    "a": "Não necessariamente. O responsável pela inspeção deve indicar o que precisa ser afastado com segurança e o que pode permanecer no local."
+  },
+  "carapicuiba/ratos": {
+    "intro": "Em Carapicuíba, sinais de roedores podem surgir em garagens, depósitos ou áreas de serviço antes de serem percebidos dentro da residência. Registre ruídos, marcas de roedura e vestígios por ambiente. Evite contato direto com dejetos e não faça varrição a seco.",
+    "head": "Avaliação dos acessos entre garagem e casa",
+    "body": "Descreva portões, frestas, depósitos e locais onde ficam alimentos ou ração. O plano deve combinar monitoramento e exclusão de entradas, considerando pessoas e animais que utilizam o imóvel.",
+    "q": "Fechar uma abertura encontrada resolve o problema?",
+    "a": "Pode ajudar, mas a vedação deve ser planejada após avaliar a atividade e os possíveis trajetos dos animais."
+  },
+  "carapicuiba/cupins": {
+    "intro": "Em Carapicuíba, portas, batentes e móveis de madeira podem apresentar resíduos ou asas descartadas sem que seja possível identificar o foco apenas pela aparência. Fotografe os sinais antes de limpar e registre em quais peças aparecem.",
+    "head": "Investigação de madeira em diferentes ambientes",
+    "body": "Informe se as peças são fixas ou móveis e se há sinais de umidade. A identificação da espécie orienta a intervenção. Quando houver suspeita de perda de resistência em componentes estruturais, solicite avaliação especializada.",
+    "q": "Um batente afetado significa infestação em toda a casa?",
+    "a": "Não. A extensão depende da espécie, dos focos encontrados e das condições das demais peças."
+  },
+  "carapicuiba/formigas": {
+    "intro": "Uma trilha de formigas que atravessa uma bancada em Carapicuíba pode reaparecer mesmo depois da limpeza. Observe se os insetos entram por frestas, tomadas ou junções e se buscam alimento ou água. A rota ajuda a direcionar a investigação.",
+    "head": "Controle de trilhas em áreas de uso diário",
+    "body": "Proteja alimentos e informe os pontos de entrada observados. Evite aplicações improvisadas sobre bancadas ou utensílios. A espécie e os abrigos identificados devem orientar o controle.",
+    "q": "A limpeza diária elimina as formigas?",
+    "a": "Pode reduzir fontes de atração, mas não garante a eliminação de colônias já estabelecidas."
+  },
+  "carapicuiba/escorpioes": {
+    "intro": "Se um escorpião for encontrado em Carapicuíba perto de materiais guardados ou em uma passagem estreita, afaste pessoas e animais do ponto. Não tente capturá-lo e procure atendimento médico imediatamente em caso de picada.",
+    "head": "Prevenção em áreas de armazenamento e passagem",
+    "body": "Informe a existência de caixas, telhas, frestas ou objetos pouco movimentados. A avaliação deve orientar redução segura de abrigos e medidas de vedação, sem prometer proteção absoluta por aplicação química.",
+    "q": "Posso mexer nos objetos para procurar outros escorpiões?",
+    "a": "Não é recomendado fazer uma busca improvisada. Mantenha o local restrito e aguarde orientação profissional."
+  },
+  "carapicuiba/aranhas": {
+    "intro": "Em Carapicuíba, uma aranha encontrada atrás de caixas ou móveis pouco movimentados deve ser observada sem contato direto. Registre se os avistamentos são recorrentes e se ocorrem em áreas internas ou externas. Em caso de acidente, procure atendimento médico.",
+    "head": "Inspeção de abrigos pouco movimentados",
+    "body": "Descreva os pontos com armazenamento prolongado, frestas e entradas para outros insetos. A prevenção pode envolver organização e redução de abrigos, sem necessidade de aplicação generalizada.",
+    "q": "Teias em um canto significam infestação?",
+    "a": "Não necessariamente. A avaliação deve considerar a frequência dos avistamentos e as condições do local."
+  },
+  "carapicuiba/pulgas": {
+    "intro": "Em uma residência de Carapicuíba onde cães ou gatos utilizam sofá, camas e área externa, pequenos insetos saltadores podem aparecer em superfícies diferentes. Registre os locais de repouso e a frequência dos avistamentos. Coceira isolada não confirma pulgas.",
+    "head": "Cuidados integrados com os pets e o ambiente",
+    "body": "Combine orientação veterinária com a avaliação ambiental. Informe quais tecidos e áreas são usados pelos animais e evite transferir itens suspeitos sem instruções.",
+    "q": "Tratar só o animal resolve?",
+    "a": "Não necessariamente. O ambiente pode conter estágios do inseto e precisa ser avaliado quando houver sinais."
+  },
+  "carapicuiba/carrapatos": {
+    "intro": "Carrapatos encontrados próximos a camas de animais ou rodapés em Carapicuíba exigem atenção ao pet e aos ambientes frequentados. Registre onde os exemplares aparecem e informe a rotina do animal ao veterinário.",
+    "head": "Avaliação dos locais de circulação dos animais",
+    "body": "Descreva quintal, garagem, áreas cobertas e objetos de repouso. O tratamento veterinário e a avaliação ambiental têm funções complementares. Pessoas com sintomas após exposição devem procurar assistência médica.",
+    "q": "Preciso tratar todos os cômodos?",
+    "a": "A abrangência depende dos vestígios encontrados e da circulação dos animais, não apenas da presença do pet."
+  },
+  "carapicuiba/percevejos": {
+    "intro": "Em Carapicuíba, a compra de um colchão ou sofá usado pode motivar investigação se surgirem manchas ou insetos nas costuras. Preserve os sinais e registre os ambientes pelos quais o móvel passou. Picadas isoladas não confirmam percevejos.",
+    "head": "Inspeção antes de movimentar móveis suspeitos",
+    "body": "Informe quais itens foram deslocados recentemente e quais cômodos apresentam sinais. Evite transportar o móvel para outro endereço antes de receber orientação.",
+    "q": "Descartar o sofá encerra o problema?",
+    "a": "Não há garantia, e o transporte pode espalhar insetos. A avaliação deve ocorrer antes de qualquer descarte."
+  },
+  "carapicuiba/mosquitos": {
+    "intro": "Em Carapicuíba, baldes, vasos, recipientes e áreas de serviço podem acumular água depois da chuva. A presença de mosquitos dentro da casa não identifica automaticamente o criadouro. Verifique apenas pontos acessíveis e seguros.",
+    "head": "Prevenção nos pontos de água do imóvel",
+    "body": "Elimine água parada de recipientes, mantenha reservatórios protegidos e informe problemas de drenagem à manutenção. O controle de criadouros deve acompanhar qualquer outra medida.",
+    "q": "Uma aplicação resolve sem retirar a água parada?",
+    "a": "Não. A redução de criadouros é essencial para diminuir novas gerações de mosquitos."
+  },
+  "carapicuiba/moscas": {
+    "intro": "Em uma residência ou pequeno comércio de Carapicuíba, moscas podem se concentrar perto de resíduos, alimentos ou portas de acesso. Observe se a atividade aumenta em horários específicos e se diminui após a limpeza.",
+    "head": "Identificação de fontes e acessos",
+    "body": "Proteja alimentos, mantenha recipientes fechados e informe os locais de maior concentração. A inspeção deve diferenciar fontes internas de simples entrada de insetos.",
+    "q": "Fechar a porta resolve?",
+    "a": "Pode reduzir a entrada, mas não elimina fontes de proliferação que estejam presentes no interior."
+  },
+  "carapicuiba/tracas": {
+    "intro": "Em Carapicuíba, roupas, papéis e alimentos secos podem apresentar insetos diferentes conhecidos popularmente como traças. Registre o material atingido e o compartimento onde os sinais aparecem.",
+    "head": "Separação dos materiais afetados",
+    "body": "Informe as condições de armazenamento e umidade. Não aplique produtos diretamente sobre roupas, documentos ou alimentos. A identificação orienta a medida correta.",
+    "q": "Preciso esvaziar todos os armários?",
+    "a": "Não necessariamente. A preparação depende dos compartimentos afetados e do inseto identificado."
+  },
+  "carapicuiba/brocas": {
+    "intro": "Pequenos furos em móveis de madeira de Carapicuíba podem ser antigos ou recentes. Observe se há pó novo após a limpeza e preserve os sinais antes de lixar ou pintar.",
+    "head": "Avaliação antes de restaurar móveis",
+    "body": "Informe o acabamento, a função da peça e se existem sinais em outras madeiras. Componentes estruturais com suspeita de perda de resistência exigem avaliação especializada.",
+    "q": "Tapar os furos resolve?",
+    "a": "Não. O preenchimento pode esconder sinais sem eliminar a possível atividade dos insetos."
+  },
+  "carapicuiba/lacraias": {
+    "intro": "Lacraias encontradas em áreas úmidas, banheiros ou corredores de Carapicuíba podem estar relacionadas a condições de abrigo e umidade. Mantenha distância e registre onde aparecem com mais frequência.",
+    "head": "Investigação de umidade e frestas",
+    "body": "Informe infiltrações, objetos apoiados no piso e passagens entre ambientes. A prevenção pode incluir correção de umidade e vedação adequada.",
+    "q": "A dedetização substitui o reparo do vazamento?",
+    "a": "Não. O reparo deve ser realizado separadamente quando necessário."
+  },
+  "maua/baratas": {
+    "intro": "Em Mauá, um comércio com estoque nos fundos e copa para funcionários pode apresentar baratas em setores distintos. Registre se os insetos aparecem junto a caixas recebidas, alimentos ou equipamentos de cozinha. Isso ajuda a diferenciar possíveis entradas de abrigos internos.",
+    "head": "Inspeção por setores do estabelecimento",
+    "body": "Informe a rotina de recebimento, descarte e limpeza. A avaliação deve proteger produtos e superfícies de preparo e identificar os pontos com atividade antes de definir o método.",
+    "q": "É necessário tratar estoque e copa juntos?",
+    "a": "A abrangência depende dos vestígios e das conexões entre os setores. A inspeção deve indicar onde a intervenção é necessária."
+  },
+  "maua/ratos": {
+    "intro": "Em Mauá, um galpão ou comércio pode perceber sinais de roedores perto de portas de carga, estoques ou áreas de resíduos. Registre os pontos de ocorrência e evite contato com dejetos. Não faça varrição a seco.",
+    "head": "Avaliação de acessos operacionais",
+    "body": "Descreva horários de abertura, locais de armazenamento e pontos de descarte. O plano deve combinar monitoramento e exclusão de acessos, protegendo pessoas e mercadorias.",
+    "q": "Fechar o portão fora do expediente resolve?",
+    "a": "Pode reduzir entradas, mas não elimina atividade já existente dentro do imóvel. A avaliação deve considerar os trajetos identificados."
+  },
+  "maua/cupins": {
+    "intro": "Em Mauá, armários, portas e estruturas de madeira de um imóvel comercial podem apresentar resíduos ou asas descartadas. Fotografe os sinais e registre em quais peças aparecem antes de restaurar.",
+    "head": "Identificação antes de intervenção na madeira",
+    "body": "Informe se as peças são móveis, fixas ou estruturais. A espécie e a distribuição dos focos orientam o tratamento. Danos com possível perda de resistência exigem avaliação especializada.",
+    "q": "Preciso trocar toda a madeira afetada?",
+    "a": "Não necessariamente. A decisão depende da extensão do dano e das possibilidades de acesso ao foco."
+  },
+  "maua/formigas": {
+    "intro": "Formigas que atravessam a copa ou a área de atendimento de um comércio em Mauá podem utilizar rotas sob balcões e divisórias. Observe os horários e pontos de entrada sem interromper a trilha com produtos improvisados.",
+    "head": "Controle de rotas em áreas de trabalho",
+    "body": "Proteja alimentos e informe onde os insetos aparecem com mais frequência. A identificação da espécie e dos abrigos deve orientar as medidas.",
+    "q": "Mudar os alimentos de lugar resolve?",
+    "a": "Pode reduzir a atração em um ponto, mas não confirma a eliminação dos focos."
+  },
+  "maua/escorpioes": {
+    "intro": "Se um escorpião for encontrado em Mauá próximo a materiais de manutenção ou áreas pouco movimentadas, afaste as pessoas e não tente capturá-lo. Em caso de picada, procure atendimento médico imediatamente.",
+    "head": "Prevenção em áreas operacionais",
+    "body": "Informe se existem materiais acumulados, frestas ou obras recentes. A avaliação deve orientar redução segura de abrigos e medidas de vedação, sem depender apenas de aplicação química.",
+    "q": "Posso continuar usando a área?",
+    "a": "O ponto de risco deve ser isolado até avaliação. A necessidade de restringir outros setores depende das condições encontradas."
+  },
+  "maua/aranhas": {
+    "intro": "Em Mauá, uma aranha encontrada atrás de equipamentos ou em um depósito deve ser observada sem contato. Registre a frequência e os locais de ocorrência. Em caso de acidente, procure atendimento médico.",
+    "head": "Inspeção de depósitos e áreas técnicas",
+    "body": "Informe quais equipamentos não podem ser movimentados e onde há materiais guardados por longos períodos. A prevenção pode envolver organização e redução de abrigos.",
+    "q": "É preciso tratar todo o depósito?",
+    "a": "Não automaticamente. A intervenção deve ser proporcional aos sinais e ao risco identificado."
+  },
+  "maua/pulgas": {
+    "intro": "Em uma residência de Mauá com animais domésticos, pequenos insetos saltadores podem aparecer em tapetes, sofás ou camas de pets. Registre os locais de repouso e a frequência dos avistamentos. Coceira isolada não confirma a espécie.",
+    "head": "Cuidados com animais e superfícies",
+    "body": "Combine orientação veterinária com avaliação ambiental. Informe os locais frequentados pelos pets e evite movimentar tecidos suspeitos sem instruções.",
+    "q": "Tratar apenas o pet é suficiente?",
+    "a": "Não necessariamente. O ambiente pode conter estágios do inseto e precisa ser avaliado quando houver sinais."
+  },
+  "maua/carrapatos": {
+    "intro": "Carrapatos encontrados em Mauá perto de cães, canis ou áreas de repouso exigem investigação do animal e do ambiente. Registre os pontos de ocorrência e informe a rotina do pet ao veterinário.",
+    "head": "Avaliação dos espaços frequentados pelos animais",
+    "body": "Descreva quintal, garagem, áreas cobertas e locais de descanso. O tratamento veterinário e a avaliação ambiental devem ser coordenados.",
+    "q": "Preciso tratar todo o quintal?",
+    "a": "Não necessariamente. A abrangência depende dos sinais e das áreas realmente relacionadas à ocorrência."
+  },
+  "maua/percevejos": {
+    "intro": "Em Mauá, sinais de percevejos podem aparecer em colchões, sofás ou camas após movimentação de móveis ou bagagens. Preserve os vestígios e registre os ambientes envolvidos. Marcas na pele não confirmam a infestação.",
+    "head": "Inspeção sem dispersar objetos",
+    "body": "Informe quais móveis foram deslocados e evite transferir itens suspeitos para outros cômodos. A avaliação deve definir os focos e orientar a preparação.",
+    "q": "Descartar o colchão resolve?",
+    "a": "Não há garantia e o transporte pode espalhar insetos. A inspeção deve vir antes do descarte."
+  },
+  "maua/mosquitos": {
+    "intro": "Em Mauá, recipientes, lonas e áreas externas podem acumular água depois da chuva. A presença de mosquitos dentro do imóvel não identifica automaticamente a origem. Verifique apenas pontos seguros.",
+    "head": "Prevenção em pátios e áreas externas",
+    "body": "Elimine água parada de recipientes e encaminhe problemas de drenagem à manutenção. O controle de criadouros deve continuar mesmo quando houver outras medidas profissionais.",
+    "q": "Pulverizar periodicamente substitui a inspeção?",
+    "a": "Não. A redução de criadouros é fundamental para prevenir novas gerações."
+  },
+  "maua/moscas": {
+    "intro": "Em um comércio ou residência de Mauá, moscas podem se concentrar perto de resíduos, áreas de preparo ou entradas. Observe os horários e se a atividade diminui após a limpeza.",
+    "head": "Organização de resíduos e alimentos",
+    "body": "Proteja alimentos, mantenha recipientes fechados e informe os pontos de maior concentração. A inspeção deve investigar fontes de proliferação e entradas.",
+    "q": "Telas resolvem sozinhas?",
+    "a": "Podem reduzir entradas, mas não eliminam fontes internas de proliferação."
+  },
+  "maua/tracas": {
+    "intro": "Em Mauá, roupas, papéis e alimentos armazenados podem apresentar insetos diferentes chamados de traças. Registre qual material foi atingido e em quais compartimentos.",
+    "head": "Identificação do material afetado",
+    "body": "Informe as condições de armazenamento e evite aplicação direta de produtos em roupas ou alimentos. A espécie identificada orienta a medida correta.",
+    "q": "Preciso descartar tudo?",
+    "a": "Não automaticamente. A avaliação deve determinar quais itens realmente estão comprometidos."
+  },
+  "maua/brocas": {
+    "intro": "Pequenos furos e pó em móveis ou bancadas de madeira em Mauá podem indicar atividade recente ou marcas antigas. Observe se o resíduo reaparece e preserve os sinais antes de restaurar.",
+    "head": "Avaliação da madeira antes do reparo",
+    "body": "Informe o acabamento, a função da peça e se existem sinais em outras madeiras. Componentes estruturais com perda de resistência exigem avaliação especializada.",
+    "q": "Verniz resolve o problema?",
+    "a": "Não há garantia. O acabamento pode esconder sinais sem atingir insetos no interior da madeira."
+  },
+  "maua/lacraias": {
+    "intro": "Lacraias encontradas em Mauá perto de áreas úmidas, depósitos ou passagens de serviço podem indicar condições de abrigo. Mantenha distância e registre a recorrência.",
+    "head": "Correção de umidade e acessos",
+    "body": "Informe infiltrações, frestas e materiais apoiados no piso. A prevenção pode envolver manutenção e vedação adequada.",
+    "q": "A dedetização resolve sem corrigir a umidade?",
+    "a": "Não necessariamente. A manutenção das condições do imóvel é parte importante da prevenção."
   }
 };
 const expansion=[];
