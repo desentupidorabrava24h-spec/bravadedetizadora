@@ -3282,7 +3282,7 @@ const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')
 const phone=businessPhone;
 const contact=businessPhoneDigits;
 const publicImage=(file,width=960)=>'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width='+width;
-const pexelsHero=width=>'https://images.pexels.com/photos/4176222/pexels-photo-4176222.jpeg?auto=compress&fit=crop&w='+width+'&q=82';
+const pexelsHero=width=>'https://img.magnific.com/fotos-gratis/pessoa-irreconhecivel-com-roupa-de-protecao-quimica-branca-fazendo-a-desinfeccao-de-areas-publicas-para-impedir-a-disseminacao-do-virus-corona-altamente-contagioso_342744-869.jpg?semt=ais_hybrid&w='+Math.min(width,740)+'&q=80';
 const imageMap={
   baratas:'Common cockroach.jpg',
   ratos:'Brown Rat (Rattus norvegicus).jpg',
