@@ -84,6 +84,8 @@ h3{font-size:20px;line-height:1.25;color:var(--ink)}
 .section-heading{display:flex;justify-content:space-between;gap:22px;align-items:flex-end;margin-bottom:22px}
 .section-heading p{max-width:620px;margin:0;color:var(--muted)}
 .kicker{display:block;color:var(--orange);font-size:12px;font-weight:900;letter-spacing:.17em;text-transform:uppercase;margin-bottom:8px}
+.section-shell.blue .kicker,.cta-panel .kicker{color:#fff}
+.service-card b{color:#b34b00}
 .underline{position:relative;display:inline-block}
 .underline:after{content:"";position:absolute;left:2%;right:6%;bottom:-7px;height:5px;border-radius:999px;background:var(--orange);transform:rotate(-1deg)}
 
