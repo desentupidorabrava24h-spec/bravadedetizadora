@@ -3307,7 +3307,7 @@ const localImageSlugs=new Set();
 const imageCredits=[];
 const cleanMetadata=value=>String(value||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
 for(const [slug,file] of Object.entries(imageMap)){
- if(/^https?:\/\//.test(file))continue;
+ if(file.startsWith('http'))continue;
  try{
   const query=new URLSearchParams({action:'query',format:'json',titles:'File:'+file,prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:'960'});
   const metaResponse=await fetch('https://commons.wikimedia.org/w/api.php?'+query,{headers:{'User-Agent':'BravaDedetizadoraSiteBuild/1.0'},signal:AbortSignal.timeout(25000)});
@@ -3371,8 +3371,8 @@ const cityImageMap={
 };
 const defaultCityFile='Cidade de São Paulo.jpg';
 const imageValue=slug=>imageMap[slug]||imageMap.baratas;
-const imageForSlug=slug=>localImageSlugs.has(slug)?'/assets/'+slug+'-960.webp':(/^https?:\\/\\//.test(imageValue(slug))?imageValue(slug):publicImage(imageValue(slug),960));
-const imageSrcset=slug=>localImageSlugs.has(slug)?[480,760,960].map(w=>'/assets/'+slug+'-'+w+'.webp '+w+'w').join(', '):(/^https?:\\/\\//.test(imageValue(slug))?imageValue(slug):[480,760,960].map(w=>publicImage(imageValue(slug),w)+' '+w+'w').join(', '));
+const imageForSlug=slug=>localImageSlugs.has(slug)?'/assets/'+slug+'-960.webp':(imageValue(slug).startsWith('http')?imageValue(slug):publicImage(imageValue(slug),960));
+const imageSrcset=slug=>localImageSlugs.has(slug)?[480,760,960].map(w=>'/assets/'+slug+'-'+w+'.webp '+w+'w').join(', '):(imageValue(slug).startsWith('http')?imageValue(slug):[480,760,960].map(w=>publicImage(imageValue(slug),w)+' '+w+'w').join(', '));
 const slugForPage=p=>{const last=p.path.split('/').filter(Boolean).at(-1)||'';return services.some(([s])=>s===last)?last:''};
 const territoryIdForPage=p=>p.path.startsWith('/regioes/')?p.path.split('/').filter(Boolean)[1]||'':(p.path==='/regioes'?'sao-paulo':'');
 const territoryNameMap=new Map(territories.map(([id,name])=>[id,name]));
