@@ -2220,6 +2220,300 @@ const individualEditorial={
     "body": "Informe infiltrações, frestas e materiais apoiados no piso. A prevenção pode envolver manutenção e vedação adequada.",
     "q": "A dedetização resolve sem corrigir a umidade?",
     "a": "Não necessariamente. A manutenção das condições do imóvel é parte importante da prevenção."
+  },
+  "barueri/baratas": {
+    "intro": "Em Barueri, um escritório em edifício comercial pode perceber baratas primeiro na copa ou junto aos armários de apoio. Registre se os insetos aparecem após entregas, durante a limpeza ou fora do horário de expediente. Isso ajuda a diferenciar ocorrências trazidas em embalagens de possíveis abrigos internos.",
+    "head": "Inspeção coordenada com a administração do prédio",
+    "body": "Informe os horários disponíveis, a localização das áreas técnicas e se há circulação por corredores ou copas compartilhadas. A avaliação deve proteger alimentos, equipamentos e superfícies de uso comum antes de definir a intervenção.",
+    "q": "O prédio inteiro precisa ser tratado?",
+    "a": "Não necessariamente. A necessidade depende dos sinais e das conexões entre as áreas onde os insetos aparecem."
+  },
+  "barueri/ratos": {
+    "intro": "Em Barueri, um depósito corporativo ou sala de arquivos pode apresentar danos em caixas, cabos ou materiais armazenados antes que um roedor seja visto. Registre os pontos de ocorrência e evite contato com dejetos. Não faça varrição a seco de resíduos suspeitos.",
+    "head": "Avaliação de acessos em imóveis corporativos",
+    "body": "Descreva portas de serviço, shafts, depósitos e pontos de descarte. O plano deve combinar monitoramento, exclusão de entradas e segurança para funcionários e visitantes.",
+    "q": "A administração do edifício deve participar?",
+    "a": "Quando os possíveis acessos envolvem áreas comuns, a coordenação com a administração ajuda a organizar a investigação e os reparos."
+  },
+  "barueri/cupins": {
+    "intro": "Em Barueri, móveis planejados, painéis de madeira e portas de escritórios podem apresentar pequenos resíduos ou asas descartadas. Fotografe os sinais antes de limpar e registre se aparecem em uma única peça ou em diferentes ambientes.",
+    "head": "Avaliação de marcenaria corporativa",
+    "body": "Informe se os elementos são removíveis ou integrados à construção. A identificação da espécie e do foco orienta o método. Componentes com função estrutural e suspeita de perda de resistência exigem avaliação especializada.",
+    "q": "É necessário desmontar os móveis planejados?",
+    "a": "Não automaticamente. A inspeção deve definir os pontos de acesso antes de qualquer desmontagem."
+  },
+  "barueri/formigas": {
+    "intro": "Uma trilha de formigas entre a copa e as estações de trabalho em Barueri pode aparecer apenas em determinados horários. Observe se os insetos buscam alimentos, água ou percorrem juntas e divisórias, sem aplicar produtos improvisados.",
+    "head": "Controle em ambientes de trabalho compartilhados",
+    "body": "Informe os pontos de consumo de alimentos e as áreas de limpeza. A identificação da espécie deve orientar medidas direcionadas, preservando equipamentos e superfícies usadas pelos colaboradores.",
+    "q": "Mudar o local do café resolve?",
+    "a": "Pode reduzir uma fonte de atração, mas não confirma a eliminação do foco."
+  },
+  "barueri/escorpioes": {
+    "intro": "Se um escorpião for encontrado em uma garagem ou área técnica de Barueri, isole o ponto e mantenha pessoas afastadas. Não tente capturá-lo. Em caso de picada, procure atendimento médico imediatamente.",
+    "head": "Prevenção em áreas técnicas e de estacionamento",
+    "body": "Informe obras recentes, materiais armazenados e frestas observadas. A avaliação deve orientar redução de abrigos e vedação segura, respeitando as instalações do edifício.",
+    "q": "Posso bloquear a área técnica por conta própria?",
+    "a": "Restrinja o acesso imediato ao ponto de risco e coordene qualquer alteração física com os responsáveis pelo prédio."
+  },
+  "barueri/aranhas": {
+    "intro": "Em Barueri, aranhas podem aparecer atrás de arquivos, mobiliário pouco utilizado ou em áreas técnicas. Registre a recorrência e evite contato direto. Em caso de acidente, procure atendimento médico.",
+    "head": "Inspeção sem interferir em equipamentos",
+    "body": "Informe quais áreas exigem autorização ou desligamento técnico. A prevenção deve considerar abrigos, entradas e presença de outros insetos, sem intervenções improvisadas em instalações.",
+    "q": "É preciso pulverizar a sala inteira?",
+    "a": "Não automaticamente. A medida deve ser proporcional aos sinais e ao risco identificado."
+  },
+  "barueri/pulgas": {
+    "intro": "Em um apartamento de Barueri com pets, pequenos insetos saltadores podem aparecer em sofás, tapetes ou camas dos animais. Registre os locais de repouso e a frequência dos avistamentos. Coceira isolada não confirma pulgas.",
+    "head": "Cuidados com tecidos e circulação dos pets",
+    "body": "Combine orientação veterinária com avaliação ambiental. Evite levar tecidos suspeitos a lavanderias compartilhadas sem instruções e não aplique produtos ambientais diretamente nos animais.",
+    "q": "Tratar apenas o pet resolve?",
+    "a": "Não necessariamente. O ambiente pode conter estágios do inseto e deve ser avaliado quando houver sinais."
+  },
+  "barueri/carrapatos": {
+    "intro": "Carrapatos encontrados em uma unidade residencial de Barueri precisam ser relacionados aos ambientes frequentados pelos animais. Registre onde aparecem e informe a rotina do pet ao veterinário, sem atribuir a origem à área comum sem evidência.",
+    "head": "Delimitação entre unidade e áreas compartilhadas",
+    "body": "Descreva os trajetos do animal e os objetos de repouso. A avaliação ambiental deve separar o que pertence à unidade do que depende da administração do condomínio.",
+    "q": "É preciso tratar o espaço pet do condomínio?",
+    "a": "Somente se houver indícios que justifiquem essa medida. A origem não deve ser presumida."
+  },
+  "barueri/percevejos": {
+    "intro": "Em Barueri, um apartamento mobiliado ou unidade de locação temporária pode apresentar sinais de percevejos em colchões ou sofás. Preserve manchas, insetos ou exúvias e registre a movimentação recente de bagagens e móveis.",
+    "head": "Inspeção de imóveis mobiliados",
+    "body": "Informe quais cômodos e itens foram utilizados e evite transferir objetos suspeitos para outras unidades. A preparação deve limitar a dispersão e facilitar a identificação.",
+    "q": "Trocar o colchão resolve?",
+    "a": "Não há garantia. A inspeção deve definir a extensão do problema antes de qualquer descarte."
+  },
+  "barueri/mosquitos": {
+    "intro": "Em Barueri, varandas, áreas técnicas e jardins de condomínio podem conter recipientes ou pontos de retenção de água. A presença de mosquitos dentro da unidade não identifica automaticamente a origem.",
+    "head": "Prevenção em áreas privativas e comuns",
+    "body": "Elimine água parada de recipientes acessíveis e comunique à administração pontos que dependam de manutenção. Não acesse áreas técnicas sem autorização.",
+    "q": "A aplicação no apartamento elimina mosquitos do prédio?",
+    "a": "Não necessariamente. O controle depende da identificação dos criadouros e das áreas envolvidas."
+  },
+  "barueri/moscas": {
+    "intro": "Em um restaurante ou cafeteria de Barueri, moscas podem se concentrar perto de resíduos, entregas ou portas de serviço. Observe os horários e se a atividade diminui após a limpeza.",
+    "head": "Fluxo de alimentos e descarte",
+    "body": "Proteja alimentos, mantenha resíduos fechados e descreva os pontos de maior concentração. A inspeção deve buscar fontes de proliferação e possíveis entradas.",
+    "q": "Telas resolvem sozinhas?",
+    "a": "Podem reduzir a entrada, mas não eliminam fontes internas de proliferação."
+  },
+  "barueri/tracas": {
+    "intro": "Em Barueri, arquivos, uniformes e alimentos armazenados podem apresentar insetos diferentes chamados popularmente de traças. Registre o tipo de material afetado e a localização dos sinais.",
+    "head": "Separação por tipo de material",
+    "body": "Informe as condições de armazenamento e umidade. Não aplique produtos diretamente sobre documentos, roupas ou alimentos sem orientação.",
+    "q": "É necessário esvaziar todo o arquivo?",
+    "a": "Não necessariamente. A preparação depende dos compartimentos e do inseto identificado."
+  },
+  "barueri/brocas": {
+    "intro": "Pequenos furos em móveis corporativos ou painéis de madeira em Barueri podem ser antigos ou recentes. Observe se há produção nova de pó e preserve os sinais antes de reparar.",
+    "head": "Avaliação de peças com acabamento especial",
+    "body": "Informe a função e o acabamento das peças. A inspeção deve distinguir brocas, cupins e danos antigos. Elementos estruturais com perda de resistência exigem avaliação especializada.",
+    "q": "Posso envernizar antes da visita?",
+    "a": "Não é recomendado, pois o acabamento pode esconder vestígios importantes."
+  },
+  "barueri/lacraias": {
+    "intro": "Lacraias encontradas em subsolos, áreas técnicas ou corredores úmidos de Barueri podem indicar condições favoráveis de abrigo. Mantenha distância e registre a recorrência.",
+    "head": "Manutenção de áreas com umidade",
+    "body": "Informe infiltrações, frestas e objetos apoiados no piso. A prevenção deve ser coordenada com os reparos necessários no imóvel.",
+    "q": "A dedetização substitui a correção de infiltração?",
+    "a": "Não. A manutenção deve ser realizada separadamente quando necessária."
+  },
+  "itapecerica-da-serra/baratas": {
+    "intro": "Em Itapecerica da Serra, uma casa com cozinha próxima ao quintal pode apresentar baratas tanto em áreas internas quanto externas. Registre onde os insetos aparecem e se a atividade muda após chuva, limpeza ou abertura de portas.",
+    "head": "Inspeção de transição entre casa e quintal",
+    "body": "Informe ralos, passagens de tubulação, recipientes de lixo e alimentos de animais. A avaliação deve diferenciar entradas externas de possíveis abrigos internos.",
+    "q": "É preciso tratar toda a área externa?",
+    "a": "Não necessariamente. A intervenção deve ser direcionada aos pontos relacionados aos sinais encontrados."
+  },
+  "itapecerica-da-serra/ratos": {
+    "intro": "Em Itapecerica da Serra, depósitos, garagens e quintais podem apresentar sinais de roedores antes do interior da residência. Registre marcas, ruídos e danos e evite contato com dejetos.",
+    "head": "Avaliação do perímetro do imóvel",
+    "body": "Descreva portões, depósitos, ração e áreas de armazenamento. O plano deve combinar monitoramento e exclusão de acessos, sem uso improvisado de iscas.",
+    "q": "Fechar todos os acessos resolve?",
+    "a": "A vedação ajuda, mas deve ser planejada após avaliar a atividade e os trajetos dos animais."
+  },
+  "itapecerica-da-serra/cupins": {
+    "intro": "Em Itapecerica da Serra, madeira próxima ao solo, decks e móveis externos podem apresentar sinais de cupins ou desgaste por umidade. Fotografe resíduos, túneis ou asas antes de restaurar as peças.",
+    "head": "Madeira em contato com áreas externas",
+    "body": "Informe quais peças ficam expostas ao tempo e se há sinais em estruturas internas. A identificação da espécie orienta o tratamento.",
+    "q": "O deck afetado significa que a casa inteira está comprometida?",
+    "a": "Não. A extensão depende dos focos identificados e da espécie envolvida."
+  },
+  "itapecerica-da-serra/formigas": {
+    "intro": "Uma trilha de formigas que sai do jardim e entra na cozinha em Itapecerica da Serra oferece pistas sobre a rota dos insetos. Observe se buscam alimentos ou água e por onde acessam o imóvel.",
+    "head": "Controle direcionado às rotas ativas",
+    "body": "Proteja alimentos e informe vasos, frestas e pontos de umidade próximos às trilhas. A espécie deve orientar as medidas.",
+    "q": "É necessário tratar todo o jardim?",
+    "a": "Não. A intervenção deve ser proporcional ao problema identificado."
+  },
+  "itapecerica-da-serra/escorpioes": {
+    "intro": "Se um escorpião for encontrado em Itapecerica da Serra entre telhas, madeiras ou objetos armazenados, afaste pessoas e animais. Não tente capturá-lo. Em caso de picada, procure atendimento médico imediatamente.",
+    "head": "Prevenção em quintais e depósitos externos",
+    "body": "Informe materiais acumulados, frestas e locais pouco movimentados. A avaliação deve orientar redução segura de abrigos e vedação.",
+    "q": "Posso remover o material antes da inspeção?",
+    "a": "Evite movimentar locais suspeitos sem orientação quando houver risco de contato."
+  },
+  "itapecerica-da-serra/aranhas": {
+    "intro": "Em Itapecerica da Serra, áreas verdes e depósitos podem abrigar aranhas sem que isso represente infestação interna. Registre se os avistamentos também ocorrem dentro da casa.",
+    "head": "Avaliação entre ambiente natural e residência",
+    "body": "Informe pontos de entrada, materiais armazenados e áreas pouco movimentadas. A prevenção deve ser proporcional ao risco observado.",
+    "q": "Toda aranha no quintal precisa ser eliminada?",
+    "a": "Não. A presença externa deve ser analisada no contexto da recorrência e da exposição das pessoas."
+  },
+  "itapecerica-da-serra/pulgas": {
+    "intro": "Em uma casa de Itapecerica da Serra onde animais circulam pelo quintal e pela residência, pulgas podem aparecer em tecidos e áreas de descanso. Registre onde os insetos são observados.",
+    "head": "Planejamento dos ambientes usados pelos pets",
+    "body": "Combine orientação veterinária com avaliação ambiental e informe os locais de repouso dos animais. Evite mover tecidos suspeitos sem instruções.",
+    "q": "Tratar só o quintal resolve?",
+    "a": "Depende da distribuição dos sinais e dos locais frequentados pelos animais."
+  },
+  "itapecerica-da-serra/carrapatos": {
+    "intro": "Carrapatos encontrados em áreas de descanso de cães em Itapecerica da Serra exigem atenção ao animal e ao ambiente. Registre se aparecem em casinhas, pisos, muros ou dentro da residência.",
+    "head": "Integração com acompanhamento veterinário",
+    "body": "Informe os trajetos dos animais e a existência de áreas verdes. O veterinário cuida do pet; a avaliação ambiental define as medidas no imóvel.",
+    "q": "É preciso tratar todo o terreno?",
+    "a": "Não necessariamente. A abrangência deve acompanhar os focos e os locais de circulação dos animais."
+  },
+  "itapecerica-da-serra/percevejos": {
+    "intro": "Em Itapecerica da Serra, móveis usados ou quartos de hóspedes podem apresentar sinais de percevejos em colchões ou sofás. Preserve os vestígios e registre os itens envolvidos.",
+    "head": "Inspeção antes de movimentar objetos",
+    "body": "Informe a circulação recente de móveis, bagagens e roupas. Evite transferir itens suspeitos para outros cômodos.",
+    "q": "Descartar o colchão resolve?",
+    "a": "Não há garantia, e o transporte pode espalhar insetos."
+  },
+  "itapecerica-da-serra/mosquitos": {
+    "intro": "Em Itapecerica da Serra, áreas externas, recipientes, calhas e vasos podem acumular água após chuva. A presença de mosquitos dentro da casa não identifica automaticamente o criadouro.",
+    "head": "Prevenção em imóveis com áreas abertas",
+    "body": "Elimine água parada de recipientes acessíveis e encaminhe problemas de drenagem à manutenção. Não acesse telhados sem segurança.",
+    "q": "A pulverização substitui a retirada da água?",
+    "a": "Não. A redução dos criadouros é essencial para prevenir novas gerações."
+  },
+  "itapecerica-da-serra/moscas": {
+    "intro": "Em residências de Itapecerica da Serra com churrasqueira ou refeições ao ar livre, moscas podem se concentrar perto de alimentos, resíduos ou áreas dos pets. Observe os horários de maior atividade.",
+    "head": "Organização das fontes de atração",
+    "body": "Proteja alimentos, mantenha resíduos fechados e informe onde ocorre a maior concentração. A inspeção deve diferenciar entrada externa de proliferação local.",
+    "q": "Fechar a área gourmet resolve?",
+    "a": "Pode reduzir a entrada, mas não elimina fontes internas de proliferação."
+  },
+  "itapecerica-da-serra/tracas": {
+    "intro": "Em Itapecerica da Serra, armários, despensas e depósitos podem apresentar insetos diferentes conhecidos como traças. Registre qual material foi afetado.",
+    "head": "Conservação de tecidos e alimentos",
+    "body": "Informe as condições de armazenamento e umidade. Não aplique produtos diretamente sobre roupas, documentos ou alimentos.",
+    "q": "Preciso descartar tudo?",
+    "a": "Não automaticamente. A extensão dos danos e a identificação do inseto orientam a decisão."
+  },
+  "itapecerica-da-serra/brocas": {
+    "intro": "Furos e pó em móveis, portas ou estruturas de madeira em Itapecerica da Serra podem ser sinais antigos ou recentes. Observe se o resíduo reaparece.",
+    "head": "Inspeção antes de restaurar a madeira",
+    "body": "Informe a função e o acabamento das peças. Componentes estruturais com suspeita de perda de resistência exigem avaliação especializada.",
+    "q": "Verniz resolve o problema?",
+    "a": "Não há garantia. O acabamento pode ocultar sinais sem atingir insetos no interior da madeira."
+  },
+  "itapecerica-da-serra/lacraias": {
+    "intro": "Lacraias encontradas perto de áreas úmidas, jardins ou depósitos em Itapecerica da Serra podem indicar condições de abrigo. Mantenha distância e registre a recorrência.",
+    "head": "Investigação de umidade e acessos",
+    "body": "Informe infiltrações, pontos de drenagem e materiais apoiados no solo. A prevenção pode incluir manutenção e vedação.",
+    "q": "A dedetização substitui o reparo da umidade?",
+    "a": "Não. A manutenção das condições do imóvel é parte importante da prevenção."
+  },
+  "embu-guacu/baratas": {
+    "intro": "Em Embu-Guaçu, uma residência com varanda e cozinha conectadas pode apresentar baratas em diferentes pontos do imóvel. Registre se os insetos aparecem perto de alimentos, ralos ou portas externas e em quais horários.",
+    "head": "Inspeção de acessos entre áreas internas e externas",
+    "body": "Informe onde ficam resíduos, ração e pontos de água. A avaliação deve distinguir possíveis entradas de abrigos internos antes de definir o tratamento.",
+    "q": "É necessário tratar a varanda e a cozinha?",
+    "a": "A necessidade depende dos sinais encontrados e da relação entre os ambientes."
+  },
+  "embu-guacu/ratos": {
+    "intro": "Em Embu-Guaçu, depósitos, garagens e quintais podem apresentar sinais de roedores sem que haja avistamentos dentro da casa. Registre marcas, ruídos e danos e evite contato com dejetos.",
+    "head": "Avaliação dos limites da propriedade",
+    "body": "Descreva acessos, materiais armazenados e locais com alimentos ou ração. O plano deve combinar monitoramento e exclusão de entradas.",
+    "q": "Colocar isca no quintal resolve?",
+    "a": "Não é recomendado improvisar. A posição e o tipo de controle devem ser definidos após a avaliação."
+  },
+  "embu-guacu/cupins": {
+    "intro": "Em Embu-Guaçu, peças de madeira em áreas externas ou próximas ao solo podem apresentar sinais de cupins ou desgaste por umidade. Fotografe os vestígios antes de restaurar.",
+    "head": "Madeira exposta e contato com o terreno",
+    "body": "Informe se as peças são estruturais, decorativas ou móveis. A identificação da espécie orienta a intervenção e a necessidade de ampliar a inspeção.",
+    "q": "Trocar a peça afetada resolve?",
+    "a": "Não necessariamente. É preciso verificar se existem outros focos no imóvel."
+  },
+  "embu-guacu/formigas": {
+    "intro": "Uma trilha de formigas que parte do quintal e alcança alimentos dentro de casa em Embu-Guaçu pode revelar apenas uma rota de alimentação. Observe por onde entram e quais recursos procuram.",
+    "head": "Investigação de rotas e abrigos",
+    "body": "Proteja alimentos e informe frestas, vasos e pontos de umidade. A identificação da espécie deve orientar medidas direcionadas.",
+    "q": "Eliminar a trilha visível basta?",
+    "a": "Não necessariamente. A atividade pode retornar enquanto o foco não for identificado."
+  },
+  "embu-guacu/escorpioes": {
+    "intro": "Se um escorpião for encontrado em Embu-Guaçu entre materiais guardados ou perto de muros, afaste pessoas e animais. Não tente capturá-lo. Em caso de picada, procure atendimento médico imediatamente.",
+    "head": "Prevenção em áreas externas e depósitos",
+    "body": "Informe materiais acumulados, frestas e locais pouco movimentados. A avaliação deve orientar redução segura de abrigos e vedação.",
+    "q": "Posso revirar o depósito antes da visita?",
+    "a": "Evite movimentar locais suspeitos sem orientação quando houver risco de contato."
+  },
+  "embu-guacu/aranhas": {
+    "intro": "Em Embu-Guaçu, aranhas podem aparecer em depósitos, garagens e áreas verdes. Registre se os avistamentos também ocorrem dentro da residência e evite contato direto.",
+    "head": "Avaliação de abrigos e entradas",
+    "body": "Informe materiais armazenados, frestas e áreas pouco movimentadas. A prevenção deve considerar a exposição das pessoas e a recorrência.",
+    "q": "Teias no quintal significam infestação?",
+    "a": "Não necessariamente. A presença externa deve ser avaliada no contexto do risco."
+  },
+  "embu-guacu/pulgas": {
+    "intro": "Em Embu-Guaçu, cães e gatos que circulam pelo quintal e pela casa podem levar pulgas a camas, tapetes e estofados. Registre os locais de repouso e a frequência dos avistamentos.",
+    "head": "Cuidados com animais e ambiente",
+    "body": "Combine orientação veterinária com avaliação ambiental e evite mover tecidos suspeitos sem instruções.",
+    "q": "Tratar só os pets resolve?",
+    "a": "Não necessariamente. O ambiente pode conter estágios do inseto."
+  },
+  "embu-guacu/carrapatos": {
+    "intro": "Carrapatos encontrados em Embu-Guaçu perto de canis, áreas de descanso ou dentro da residência exigem investigação do animal e do ambiente. Registre os pontos de ocorrência.",
+    "head": "Avaliação dos espaços frequentados pelos pets",
+    "body": "Informe os trajetos dos animais e a existência de áreas verdes. O veterinário orienta os cuidados do pet e a avaliação ambiental define as medidas no imóvel.",
+    "q": "Preciso tratar todo o quintal?",
+    "a": "Não necessariamente. A abrangência depende dos focos e da circulação dos animais."
+  },
+  "embu-guacu/percevejos": {
+    "intro": "Em Embu-Guaçu, móveis trazidos de outro imóvel ou quartos de hóspedes podem apresentar sinais de percevejos. Preserve manchas, insetos ou exúvias e registre os objetos envolvidos.",
+    "head": "Inspeção sem dispersar focos",
+    "body": "Informe a movimentação recente de móveis, roupas e bagagens. Evite transferir itens suspeitos para outros cômodos.",
+    "q": "Descartar o móvel resolve?",
+    "a": "Não há garantia e o transporte pode espalhar insetos."
+  },
+  "embu-guacu/mosquitos": {
+    "intro": "Em Embu-Guaçu, recipientes, vasos, calhas e áreas abertas podem acumular água depois da chuva. A presença de mosquitos dentro da casa não identifica automaticamente o criadouro.",
+    "head": "Prevenção em quintais e áreas verdes",
+    "body": "Elimine água parada de recipientes acessíveis e encaminhe problemas de drenagem à manutenção. Não acesse coberturas sem segurança.",
+    "q": "Uma aplicação substitui a eliminação de água parada?",
+    "a": "Não. A redução de criadouros é essencial."
+  },
+  "embu-guacu/moscas": {
+    "intro": "Em Embu-Guaçu, áreas de refeições externas e recipientes de resíduos podem atrair moscas. Observe se a atividade diminui após a limpeza e se os insetos também entram pela cozinha.",
+    "head": "Manejo de resíduos e alimentos",
+    "body": "Proteja alimentos, mantenha recipientes fechados e informe os locais de maior concentração.",
+    "q": "Fechar portas resolve?",
+    "a": "Pode reduzir a entrada, mas não elimina fontes de proliferação existentes."
+  },
+  "embu-guacu/tracas": {
+    "intro": "Em Embu-Guaçu, roupas, documentos e alimentos secos podem apresentar insetos diferentes chamados de traças. Registre qual material foi afetado.",
+    "head": "Separação dos materiais suspeitos",
+    "body": "Informe as condições de armazenamento e umidade. Não aplique produtos diretamente sobre roupas ou alimentos.",
+    "q": "Preciso esvaziar tudo?",
+    "a": "Não necessariamente. A preparação depende do inseto e dos compartimentos envolvidos."
+  },
+  "embu-guacu/brocas": {
+    "intro": "Pequenos furos em móveis ou estruturas de madeira em Embu-Guaçu podem ser antigos ou recentes. Observe se há pó novo e preserve os sinais antes de restaurar.",
+    "head": "Avaliação de madeira interna e externa",
+    "body": "Informe a função e o acabamento das peças. Elementos estruturais com suspeita de perda de resistência exigem avaliação especializada.",
+    "q": "Tapar os furos resolve?",
+    "a": "Não. O preenchimento pode esconder sinais sem eliminar a possível atividade."
+  },
+  "embu-guacu/lacraias": {
+    "intro": "Lacraias encontradas em Embu-Guaçu perto de áreas úmidas, jardins ou depósitos podem indicar condições favoráveis de abrigo. Mantenha distância e registre onde aparecem.",
+    "head": "Investigação de umidade e frestas",
+    "body": "Informe infiltrações, pontos de drenagem e objetos apoiados no solo. A prevenção pode incluir vedação e manutenção.",
+    "q": "A dedetização resolve sem corrigir a umidade?",
+    "a": "Não necessariamente. A manutenção das condições do imóvel é parte importante da prevenção."
   }
 };
 const expansion=[];
