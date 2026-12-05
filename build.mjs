@@ -1044,6 +1044,104 @@ const individualEditorial={
     "body": "A avaliação deve considerar frestas, objetos apoiados no solo, pontos de água e locais protegidos da movimentação. Organize com o responsável pelo imóvel a correção de vazamentos ou problemas de drenagem que forem identificados. Medidas ambientais são parte da prevenção, sem substituir manutenção necessária.",
     "q": "É preciso retirar toda a vegetação?",
     "a": "Não. O objetivo é identificar abrigos e acessos relacionados ao problema, adotando medidas proporcionais e seguras."
+  },
+  "vila-mariana/baratas": {
+    "intro": "Em Vila Mariana, um restaurante instalado no térreo de um edifício pode ter uma ocorrência de baratas que precisa ser investigada sem confundir as instalações do comércio com as dependências do condomínio. Se os insetos forem vistos na área de lavagem ou sob equipamentos, registre a frequência, o tamanho aproximado e os pontos onde aparecem. A presença de exemplares pequenos em diferentes horários merece investigação de possíveis abrigos.",
+    "head": "Planejamento da inspeção em imóveis de uso compartilhado",
+    "body": "Informe ao profissional quais espaços pertencem ao estabelecimento e quais são administrados pelo prédio. Organize o acesso aos equipamentos com o responsável pela cozinha, protegendo alimentos e utensílios. Se houver relatos nas áreas coletivas, converse com a administração antes de definir o alcance do serviço.",
+    "q": "O tratamento do comércio resolve ocorrências nos apartamentos?",
+    "a": "Não necessariamente. Cada ambiente precisa ser avaliado, e possíveis conexões entre os focos devem ser investigadas antes de estabelecer um plano conjunto."
+  },
+  "vila-mariana/ratos": {
+    "intro": "Marcas de roedura em caixas de um almoxarifado na Vila Mariana, associadas a ruídos em horários de menor circulação, podem indicar a necessidade de desratização. Em imóveis com acessos independentes, é útil identificar se os vestígios estão junto às portas de serviço, ao armazenamento de materiais ou aos espaços que se comunicam com outras dependências. Não toque em dejetos nem os remova por varrição a seco.",
+    "head": "Inspeção sem comprometer o funcionamento do imóvel",
+    "body": "Separe os produtos potencialmente contaminados e informe quem controla as chaves e entradas de serviço. O responsável pela avaliação deve estabelecer medidas de monitoramento e exclusão compatíveis com a circulação de pessoas. Se houver áreas comuns, o acesso deve ser combinado com a administração. Evite utilizar iscas improvisadas.",
+    "q": "A desratização exige visitar outros pavimentos?",
+    "a": "Somente quando os vestígios e os possíveis trajetos justificarem essa investigação. A administração pode auxiliar na organização dos acessos necessários."
+  },
+  "vila-mariana/cupins": {
+    "intro": "Um apartamento reformado na Vila Mariana pode apresentar asas descartadas junto às janelas ou resíduos abaixo de móveis antigos preservados durante a obra. São sinais que precisam ser interpretados separadamente, pois podem corresponder a espécies e focos diferentes. Não descarte as evidências nem aplique verniz sobre as marcas antes de identificar a origem.",
+    "head": "Móveis antigos, reforma e acabamento",
+    "body": "Descreva os elementos de madeira mantidos durante a reforma, os móveis recém-instalados e as peças onde surgiram sinais. A inspeção avalia a possibilidade de alcançar o foco sem intervenções desnecessárias. Caso a madeira desempenhe função estrutural, danos relevantes devem ser examinados por profissional habilitado para avaliar a construção.",
+    "q": "Uma reforma recente impede o aparecimento de cupins?",
+    "a": "Não. A idade do acabamento não permite concluir que todas as peças estejam livres de infestação. A identificação depende da inspeção dos sinais encontrados."
+  },
+  "vila-mariana/formigas": {
+    "intro": "Uma trilha de formigas que percorre a parede de uma sala de atendimento na Vila Mariana pode passar por vários ambientes antes de alcançar o alimento. Anote se a atividade aparece perto de um bebedouro, na copa ou junto a uma abertura externa. Essa observação ajuda a diferenciar a busca de alimento de possíveis abrigos internos.",
+    "head": "Coordenação entre ocupantes e equipe de limpeza",
+    "body": "Informe a rotina de higienização, os horários de utilização das salas e os locais em que alimentos são consumidos. Se a trilha ultrapassar os limites de uma unidade comercial, organize uma avaliação com os responsáveis pelos espaços envolvidos. Evite misturar produtos de limpeza e inseticidas na tentativa de interromper a atividade.",
+    "q": "A trilha desapareceu depois da limpeza: o problema terminou?",
+    "a": "O desaparecimento temporário não demonstra que o foco foi eliminado. Observe se a atividade retorna e informe ao profissional os pontos de recorrência."
+  },
+  "vila-mariana/escorpioes": {
+    "intro": "Se um escorpião aparecer na área de descarte de materiais de uma reforma na Vila Mariana, afaste trabalhadores, moradores e animais do ponto de ocorrência. Não tente capturá-lo nem procure outros exemplares colocando as mãos em frestas. Em caso de picada, procure atendimento médico imediatamente.",
+    "head": "Organização segura das áreas em manutenção",
+    "body": "Comunique ao responsável pelo imóvel se há entulho, caixas, materiais removidos ou aberturas decorrentes de obras. A investigação profissional deve priorizar o reconhecimento de abrigos, a redução de acessos e medidas preventivas adequadas. A movimentação de materiais suspeitos exige cuidados, e uma aplicação química isolada não garante proteção.",
+    "q": "A reforma precisa ser interrompida?",
+    "a": "A restrição imediata deve abranger o local de risco. O responsável pela obra e o profissional que avaliar a ocorrência poderão orientar a retomada segura das atividades."
+  },
+  "vila-mariana/aranhas": {
+    "intro": "Em Vila Mariana, a presença de uma aranha atrás de livros ou caixas armazenadas em um imóvel residencial merece atenção diferente da observação de teias em uma fachada. Descreva as circunstâncias do encontro e a frequência dos episódios. Não tente identificar o animal por contato direto, principalmente em locais escuros ou pouco acessíveis.",
+    "head": "Proteção durante a reorganização de ambientes",
+    "body": "Se o imóvel está passando por mudança, limpeza de arquivos ou reorganização de armários, informe os pontos em que os animais foram encontrados. A inspeção deve considerar abrigos e fontes de alimento, com medidas proporcionais ao risco identificado. Caso ocorra acidente, procure atendimento médico.",
+    "q": "Retirar as teias basta para evitar novos avistamentos?",
+    "a": "A limpeza pode reduzir vestígios visíveis, mas condições de abrigo e disponibilidade de insetos também precisam ser avaliadas quando a ocorrência se repete."
+  },
+  "vila-mariana/pulgas": {
+    "intro": "Em um apartamento da Vila Mariana onde um animal costuma dormir em diferentes cômodos, a suspeita de pulgas exige identificar os pontos de repouso, não apenas o lugar em que um inseto foi visto. Informe se existem mantas, tapetes ou camas utilizadas pelo pet. Sintomas de coceira em pessoas não confirmam a espécie.",
+    "head": "Preparação que respeita a rotina do edifício",
+    "body": "Combine os cuidados veterinários com a avaliação ambiental e organize antecipadamente onde os animais permanecerão durante uma eventual intervenção. Solicite orientações sobre tecidos e objetos antes de levá-los para lavanderias compartilhadas. Produtos destinados ao ambiente não devem ser usados diretamente nos pets.",
+    "q": "O tratamento veterinário dispensa a avaliação do apartamento?",
+    "a": "Não necessariamente. Estágios do inseto podem permanecer no ambiente, e a necessidade de intervenção deve ser avaliada em conjunto com os cuidados do animal."
+  },
+  "vila-mariana/carrapatos": {
+    "intro": "Depois de passeios com um cão, moradores da Vila Mariana podem encontrar carrapatos na caminha do animal ou próximos à entrada do apartamento. Registre onde os exemplares foram observados, sem atribuir a origem a uma praça, calçada ou área comum específica sem evidência. A avaliação deve considerar a exposição do animal e os ambientes que ele frequenta.",
+    "head": "Cuidados com o pet e delimitação das áreas",
+    "body": "Informe se o animal utiliza varanda, corredores coletivos ou espaços de descanso dentro da unidade. O tratamento veterinário deve ser coordenado com as orientações ambientais. A administração do prédio só precisa participar da inspeção de áreas comuns quando houver indícios que justifiquem essa medida.",
+    "q": "É necessário informar o local do passeio ao veterinário?",
+    "a": "Relatar a exposição pode ajudar na avaliação. Se uma pessoa apresentar sintomas após contato com carrapatos, deve procurar assistência médica e comunicar esse histórico."
+  },
+  "vila-mariana/percevejos": {
+    "intro": "Em uma unidade mobiliada na Vila Mariana, a troca de ocupantes ou a chegada de móveis usados pode motivar uma inspeção quando surgem vestígios junto às cabeceiras. Manchas, insetos e exúvias devem ser avaliados por profissional; marcas na pele não são suficientes para confirmar percevejos. Evite atribuir a origem da ocorrência a um ocupante sem evidência.",
+    "head": "Vistoria durante mudança de ocupação",
+    "body": "Registre os cômodos utilizados e os móveis que circularam pelo imóvel. Não transfira colchões para corredores, elevadores ou outros apartamentos antes de receber instruções de preparação. Organize com o responsável pela unidade os períodos disponíveis para inspeção e acompanhamento.",
+    "q": "Posso preparar o imóvel para um novo morador imediatamente?",
+    "a": "Se há suspeita de infestação, primeiro solicite avaliação e orientações sobre os itens envolvidos. A liberação do ambiente dependerá das medidas adotadas e do acompanhamento necessário."
+  },
+  "vila-mariana/mosquitos": {
+    "intro": "Em um condomínio da Vila Mariana, moradores podem perceber mosquitos nos corredores ou dentro dos apartamentos mesmo sem encontrar água parada na própria unidade. A inspeção deve começar pelos recipientes acessíveis e pelas áreas que acumulam água sob responsabilidade dos ocupantes. Não se presume a origem em outra propriedade apenas pela presença de adultos.",
+    "head": "Divisão das tarefas de prevenção",
+    "body": "Verifique vasos e recipientes seguros de alcançar; comunique à manutenção eventuais pontos de retenção de água em coberturas, áreas técnicas ou jardins coletivos. A administração pode organizar a investigação dos locais inacessíveis. A prevenção de criadouros deve acompanhar qualquer medida profissional contra mosquitos adultos.",
+    "q": "Quem deve verificar os pontos de água na cobertura?",
+    "a": "O responsável pela manutenção do edifício deve coordenar esse acesso com segurança. Moradores não devem entrar em áreas elevadas ou restritas por conta própria."
+  },
+  "vila-mariana/moscas": {
+    "intro": "Quando moscas aparecem regularmente próximo à entrada de uma padaria ou restaurante na Vila Mariana, vale observar se a atividade coincide com entregas, retirada de resíduos ou períodos em que portas ficam abertas. Essa informação ajuda a distinguir uma fonte de proliferação de uma entrada frequente de insetos vindos do exterior.",
+    "head": "Proteção da operação de alimentação",
+    "body": "Descreva onde os resíduos são mantidos até a coleta e se existem barreiras físicas nas entradas. Informe as superfícies de preparo e os intervalos em que o ambiente poderá ser inspecionado. O controle precisa incluir manejo de fontes e proteção dos alimentos, sem aplicações improvisadas durante a manipulação.",
+    "q": "É possível programar a inspeção entre períodos de atendimento?",
+    "a": "Sim, desde que haja acesso suficiente e que as restrições de segurança sejam definidas pelo responsável técnico antes de qualquer intervenção."
+  },
+  "vila-mariana/tracas": {
+    "intro": "Em Vila Mariana, um imóvel com livros armazenados, guarda-roupas antigos ou uma despensa abastecida pode apresentar diferentes insetos chamados popularmente de traças. Identifique o material em que surgiram os vestígios, registre a localização e evite presumir que todos os compartimentos possuem a mesma infestação.",
+    "head": "Preservação de acervos e itens pessoais",
+    "body": "Informe se existem documentos frágeis, tecidos delicados ou alimentos secos nos ambientes suspeitos. A identificação orienta medidas compatíveis com cada material, incluindo organização e manejo dos itens afetados. Não aplique inseticidas diretamente em livros, roupas ou alimentos sem orientação apropriada.",
+    "q": "É necessário tratar o acervo inteiro?",
+    "a": "A abrangência depende do inseto identificado, dos sinais de atividade e das condições dos compartimentos. A avaliação pode indicar intervenções direcionadas."
+  },
+  "vila-mariana/brocas": {
+    "intro": "Um piso de madeira, uma estante restaurada ou uma moldura em um imóvel da Vila Mariana pode apresentar pequenos orifícios de origem antiga ou recente. Observe se há produção de pó após a limpeza e se as marcas se concentram em uma peça ou aparecem em vários locais. A investigação deve anteceder a restauração que poderia ocultar os vestígios.",
+    "head": "Inspeção compatível com acabamentos preservados",
+    "body": "Descreva o acabamento, a idade conhecida da peça e eventuais tratamentos anteriores. Informe se a madeira pode ser acessada sem remover componentes fixos do imóvel. Em elementos estruturais, a avaliação de pragas precisa ser complementada por análise especializada quando houver sinais de comprometimento.",
+    "q": "É possível preservar o acabamento original?",
+    "a": "A identificação do foco e as possibilidades de acesso orientam a escolha do método. A preservação deve ser discutida antes de iniciar qualquer intervenção."
+  },
+  "vila-mariana/lacraias": {
+    "intro": "Uma lacraia encontrada junto a uma parede de subsolo ou depósito de um edifício na Vila Mariana pode justificar investigação da umidade e dos caminhos de entrada. Afaste pessoas e animais do local e não tente manuseá-la. Registre se houve outros episódios em corredores, banheiros ou áreas próximas.",
+    "head": "Articulação entre controle ambiental e conservação predial",
+    "body": "Informe se há infiltrações recorrentes, materiais apoiados em pisos úmidos ou aberturas entre dependências. Se o problema envolver partes comuns da construção, encaminhe a necessidade de reparo à administração. A redução de abrigos deve ser planejada com segurança e não substitui a correção das causas de umidade.",
+    "q": "O aparecimento no subsolo exige tratar todos os apartamentos?",
+    "a": "Não automaticamente. A distribuição dos avistamentos e as condições de acesso devem orientar o alcance da avaliação."
   }
 };
 const expansion=[];
