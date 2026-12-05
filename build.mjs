@@ -456,18 +456,119 @@ const pestQuestions={
     "Os avistamentos coincidem com pontos de umidade?"
   ]
 };
+const individualEditorial={
+  "santo-amaro/baratas": {
+    "intro": "Uma barata vista perto do caixa de um comércio de Santo Amaro não revela, sozinha, de onde veio a infestação. Se o estabelecimento possui copa, recebimento de mercadorias e armazenamento de alimentos, vale registrar em qual desses setores os insetos aparecem e se a ocorrência coincide com a abertura das caixas ou com o encerramento do expediente. A inspeção diferencia abrigos internos de entradas ocasionais.",
+    "head": "Organização da visita ao comércio",
+    "body": "Combine com o responsável a liberação dos armários e do espaço atrás de equipamentos, sem desligar instalações por conta própria. Informe se há manipulação de alimentos e quais períodos permitem interromper a atividade. A proposta deve considerar os focos encontrados, as superfícies que precisam de proteção e o retorno seguro dos funcionários.",
+    "q": "Uma aplicação fora do expediente basta?",
+    "a": "Não necessariamente. O horário facilita a execução, mas a avaliação dos abrigos, o controle de fontes de alimento e a necessidade de acompanhamento determinam o plano."
+  },
+  "santo-amaro/ratos": {
+    "intro": "Ao perceber embalagens perfuradas em um depósito de Santo Amaro, separe o lote suspeito do fluxo de vendas sem tocar diretamente nos resíduos. Informe se o acesso ao depósito ocorre pela rua, por garagem compartilhada ou por uma doca. Ruídos acima do forro também merecem atenção: o caminho usado pelo roedor pode ser diferente do local onde se observa o dano.",
+    "head": "Mapeamento do imóvel",
+    "body": "O responsável deve indicar portas que permanecem abertas durante entregas, passagens de cabos e espaços entre mercadorias. A investigação orienta medidas de exclusão e monitoramento; não se deve distribuir veneno improvisadamente em áreas frequentadas por clientes ou animais.",
+    "q": "É necessário fechar o estabelecimento?",
+    "a": "Depende da área afetada e do método escolhido. A operação deve ser organizada com o responsável técnico, preservando alimentos e restringindo acesso aos pontos de risco."
+  },
+  "santo-amaro/cupins": {
+    "intro": "Em Santo Amaro, quem encontra pó próximo a um balcão de madeira pode suspeitar de cupins, mas brocas também deixam vestígios. Fotografe o material antes da limpeza e identifique se o móvel está encostado em paredes, ligado a outras peças ou instalado sobre o piso. A origem do problema muda o alcance do tratamento.",
+    "head": "Móveis instalados e estruturas",
+    "body": "Um balcão fixo, uma divisória e um batente exigem acessos diferentes. Caso a madeira faça parte da estrutura do imóvel ou apresente deformações, evite desmontagem e solicite avaliação especializada da integridade. A proposta de descupinização depende da identificação do inseto e da possibilidade de alcançar o foco.",
+    "q": "Posso pintar a peça antes da visita?",
+    "a": "Melhor preservar os vestígios até a inspeção. Pintura ou cobertura pode ocultar sinais importantes para diferenciar os danos."
+  },
+  "santo-amaro/formigas": {
+    "intro": "Se as formigas retornam à copa de um escritório em Santo Amaro pouco depois da limpeza, acompanhe visualmente o percurso sem destruir as trilhas. Observe se saem de uma tomada, de uma junta do armário ou de uma janela. O ponto de alimento pode estar distante do abrigo que mantém a atividade.",
+    "head": "Investigação de trajetos",
+    "body": "Uma visita bem planejada considera horários em que a trilha aparece, circulação de funcionários e alimentos disponíveis. Avise sobre produtos usados recentemente e sobre ambientes que não podem ser interrompidos. Essa informação ajuda a evitar medidas que apenas deslocam o problema.",
+    "q": "Limpar a trilha resolve?",
+    "a": "A limpeza reduz resíduos e sinais de orientação, mas não comprova que o ninho deixou de existir. A persistência justifica avaliação."
+  },
+  "santo-amaro/escorpioes": {
+    "intro": "Encontrar um escorpião em um imóvel de Santo Amaro exige cuidado imediato, especialmente quando há crianças ou circulação de público. Não tente capturar o animal com as mãos. Afaste as pessoas da área e, se houver picada, procure atendimento médico imediatamente. A inspeção posterior busca entender por onde o animal pode ter entrado.",
+    "head": "Acessos e abrigo",
+    "body": "Informe se houve reforma, movimentação de caixas, acúmulo de materiais ou abertura de áreas técnicas. A avaliação combina redução de abrigos, barreiras físicas e investigação de outros insetos, sem prometer eliminação imediata por pulverização.",
+    "q": "Uma dedetização comum garante proteção?",
+    "a": "Não. A prevenção exige atenção aos acessos e abrigos e avaliação profissional das medidas adequadas."
+  },
+  "santo-amaro/aranhas": {
+    "intro": "Teias reaparecendo no teto de um depósito comercial em Santo Amaro podem indicar pouca movimentação daquele espaço ou disponibilidade de insetos. Já encontrar uma aranha em uma caixa recém-aberta exige investigar também o recebimento de materiais. Não tente identificar uma espécie perigosa aproximando as mãos.",
+    "head": "Organização do depósito",
+    "body": "Mostre ao profissional os pontos de avistamento, a rotina de movimentação de volumes e o acesso a prateleiras altas. A inspeção pode orientar organização, limpeza e exclusão de abrigos. Em caso de acidente, procure atendimento médico.",
+    "q": "Todas as aranhas precisam ser eliminadas?",
+    "a": "Não. A avaliação considera espécie, exposição humana e ambiente. A presença isolada não indica necessariamente infestação."
+  },
+  "santo-amaro/pulgas": {
+    "intro": "Em um imóvel de Santo Amaro que recebe animais, pequenos insetos saltadores próximos aos estofados podem indicar um foco ambiental. Registre em quais salas foram observados e se houve presença recente de pets. Coceira isolada não confirma a identificação da praga.",
+    "head": "Coordenação ambiental e veterinária",
+    "body": "Se há animais residentes, o cuidado veterinário precisa ocorrer em paralelo ao planejamento ambiental. Informe quais superfícies podem ser acessadas e como será organizada a retirada temporária dos pets, seguindo instruções profissionais. Não aplique produtos ambientais diretamente sobre animais.",
+    "q": "Por que o problema pode voltar?",
+    "a": "Estágios imaturos podem permanecer protegidos no ambiente. A necessidade de nova avaliação depende do ciclo observado e das medidas adotadas."
+  },
+  "santo-amaro/carrapatos": {
+    "intro": "Em uma casa de Santo Amaro com garagem ou área externa frequentada por cães, a descoberta de carrapatos no piso merece investigação além do animal. Registre se os avistamentos se concentram no abrigo, em frestas ou em áreas de passagem. A consulta veterinária ajuda a definir os cuidados dos pets.",
+    "head": "Delimitação do foco",
+    "body": "Descreva os ambientes internos que os animais frequentam e a extensão das áreas externas. Isso permite organizar a inspeção e as restrições de acesso sem confundir tratamento ambiental com tratamento veterinário.",
+    "q": "Existe risco para as pessoas?",
+    "a": "Alguns carrapatos podem transmitir doenças. Evite contato direto e procure assistência médica se surgirem sintomas após exposição."
+  },
+  "santo-amaro/percevejos": {
+    "intro": "Uma hospedagem ou residência em Santo Amaro pode precisar investigar percevejos quando há insetos nas costuras do colchão, manchas escuras ou vestígios junto à cabeceira. Não conclua pela aparência de picadas. Se houve circulação recente de bagagens ou mudança de mobiliário, registre essa informação sem atribuir culpa a hóspedes.",
+    "head": "Evitar dispersão entre quartos",
+    "body": "Antes de transportar roupas, colchões e móveis, solicite orientações de preparação. A identificação dos ambientes afetados é essencial para definir o plano e evitar levar possíveis focos a outros cômodos. Informe quais quartos estão em uso e se é possível programar a visita.",
+    "q": "Preciso descartar o colchão?",
+    "a": "Não necessariamente. A decisão depende da inspeção, das condições do item e das alternativas disponíveis."
+  },
+  "santo-amaro/mosquitos": {
+    "intro": "Em Santo Amaro, mosquitos próximos a uma área de estacionamento ou jardim devem motivar investigação de pontos de água acumulada. Observe recipientes, bandejas, calhas acessíveis e espaços onde a chuva permanece retida. O inseto adulto pode ter origem fora do ponto onde incomoda.",
+    "head": "Inspeção de áreas comuns",
+    "body": "Se o imóvel possui administração compartilhada, combine quem poderá acessar os locais de manutenção. Elimine água parada apenas onde isso for seguro e informe situações que exigem reparo ou acesso especializado. O plano deve priorizar os criadouros.",
+    "q": "Pulverizar resolve o problema?",
+    "a": "Uma intervenção contra adultos não substitui a prevenção de criadouros. A escolha das medidas depende da avaliação."
+  },
+  "santo-amaro/moscas": {
+    "intro": "Quando moscas aparecem perto do balcão de atendimento de um comércio em Santo Amaro, investigue a rotina de descarte e o acesso de entregas. O foco pode estar relacionado a resíduos orgânicos ou à entrada de insetos por portas abertas, e não ao balcão em si.",
+    "head": "Proteção de alimentos",
+    "body": "Informe ao responsável pela avaliação onde o lixo permanece até a coleta, como os recipientes são higienizados e quando ocorre a preparação de alimentos. Medidas físicas e manejo de resíduos devem fazer parte do planejamento, sem aplicar produtos sobre alimentos.",
+    "q": "O controle exige suspender a cozinha?",
+    "a": "A necessidade de interrupção depende do método, da área e das orientações de segurança do responsável técnico."
+  },
+  "santo-amaro/tracas": {
+    "intro": "Se um estoque de tecidos ou uma despensa em Santo Amaro apresenta sinais de traças, a primeira tarefa é distinguir qual material está afetado. Pequenos insetos em alimentos armazenados exigem atenção diferente de danos em peças de roupa. Identifique os lotes e as prateleiras envolvidos.",
+    "head": "Separação e inspeção",
+    "body": "Evite misturar produtos suspeitos com mercadorias intactas. Registre datas de recebimento, condições de armazenamento e locais onde os sinais aparecem. A avaliação orienta o manejo dos itens, sem aplicar químicos diretamente sobre roupas ou alimentos.",
+    "q": "É preciso tratar todo o estoque?",
+    "a": "O alcance depende da identificação do inseto, da extensão dos sinais e dos ambientes conectados."
+  },
+  "santo-amaro/brocas": {
+    "intro": "Um móvel de madeira com orifícios e pó fino em Santo Amaro merece avaliação antes de ser substituído ou lixado. Observe se os sinais retornam após a limpeza e se outras peças próximas apresentam marcas semelhantes. O profissional precisa distinguir brocas de cupins e de danos antigos sem atividade atual.",
+    "head": "Acesso às peças afetadas",
+    "body": "Se a peça integra uma bancada comercial ou armário fixo, informe como está instalada e se há possibilidade de acessar suas faces sem danificar o imóvel. Madeira com função estrutural exige avaliação especializada de sua integridade.",
+    "q": "Cobrir os orifícios impede a infestação?",
+    "a": "Não há como concluir isso sem identificar a origem. Preserve os sinais para a avaliação."
+  },
+  "santo-amaro/lacraias": {
+    "intro": "Em uma área de serviço de Santo Amaro, a aparição de lacraias perto de uma parede úmida pode indicar condições favoráveis de abrigo. Evite tocar no animal e mantenha crianças e pets afastados. Observe se os avistamentos coincidem com chuvas, vazamentos ou movimentação de objetos guardados.",
+    "head": "Correção de condições ambientais",
+    "body": "A inspeção deve considerar frestas, pontos de umidade e materiais acumulados. Se o problema envolve instalações hidráulicas ou infiltração, informe o responsável pelo imóvel para organizar a correção correspondente. O controle ambiental não substitui a manutenção.",
+    "q": "A aplicação de produto elimina a causa?",
+    "a": "Não necessariamente. Reduzir abrigos e umidade é parte importante da prevenção de novos avistamentos."
+  }
+};
 const expansion=[];
 const editorialInventory=[];
 for(const [id,name,region,detail] of territories){
  for(const [sid,title,desc] of services){
   if(expansion.length>=397)break;
+  const individual=individualEditorial[id+'/'+sid];
   const [signs,inspection,prep,followup,price]=editorial[sid];
   const [scenario,access]=localScenarios[id];
   const [focus,question]=pestQuestions[sid];
   const localBlock='<h2>Exemplo de avaliação em '+name+'</h2><p>Se o endereço for um '+scenario+', a visita deve considerar '+focus+'. Antes de agendar, confirme '+access+'. Este é um cenário de planejamento, não um registro de atendimento já realizado.</p><h3>'+question+'</h3><p>Registre a resposta e os locais observados para orientar a inspeção. '+inspection+'</p><h3>Existe equipe disponível no meu endereço?</h3><p>A Brava atende '+name+' com dedetização. Confirme o endereço, o serviço específico e o horário para agendar a visita.</p>';
-  editorialInventory.push({path:'/regioes/'+id+'/'+sid,territory:id,pest:sid,coverage:'territory-confirmed-by-company',coverageEvidence:{date:coverage.confirmedOn,source:coverage.source,scope:coverage.scope},serviceAvailability:'confirm-on-request',localEvidence:[],geographyEvidence:geography[id],geographyStatus:'classification-verified',editorialStatus:'scenario-draft',requiresHumanReview:true});
+  editorialInventory.push({path:'/regioes/'+id+'/'+sid,territory:id,pest:sid,coverage:'territory-confirmed-by-company',coverageEvidence:{date:coverage.confirmedOn,source:coverage.source,scope:coverage.scope},serviceAvailability:'confirm-on-request',localEvidence:[],geographyEvidence:geography[id],geographyStatus:'classification-verified',editorialStatus:individual?'individual-draft':'scenario-draft',requiresHumanReview:true});
   const body='<p><a href="/regioes/'+id+'">Dedetização em '+name+'</a> · <a href="/servicos/'+sid+'">'+title+'</a></p><h2>Como reconhecer o problema</h2><p>'+signs+'</p><h2>Onde a inspeção deve se concentrar</h2><p>'+inspection+'</p><p>'+desc+'</p><h2>Planejamento para imóveis em '+name+'</h2><p>'+detail+' Para confirmar atendimento na região '+region+', informe endereço, tipo de imóvel e restrições de acesso. Em residências, comunique a presença de crianças e animais. Em empresas e condomínios, alinhe horários e áreas compartilhadas com o responsável.</p><h2>Preparação e prevenção</h2><p>'+prep+'</p><p>'+followup+'</p><h2>Orçamento e acompanhamento</h2><p>'+price+' O valor e a necessidade de retorno só podem ser definidos após avaliação.</p><h2>Perguntas frequentes</h2><h3>Como saber se preciso de '+title.toLowerCase()+'?</h3><p>'+signs+'</p><h3>O que devo informar ao solicitar atendimento em '+name+'?</h3><p>Informe os sinais observados, endereço e características do imóvel. '+inspection+'</p><h3>Quando posso voltar ao ambiente?</h3><p>O responsável pelo serviço deve informar o prazo de reentrada conforme o produto e o ambiente. Siga as instruções de segurança recebidas.</p><p>Leia também: <a href="/guias/preparar-imovel">preparação do imóvel</a> e <a href="/guias/orcamento-dedetizacao">fatores do orçamento</a>.</p>';
-  expansion.push({path:'/regioes/'+id+'/'+sid,title:title+' em '+name,desc:price+' Consulte disponibilidade em '+name,service:true,review:true,body:body+localBlock+geographicBlock(id)});
+  expansion.push({path:'/regioes/'+id+'/'+sid,title:title+' em '+name,desc:price+' Consulte disponibilidade em '+name,service:true,review:true,body:individual?'<p>'+individual.intro+'</p><h2>'+individual.head+'</h2><p>'+individual.body+'</p><h2>'+individual.q+'</h2><p>'+individual.a+'</p><p>A Brava atende '+name+' com dedetização. Confirme a disponibilidade do serviço específico, endereço e orçamento. <a href="/regioes/'+id+'">Outros serviços na região</a> · <a href="/servicos/'+sid+'">Informações técnicas do serviço</a>.</p>'+geographicBlock(id):body+localBlock+geographicBlock(id)});
  }
 }
 pages.push(...expansion);
