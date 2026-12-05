@@ -3306,7 +3306,7 @@ const imageMap={
 
 const localImageSlugs=new Set();
 const imageCredits=[];
-const cleanMetadata=value=>String(value||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/\\s+/g,' ').trim();
+const cleanMetadata=value=>String(value||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
 const commonsEntries=Object.entries(imageMap).filter(([,file])=>!file.startsWith('http'));
 const titles=commonsEntries.map(([,file])=>'File:'+file).join('|');
 let commonsMetadata=null;
@@ -3345,7 +3345,7 @@ else{
   }catch(error){console.warn('Imagem externa mantida para '+slug+': '+String(error));}
  }
 }
-fs.writeFileSync('dist/assets/image-credits.txt','Créditos e licenças das imagens locais\\n\\n'+imageCredits.join('\\n')+'\\n');
+fs.writeFileSync('dist/assets/image-credits.txt','Créditos e licenças das imagens locais\n\n'+imageCredits.join('\n')+'\n');
 const capitalTerritoryImageMap={
   'santo-amaro':'Ciclovia da Marginal Pinheiros - Estação Santo Amaro para Grajaú - panoramio.jpg',
   'moema':'Moema e 23.jpg',
