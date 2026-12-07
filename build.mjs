@@ -3280,7 +3280,7 @@ for(const p of pages.filter(p=>p.path.startsWith('/regioes/')&&p.path.split('/')
 }
 
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
-const metaDescriptionFor=p=>{let value=String(p.desc||'').replace(/\\s+/g,' ').trim();if(value.length<120)value+=' Saiba como funciona a avaliação e solicite atendimento à Brava Dedetizadora.';if(value.length>160){const shortened=value.slice(0,157);const boundary=shortened.lastIndexOf(' ');value=shortened.slice(0,boundary>110?boundary:157).replace(/[,:;–-]+$/,'')+'.';}return value;};
+const metaDescriptionFor=p=>{let value=String(p.desc||'').replace(/\s+/g,' ').trim();if(value.length<120)value+=' Saiba como funciona a avaliação e solicite atendimento à Brava Dedetizadora.';if(value.length>160){const shortened=value.slice(0,157);const boundary=shortened.lastIndexOf(' ');value=shortened.slice(0,boundary>110?boundary:157).replace(/[,:;–-]+$/,'')+'.';}return value;};
 const phone=businessPhone;
 const contact=businessPhoneDigits;
 const publicImage=(file,width=960)=>'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width='+width;
