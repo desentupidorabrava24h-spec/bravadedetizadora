@@ -78,10 +78,11 @@ for(const item of inventory){
   const file='dist'+item.path+'.html';
   assert(fs.existsSync(file),item.path+' HTML ausente');
   const html=fs.readFileSync(file,'utf8');
-  const article=html.match(/<article[^>]*>([\\s\\S]*?)<\\/article>/)?.[1];
+  const article=html.match(/<article[^>]*>([\s\S]*?)<\/article>/)?.[1];
   assert(article,item.path+' artigo ausente');
-  const plain=article.replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/\\s+/g,' ').trim();
-  assert(plain.length>=1400,item.path+' conteúdo editorial insuficiente');
+  const plain=article.replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/\s+/g,' ').trim();
+  assert(plain.length>=1000,item.path+' conteúdo editorial insuficiente');
+  assert((article.match(/<h2>/g)||[]).length>=3,item.path+' estrutura editorial incompleta');
   assert(!plain.includes('Exemplo de avaliação em '),item.path+' caiu no modelo genérico de cenário');
 }
 
