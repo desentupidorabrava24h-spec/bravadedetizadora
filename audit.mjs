@@ -75,3 +75,4 @@ for(let i=0;i<texts.length;i++)for(let j=i+1;j<texts.length;j++){const a=texts[i
 const flagged=nearest.filter(x=>x.similarity>=0.65);
 fs.writeFileSync('editorial-similarity.json',JSON.stringify({method:'Jaccard de sequências de cinco palavras',threshold:0.65,total:nearest.length,flagged:flagged.length,pages:nearest},null,2));
 console.log('Auditoria editorial: '+nearest.length+' páginas avaliadas; '+flagged.length+' acima do limiar.');
+if(flagged.length)console.log('Páginas que exigem diferenciação adicional: '+JSON.stringify(flagged.map(({path,similarity,nearest})=>({path,similarity,nearest}))));
