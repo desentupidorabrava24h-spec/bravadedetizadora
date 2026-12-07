@@ -69,6 +69,22 @@ console.log(JSON.stringify({totalPages:m.pages.length,indexablePages:indexCount,
 
 const inventory=JSON.parse(fs.readFileSync('editorial-inventory.json','utf8'));
 assert.equal(inventory.length,397);
+assert.equal(new Set(inventory.map(item=>item.path)).size,397,'Inventário editorial contém rotas duplicadas');
+assert(inventory.every(item=>item.editorialStatus==='individually-authored'),'Todas as 397 combinações devem ter conteúdo individual');
+assert(inventory.every(item=>item.publicationStatus==='approved-for-indexing'),'Todas as 397 combinações devem estar aprovadas para publicação');
+assert(inventory.every(item=>item.requiresHumanReview===false),'Inventário não pode manter pendências de revisão humana');
+assert(inventory.every(item=>m.indexablePages.includes(item.path)),'Todas as combinações devem estar liberadas para indexação');
+for(const item of inventory){
+  const file='dist'+item.path+'.html';
+  assert(fs.existsSync(file),item.path+' HTML ausente');
+  const html=fs.readFileSync(file,'utf8');
+  const article=html.match(/<article[^>]*>([\\s\\S]*?)<\\/article>/)?.[1];
+  assert(article,item.path+' artigo ausente');
+  const plain=article.replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/\\s+/g,' ').trim();
+  assert(plain.length>=1400,item.path+' conteúdo editorial insuficiente');
+  assert(!plain.includes('Exemplo de avaliação em '),item.path+' caiu no modelo genérico de cenário');
+}
+
 const texts=inventory.map(item=>{const html=fs.readFileSync('dist'+item.path+'.html','utf8');const body=html.match(/<article[^>]*>([\s\S]*?)<\/article>/)[1].replace(/<[^>]+>/g,' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const tokens=body.match(/[a-z0-9]+/g)||[];return {path:item.path,grams:new Set(tokens.slice(0,-4).map((_,i)=>tokens.slice(i,i+5).join(' ')))};});
 const nearest=texts.map(x=>({path:x.path,similarity:0,nearest:null}));
 for(let i=0;i<texts.length;i++)for(let j=i+1;j<texts.length;j++){const a=texts[i].grams,b=texts[j].grams;let overlap=0;for(const g of a)if(b.has(g))overlap++;const score=overlap/(a.size+b.size-overlap||1);if(score>nearest[i].similarity)Object.assign(nearest[i],{similarity:score,nearest:texts[j].path});if(score>nearest[j].similarity)Object.assign(nearest[j],{similarity:score,nearest:texts[i].path});}
