@@ -8,6 +8,9 @@ const indexable=m.pages.filter(p=>!review.has(p));
 assert.equal(allPaths.size,m.pages.length,'Rotas duplicadas');
 assert.deepEqual(m.indexablePages,indexable,'Manifesto de indexáveis divergente');
 assert.equal(m.indexablePages.length+m.review.length,m.pages.length,'Contagem de indexação inconsistente');
+assert.equal(m.pages.length,454,'O site deve manter as 454 rotas previstas');
+assert.equal(m.indexablePages.length,454,'Todas as 454 rotas devem estar liberadas para indexação');
+assert.equal(m.review.length,0,'Nenhuma rota pode ser marcada com noindex/review');
 
 const titles=new Set(),descs=new Set(),graph=new Map();
 let canonicalCount=0,noindexCount=0,indexCount=0;
@@ -25,6 +28,7 @@ for(const p of m.pages){
   const title=h.match(/<title>(.*?)<\/title>/)?.[1];
   const desc=h.match(/<meta name="description" content="([^"]+)"/)?.[1];
   assert(title&&desc,p+' título ou descrição ausente');
+  assert(desc.length>=110&&desc.length<=160,p+' meta description fora da faixa recomendada: '+desc.length);
   assert(!titles.has(title),p+' título duplicado'); titles.add(title);
   assert(!descs.has(desc),p+' descrição duplicada'); descs.add(desc);
   const jsonld=h.match(/<script type="application\/ld\+json">(.*?)<\/script>/)?.[1];
