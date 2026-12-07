@@ -3257,6 +3257,71 @@ const individualEditorial={
     "a": "Evite movimentar materiais suspeitos sem orientação quando houver risco de contato. A orientação também inclui medidas preventivas para reduzir novas entradas e esconderijos. Quando o serviço é realizado pela Brava, o atendimento inclui garantia de 3 meses, desde que sejam seguidas as orientações informadas para o ambiente."
   }
 };
+Object.assign(individualEditorial,{
+  "ipiranga/moscas":{
+    intro:"Em um imóvel do Ipiranga com instalações antigas, a presença de moscas deve ser investigada pela origem, não apenas pelo local onde os insetos pousam. Observe se a atividade se concentra perto de ralos, lixeiras, áreas de preparo ou pontos de entrada. Registre os horários e se há relação com descarte de resíduos ou recebimento de mercadorias.",
+    head:"Rastrear a origem antes de intervir",
+    body:"Na avaliação, vale verificar condições de vedação, conservação de ralos, armazenamento temporário de resíduos e rotas entre áreas internas e externas. Não é adequado presumir que toda ocorrência venha do esgoto ou aplicar produto sem identificar o foco. A equipe precisa conhecer a rotina de limpeza e os períodos em que o espaço pode ser inspecionado para propor medidas proporcionais.",
+    q:"O controle deve ser feito somente onde as moscas aparecem?",
+    a:"Nem sempre. O ponto de pouso pode estar distante da fonte que sustenta a atividade. A inspeção deve relacionar os avistamentos a resíduos, umidade, acessos e condições de descarte. Corrigir a origem e combinar barreiras com controle direcionado tende a ser mais consistente do que tratar apenas o ambiente onde os insetos foram vistos."
+  },
+  "ipiranga/lacraias":{
+    intro:"Em imóveis do Ipiranga com construções e instalações antigas, lacraias podem ser encontradas em locais úmidos e pouco movimentados. Um avistamento isolado não permite concluir de onde vieram; anote o cômodo, a proximidade de ralos ou tubulações e se havia água ou material acumulado no local.",
+    head:"Umidade, frestas e pontos de abrigo",
+    body:"A inspeção deve priorizar áreas de serviço, rodapés, passagens de tubulação, depósitos e locais com infiltração. Informe se o imóvel passou por reparos hidráulicos ou apresenta retorno frequente de umidade. Evite colocar a mão em frestas ou movimentar materiais suspeitos sem proteção. A intervenção deve ser acompanhada da correção das condições que favorecem abrigo.",
+    q:"Uma aplicação resolve quando existe infiltração?",
+    a:"A aplicação, sozinha, não corrige a umidade nem elimina frestas. É necessário avaliar o ambiente e, quando houver vazamento ou infiltração, providenciar o reparo correspondente. O controle profissional pode compor o plano, mas a prevenção depende também de reduzir abrigos e manter os pontos de acesso em boas condições."
+  },
+  "pinheiros/pulgas":{
+    intro:"Em um estabelecimento de alimentação em Pinheiros, a investigação de pulgas precisa considerar separadamente áreas de circulação, eventuais espaços de descanso de animais e materiais têxteis. Não se deve presumir a origem pela presença de um inseto; registre onde foi observado e se há animais no imóvel ou nas áreas próximas.",
+    head:"Separar áreas de alimento e áreas de possível foco",
+    body:"Antes da visita, informe quais setores manipulam alimentos, onde existem tapetes ou estofados e se animais têm acesso ao local. A avaliação ambiental deve respeitar as exigências de higiene do estabelecimento e ser coordenada com orientação veterinária quando houver pets. Produtos ambientais não devem ser aplicados diretamente em animais ou sobre alimentos.",
+    q:"É preciso tratar a cozinha e os animais da mesma forma?",
+    a:"Não. O tratamento ambiental e os cuidados veterinários são frentes diferentes e precisam ser coordenados. A equipe deve identificar os pontos ambientais relevantes e orientar a proteção das áreas de alimento; o veterinário define os cuidados adequados para os animais. Essa separação evita uso inadequado de produtos."
+  },
+  "pinheiros/moscas":{
+    intro:"Em cozinhas e estabelecimentos de alimentação de Pinheiros, moscas podem aparecer perto de resíduos, recebimento de insumos ou áreas de preparo. Para orientar a inspeção, registre em que horário a atividade aumenta, onde os resíduos aguardam coleta e se portas ficam abertas durante entregas.",
+    head:"Rotina de resíduos e proteção dos alimentos",
+    body:"A visita deve ser organizada em horário que permita observar o fluxo de recebimento e descarte sem comprometer a manipulação de alimentos. Informe como são mantidas as lixeiras, a frequência de retirada dos resíduos e quais acessos permanecem abertos. O plano precisa priorizar higiene, barreiras físicas e correção da fonte identificada, com qualquer intervenção compatível com a operação do estabelecimento.",
+    q:"Basta aplicar produto no salão?",
+    a:"Não necessariamente. Se a fonte estiver em resíduos, ralos ou acessos de serviço, tratar somente o salão não corrige a causa. A inspeção deve mapear o trajeto e a origem antes de definir medidas, preservando alimentos, utensílios e a segurança de funcionários e clientes."
+  },
+  "pinheiros/lacraias":{
+    intro:"Em um estabelecimento de alimentação em Pinheiros, o encontro com uma lacraia exige atenção à segurança e à origem do abrigo. Registre se o animal foi visto perto de ralos, áreas de lavagem, depósitos ou pontos de umidade. Não tente capturá-lo com as mãos nem remova materiais acumulados sem verificar o risco.",
+    head:"Inspeção coordenada com a rotina de limpeza",
+    body:"A avaliação deve considerar ralos, juntas de piso, passagens hidráulicas, depósitos e locais onde a água permanece após a lavagem. Informe os horários de higienização e quais áreas podem ser isoladas para inspeção. Corrigir vazamentos, melhorar a drenagem e reduzir esconderijos são medidas complementares ao controle profissional.",
+    q:"A limpeza diária impede o aparecimento?",
+    a:"A limpeza ajuda, mas não substitui a correção de umidade, frestas ou pontos de entrada. O controle depende de identificar as condições presentes no imóvel e definir medidas compatíveis com a rotina sanitária do estabelecimento. Não misture produtos de limpeza nem aplique inseticidas por conta própria."
+  },
+  "lapa/pulgas":{
+    intro:"Em um depósito ou comércio da Lapa, a avaliação de pulgas deve verificar se há áreas de descanso de animais, estofados, tapetes ou materiais armazenados que possam servir de abrigo. A presença de pulgas não deve ser atribuída automaticamente às mercadorias; é importante registrar onde os sinais aparecem e se há animais no local.",
+    head:"Estoque, tecidos e circulação",
+    body:"Organize o acesso aos corredores, depósitos e espaços com materiais têxteis, sem espalhar o conteúdo de caixas suspeitas. Informe se animais frequentam o imóvel e se existem áreas de repouso próximas ao estoque. A abordagem ambiental precisa ser compatível com o armazenamento de produtos e alimentos, e deve ser coordenada com orientação veterinária quando houver pets.",
+    q:"Preciso retirar todo o estoque antes da avaliação?",
+    a:"Não faça movimentações amplas sem orientação. Primeiro identifique os setores com sinais e informe o tipo de mercadoria armazenada. A equipe poderá orientar a preparação adequada e as restrições de acesso conforme o método proposto, protegendo produtos e evitando dispersar possíveis focos."
+  },
+  "lapa/lacraias":{
+    intro:"Em depósitos e comércios da Lapa, lacraias podem ser encontradas em áreas de carga e descarga, junto a materiais guardados ou em pontos úmidos. Para direcionar a inspeção, informe se o avistamento ocorreu perto de ralos, paredes com infiltração ou mercadorias apoiadas diretamente no piso.",
+    head:"Depósito, drenagem e armazenamento",
+    body:"A avaliação deve considerar a organização do estoque, a ventilação, a drenagem e os espaços entre caixas e paredes. Não coloque as mãos em locais ocultos nem movimente pilhas de materiais sem verificar as condições de segurança. Quando possível, mantenha corredores de inspeção e corrija pontos de vazamento ou acúmulo de água.",
+    q:"É suficiente afastar as caixas da parede?",
+    a:"Manter espaço para inspeção e limpeza pode ajudar a reduzir esconderijos, mas não resolve sozinho infiltrações, frestas ou acessos externos. A origem precisa ser avaliada para que as medidas de prevenção e o controle sejam definidos de forma proporcional ao imóvel."
+  },
+  "itapecerica-da-serra/escorpioes":{
+    intro:"Em uma residência de Itapecerica da Serra com áreas úmidas e espaços externos, o encontro com um escorpião pede cautela imediata. Afaste crianças e animais, não tente capturar o animal e registre o local do avistamento apenas se isso puder ser feito à distância e com segurança. Em caso de picada, procure atendimento médico imediatamente.",
+    head:"Áreas externas e pontos de abrigo",
+    body:"A avaliação deve considerar materiais encostados em paredes, frestas, ralos, entulho e locais com presença de insetos que possam servir de alimento. Informe se o animal apareceu dentro da casa ou em área externa e se existem depósitos ou pontos de umidade próximos. Não remova entulho ou objetos suspeitos antes de receber orientação de segurança.",
+    q:"Dedetizar o interior da casa elimina o risco no quintal?",
+    a:"Não é possível concluir isso sem avaliar o perímetro e os possíveis abrigos. A prevenção envolve reduzir esconderijos, cuidar dos acessos e investigar as condições que favorecem a presença do animal. O método deve ser definido após inspeção; uma aplicação isolada não permite prometer eliminação definitiva."
+  },
+  "embu-guacu/escorpioes":{
+    intro:"Em um imóvel de Embu-Guaçu com quintal ou depósito, a inspeção para escorpiões precisa observar a relação entre as dependências e os locais de armazenamento. Se houver avistamento, mantenha distância, afaste crianças e animais e não tente capturar o animal. Em caso de picada, procure atendimento médico imediatamente.",
+    head:"Quintal, depósito e circulação entre dependências",
+    body:"Informe onde ficam lenha, materiais de construção, caixas e objetos pouco movimentados, além da distância entre esses pontos e as entradas da residência. A equipe deve avaliar frestas, ralos, muros e possíveis abrigos sem exigir que o morador manipule materiais suspeitos. A redução segura de esconderijos e o controle de insetos que servem de alimento integram a prevenção.",
+    q:"Devo limpar o depósito antes da visita?",
+    a:"Não movimente pilhas de objetos se houver suspeita de escorpiões. Primeiro afaste pessoas e animais e peça orientação sobre como preparar o local. A inspeção deve definir quais materiais podem ser reorganizados com segurança e quais pontos precisam de atenção profissional."
+  }
+});
 const expansion=[];
 const editorialInventory=[];
 for(const [id,name,region,detail] of territories){
